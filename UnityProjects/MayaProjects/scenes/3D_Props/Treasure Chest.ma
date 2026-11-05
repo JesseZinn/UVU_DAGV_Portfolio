@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Treasure Chest.ma
-//Last modified: Wed, Nov 04, 2026 01:38:58 PM
+//Last modified: Wed, Nov 04, 2026 01:49:02 PM
 //Codeset: 1252
 file -rdi 1 -ns "Turtle_WeightPaint_Rigging" -dr 1 -rfn "Turtle_WeightPaint_RiggingRN"
 		 -op "v=0;" -typ "mayaAscii" "C:/Users/jesse/GitHub/UVU_DAGV_Portfolio/UnityProjects/MayaProjects/scenes/Rigging/CharacterRigs/Turtle_WeightPaint_Rigging.ma";
@@ -16,12 +16,12 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202607282326-107b4e8809";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "2FBDE51F-4BD5-A33F-D396-9DA89B5FA79F";
+fileInfo "UUID" "904270A1-45BB-5697-4FE8-FF854FC00DEA";
 createNode transform -s -n "persp";
 	rename -uid "05E57A4C-4FEB-4690-1644-9886B968DE02";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 55.748079833606262 36.610811393350588 28.032882404522461 ;
-	setAttr ".r" -type "double3" -23.738352745673158 -2095.7999999997278 -3.6538688136964923e-15 ;
+	setAttr ".t" -type "double3" 64.372820322685868 27.335640987413971 -8.8730891920177477 ;
+	setAttr ".r" -type "double3" -15.338352745673523 -2060.9999999997272 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "CF8E4059-42B9-F7D0-851D-6E974446FA7A";
 	setAttr -k off ".v" no;
