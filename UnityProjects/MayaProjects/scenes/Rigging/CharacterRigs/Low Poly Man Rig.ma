@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Low Poly Man Rig.ma
-//Last modified: Wed, Oct 28, 2026 02:35:54 PM
+//Last modified: Mon, Dec 07, 2026 12:50:40 PM
 //Codeset: 1252
 requires "fbxmaya" "2020.3.9";
 file -rdi 1 -ns "Human_LowPoly" -rfn "Human_LowPolyRN" -op "fbx" -typ "FBX"
@@ -10,31 +10,30 @@ requires maya "2026";
 requires -nodeType "ngst2SkinLayerData" -dataType "ngst2SkinLayerDataStorage" "ngSkinTools2" "2.4.0";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.5.5.2";
-requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202607282326-107b4e8809";
-fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "3EB6B2CA-4E7B-010E-E480-5D81ED551594";
+fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
+fileInfo "UUID" "727C5F24-469A-2347-B47F-9790517C273C";
 createNode transform -s -n "persp";
 	rename -uid "5D6A41A2-4AF6-A65A-D6E9-A9B7FD9FD0FD";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 490.78556787734124 525.18043479991411 169.38500994596112 ;
-	setAttr ".r" -type "double3" -8.1383527073005091 -292.19999999990193 2.1044278386791417e-15 ;
-	setAttr ".rp" -type "double3" 0 1.1368683772161603e-13 -1.4210854715202004e-14 ;
-	setAttr ".rpt" -type "double3" -1.0340529327228029e-14 -1.0204502154184554e-15 -3.8447273140126595e-15 ;
+	setAttr ".t" -type "double3" -295.18123158900312 787.39996275557735 369.27848017529311 ;
+	setAttr ".r" -type "double3" 332.11451571727497 -13.164701112597287 4.0829969579388393e-16 ;
+	setAttr ".rp" -type "double3" -5.6843418860808015e-14 -1.1368683772161603e-13 0 ;
+	setAttr ".rpt" -type "double3" 4.514542815079061e-12 8.6492258061417886e-14 -9.1904086370867149e-12 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "B1A5AD4C-4D6B-0059-F52C-6F9214E4E8B1";
 	setAttr -k off ".v" no;
-	setAttr ".fl" 34.999999999999993;
+	setAttr ".fl" 34.999999999999979;
 	setAttr ".ncp" 1;
-	setAttr ".coi" 505.23105404601097;
+	setAttr ".coi" 409.848882556109;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 0 384.82925710082054 0.63826751708984375 ;
+	setAttr ".tp" -type "double3" -351.2754712643042 587.845891044832 -11.603860073847546 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "CCEFCA61-4137-76DD-D1B2-3A8C5671F98E";
@@ -57,13 +56,13 @@ createNode camera -s -n "topShape" -p "top";
 createNode transform -s -n "front";
 	rename -uid "7A0652CE-48DB-8EDB-5710-C4BBABA5C1AF";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 0.26443945550363779 730.84128835469426 1116.9382582707949 ;
+	setAttr ".t" -type "double3" 37.12411582073949 500.21562310184845 1116.9382582707949 ;
 createNode camera -s -n "frontShape" -p "front";
 	rename -uid "4E231597-4F38-366C-3DFC-89BA2C9E80C8";
 	setAttr -k off ".v" no;
 	setAttr ".rnd" no;
 	setAttr ".coi" 1122.7110377145837;
-	setAttr ".ow" 216.40175246105912;
+	setAttr ".ow" 1871.8279148621516;
 	setAttr ".imn" -type "string" "front";
 	setAttr ".den" -type "string" "front_depth";
 	setAttr ".man" -type "string" "front_mask";
@@ -74,14 +73,14 @@ createNode camera -s -n "frontShape" -p "front";
 createNode transform -s -n "side";
 	rename -uid "39ECD6C1-4032-06BD-5E8A-4184C1B711E4";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 1216.1172599123861 -0.063835422631505878 46.647336141134268 ;
+	setAttr ".t" -type "double3" 1216.1172599123861 678.65469764468605 -12.015242791884845 ;
 	setAttr ".r" -type "double3" 0 90 0 ;
 createNode camera -s -n "sideShape" -p "side";
 	rename -uid "14D78803-4583-6FD4-52F2-6B90B3C1E7B7";
 	setAttr -k off ".v" no;
 	setAttr ".rnd" no;
 	setAttr ".coi" 1179.6999883443518;
-	setAttr ".ow" 93.773705847819997;
+	setAttr ".ow" 229.56202743188828;
 	setAttr ".imn" -type "string" "side";
 	setAttr ".den" -type "string" "side_depth";
 	setAttr ".man" -type "string" "side_mask";
@@ -146,8 +145,8 @@ createNode transform -n "Transform_Ctrl" -p "Transform_Ctrl_Grp";
 	setAttr -k off ".sx";
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
-	setAttr -k on ".L_Arm_IKFK";
-	setAttr -k on ".R_Arm_IKFK";
+	setAttr -k on ".L_Arm_IKFK" 1;
+	setAttr -k on ".R_Arm_IKFK" 1;
 	setAttr -k on ".L_Leg_IKFK";
 	setAttr -k on ".R_Leg_IKFK";
 	setAttr -k on ".MasterScale";
@@ -1074,6 +1073,7 @@ createNode transform -n "L_Arm_02_Fk_Ctrl" -p "L_Arm_02_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowTranslate" -ln "FollowTranslate" -dv 1 -min 0 -max 
 		1 -at "double";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
+	setAttr ".t" -type "double3" 1.7249826168305966 -6.7220408024835603 -2.5506286813582051 ;
 	setAttr -k on ".FollowTranslate";
 	setAttr -k on ".FollowRotate";
 createNode nurbsCurve -n "L_Arm_02_Fk_CtrlShape" -p "L_Arm_02_Fk_Ctrl";
@@ -1167,10 +1167,10 @@ createNode transform -n "L_Arm_03_FK_Ctrl" -p "L_Arm_03_FK_Ctrl_Grp";
 	addAttr -ci true -sn "FollowTranslate" -ln "FollowTranslate" -dv 1 -min 0 -max 
 		1 -at "double";
 	addAttr -ci true -sn "FollowRotate" -ln "FollowRotate" -dv 1 -min 0 -max 1 -at "double";
+	setAttr -av ".v";
 	setAttr ".t" -type "double3" 5.6843418860808015e-14 -1.4210854715202004e-14 2.2737367544323206e-13 ;
-	setAttr ".r" -type "double3" -1.2647674475507267e-14 1.3914926731402892e-15 3.1805546814635168e-15 ;
-	setAttr -k on ".FollowTranslate";
-	setAttr -k on ".FollowRotate";
+	setAttr -av -k on ".FollowTranslate";
+	setAttr -av -k on ".FollowRotate";
 createNode nurbsCurve -n "L_Arm_03_FK_CtrlShape" -p "L_Arm_03_FK_Ctrl";
 	rename -uid "3B8A2453-4AE7-980E-C474-4EB7B82ABBEB";
 	setAttr -k off ".v";
@@ -2303,7 +2303,7 @@ createNode parentConstraint -n "L_Hand_FK_Ctrl_Grp_parentConstraint1" -p "L_Hand
 		1.5916157281026244e-12 ;
 	setAttr ".tg[0].tor" -type "double3" 3.8787858263785556e-14 2.1245111348838336e-15 
 		1.1131941385122309e-14 ;
-	setAttr ".lr" -type "double3" 89.789209347751793 -4.8236073560039161 -2.7904260816264617 ;
+	setAttr ".lr" -type "double3" 89.789209347758472 -4.8236073344708874 -2.7904260817059621 ;
 	setAttr ".rst" -type "double3" 293.68256872320956 598.05667186383698 -24.416758869895485 ;
 	setAttr ".rsrr" -type "double3" 89.789209347758487 -4.8236073344708874 -2.7904260817059616 ;
 	setAttr -k on ".w0";
@@ -2398,7 +2398,7 @@ createNode parentConstraint -n "L_Finger_02_Knuckle_02_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 14.959214013129611 0 -2.8421709430404007e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -0.17440801409847256 -1.4117876092408659 8.4846066478781825 ;
-	setAttr ".lr" -type "double3" -173.0774204233692 -0.44283442883078861 -6.8119859294728702 ;
+	setAttr ".lr" -type "double3" -173.0774204248728 -0.44283440735031848 -6.8119859295401861 ;
 	setAttr ".rst" -type "double3" 366.50067138671903 598.27490234374977 -2.8368043899536448 ;
 	setAttr ".rsrr" -type "double3" -173.0774204248728 -0.44283440735032775 -6.8119859295401772 ;
 	setAttr -k on ".w0";
@@ -2497,7 +2497,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_02_Ctrl_Grp_parentConstraint
 	setAttr ".tg[0].tot" -type "double3" 16.392583479778864 -1.1368683772161603e-13 
 		-1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 0.45179562788892719 1.3212812050997074 5.6118359528300426 ;
-	setAttr ".lr" -type "double3" 175.84500572933649 3.1166372676297023 -18.823818882060952 ;
+	setAttr ".lr" -type "double3" 175.84500572338669 3.1166372883269466 -18.823818882463378 ;
 	setAttr ".rst" -type "double3" 371.31604003906244 595.97760009765625 -33.484355926513857 ;
 	setAttr ".rsrr" -type "double3" 175.84500572338669 3.1166372883269333 -18.82381888246336 ;
 	setAttr -k on ".w0";
@@ -2592,7 +2592,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_01_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 60.720188746075678 -12.811864980598955 -4.7338123508509398 ;
 	setAttr ".tg[0].tor" -type "double3" 86.955214465422543 -10.451794705445325 -9.8079897537927536 ;
-	setAttr ".lr" -type "double3" 175.84152086383219 4.86316952049141 -13.316382014754465 ;
+	setAttr ".lr" -type "double3" 175.84152085989086 4.8631695416632974 -13.316382015167539 ;
 	setAttr ".rst" -type "double3" 355.42162966873366 599.73967830019205 -32.094651022906277 ;
 	setAttr ".rsrr" -type "double3" 175.84152085989086 4.8631695416632841 -13.316382015167527 ;
 	setAttr -k on ".w0";
@@ -2691,7 +2691,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_04_Ctrl_Grp_parentConstraint
 		-1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -3.180554681463516e-15 -8.7465253740246703e-15 
 		-9.9392333795734899e-17 ;
-	setAttr ".lr" -type "double3" 172.62966615389303 5.0759466469480188 -37.560796825695292 ;
+	setAttr ".lr" -type "double3" 172.62966614157011 5.0759466646399867 -37.560796826864539 ;
 	setAttr ".rst" -type "double3" 383.85501952283261 585.63030177130724 -49.533717391914216 ;
 	setAttr ".rsrr" -type "double3" 172.62966614157011 5.0759466646399787 -37.560796826864525 ;
 	setAttr -k on ".w0";
@@ -2788,7 +2788,7 @@ createNode parentConstraint -n "L_Finger_02_Knuckle_03_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 15.384717978472622 -3.4106051316484809e-13 
 		-1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -0.26149454895779328 -0.77485498982000045 11.607880525205706 ;
-	setAttr ".lr" -type "double3" -173.38850481865444 1.7250425783860786 -18.242969248635916 ;
+	setAttr ".lr" -type "double3" -173.38850482438789 1.7250425991424814 -18.242969248887441 ;
 	setAttr ".rst" -type "double3" 381.77632802086907 596.4501494769969 -2.717898343171774 ;
 	setAttr ".rsrr" -type "double3" -173.38850482438789 1.7250425991424732 -18.242969248887434 ;
 	setAttr -k on ".w0";
@@ -2885,7 +2885,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_03_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 9.902365328627809 3.4106051316484809e-13 8.8817841970012523e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -0.85450879017574988 -1.8136543387290236 11.892057885407658 ;
-	setAttr ".lr" -type "double3" 178.33843601257337 1.4767495972734457 -25.276054012232013 ;
+	setAttr ".lr" -type "double3" 178.33843600434142 1.4767496171719736 -25.276054012523094 ;
 	setAttr ".rst" -type "double3" 381.52785235806073 594.91873654126755 -17.550273410975201 ;
 	setAttr ".rsrr" -type "double3" 178.33843600434142 1.4767496171719621 -25.276054012523076 ;
 	setAttr -k on ".w0";
@@ -2980,7 +2980,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_01_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 61.790816540397145 1.2716250911868912 -4.6802288096415623 ;
 	setAttr ".tg[0].tor" -type "double3" 89.394104315166075 -5.8894923332359168 -3.4986618003260181 ;
-	setAttr ".lr" -type "double3" 179.3210925216612 -1.3395326520178497 -8.6943612570665429 ;
+	setAttr ".lr" -type "double3" 179.32109251945229 -1.3395326305983579 -8.6943612570938491 ;
 	setAttr ".rst" -type "double3" 355.30425172899805 599.74362701402436 -17.970911627870866 ;
 	setAttr ".rsrr" -type "double3" 179.32109251945229 -1.3395326305983692 -8.6943612570938349 ;
 	setAttr -k on ".w0";
@@ -3072,7 +3072,7 @@ createNode parentConstraint -n "L_Finger_02_Knuckle_01_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 59.368318987976181 15.905016668372738 -2.6015066200554884 ;
 	setAttr ".tg[0].tor" -type "double3" 97.176776294576257 4.2354637282642305 -1.93126725664077 ;
-	setAttr ".lr" -type "double3" -173.2467537793548 -2.8689148551715276 1.4432210748541745 ;
+	setAttr ".lr" -type "double3" -173.24675377775654 -2.8689148336977488 1.4432210746952385 ;
 	setAttr ".rst" -type "double3" 351.56494586265256 597.89860736940534 -3.5855293412195799 ;
 	setAttr ".rsrr" -type "double3" -173.24675377775654 -2.8689148336977577 1.443221074695249 ;
 	setAttr -k on ".w0";
@@ -3168,7 +3168,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_02_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 22.116590438518827 3.6323140408874224 7.2014432912496318 ;
 	setAttr ".tg[0].tor" -type "double3" 31.759836607071737 -48.798199854002995 26.614782250903932 ;
-	setAttr ".lr" -type "double3" -114.5770288583536 -36.08005059563763 -21.415620789195327 ;
+	setAttr ".lr" -type "double3" -114.5770288486253 -36.080050615683867 -21.415620795003392 ;
 	setAttr ".rst" -type "double3" 324.75681620229648 594.31535428782956 4.0955365362815712 ;
 	setAttr ".rsrr" -type "double3" -114.57702884862529 -36.080050615683902 -21.415620795003402 ;
 	setAttr -k on ".w0";
@@ -3269,7 +3269,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_04_FK_Ctrl_Grp_parentConstra
 		-3.4106051316484809e-13 ;
 	setAttr ".tg[0].tor" -type "double3" -1.3914926731402882e-15 9.9143852961245565e-15 
 		7.1562480332929135e-15 ;
-	setAttr ".lr" -type "double3" -88.643944793201385 -5.6212959186765579 -13.586058071825724 ;
+	setAttr ".lr" -type "double3" -88.643944788118674 -5.621295939606969 -13.586058072402489 ;
 	setAttr ".rst" -type "double3" 352.52697753906233 585.76007080078125 15.255360603332779 ;
 	setAttr ".rsrr" -type "double3" -88.643944788118631 -5.6212959396070072 -13.586058072402489 ;
 	setAttr -k on ".w0";
@@ -3366,7 +3366,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_03_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 8.9413063290383263 1.1368683772161603e-13 -7.1054273576010019e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 1.3604863889601577 1.7622925211149447 18.330607185854436 ;
-	setAttr ".lr" -type "double3" 172.62966615389303 5.0759466469480197 -37.560796825695292 ;
+	setAttr ".lr" -type "double3" 172.62966614157011 5.0759466646399858 -37.560796826864539 ;
 	setAttr ".rst" -type "double3" 374.53174114923195 592.80003556534348 -48.489024379505324 ;
 	setAttr ".rsrr" -type "double3" 172.62966614157011 5.0759466646399778 -37.560796826864525 ;
 	setAttr -k on ".w0";
@@ -3465,7 +3465,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_02_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 16.786676296118856 -3.4106051316484809e-13 
 		3.5527136788005009e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -0.29101900492008875 -1.2269922922695673 4.652031765691647 ;
-	setAttr ".lr" -type "double3" 179.1411309178564 -0.16324833735482192 -13.359601313363086 ;
+	setAttr ".lr" -type "double3" 179.14113091391326 -0.16324831618590438 -13.359601313430799 ;
 	setAttr ".rst" -type "double3" 371.89349365234347 597.20678710937477 -17.578487396240686 ;
 	setAttr ".rsrr" -type "double3" 179.14113091391326 -0.1632483161859164 -13.359601313430783 ;
 	setAttr -k on ".w0";
@@ -3562,7 +3562,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_03_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 10.101922203662554 2.2737367544323206e-13 -1.0658141036401503e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 1.2456718891619709 2.0507647450209427 12.410501605173488 ;
-	setAttr ".lr" -type "double3" 176.52248441268628 0.10815261566461797 -31.041110896378246 ;
+	setAttr ".lr" -type "double3" 176.52248440249986 0.10815263463588086 -31.041110896476425 ;
 	setAttr ".rst" -type "double3" 380.86352066480936 592.72294290843763 -34.033584922927169 ;
 	setAttr ".rsrr" -type "double3" 176.52248440249986 0.10815263463586734 -31.0411108964764 ;
 	setAttr -k on ".w0";
@@ -3657,7 +3657,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_01_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 56.452837356371617 -24.275684271143973 -3.8314326911403214 ;
 	setAttr ".tg[0].tor" -type "double3" 86.742800280780187 -9.7326807387392211 -17.44116965883638 ;
-	setAttr ".lr" -type "double3" 174.36384675273709 12.396557511428288 -12.822455016925721 ;
+	setAttr ".lr" -type "double3" 174.3638467489032 12.396557532633242 -12.822455017827709 ;
 	setAttr ".rst" -type "double3" 352.0909966339492 598.95634552923229 -43.873318308184508 ;
 	setAttr ".rsrr" -type "double3" 174.3638467489032 12.396557532633228 -12.822455017827702 ;
 	setAttr -k on ".w0";
@@ -3755,7 +3755,7 @@ createNode parentConstraint -n "L_Finger_02_Knuckle_04_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 15.523970277524228 0 -4.2632564145606011e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -2.7034714792439881e-14 3.5781240166464568e-15 
 		1.1330726052713779e-14 ;
-	setAttr ".lr" -type "double3" -173.38850481865444 1.7250425783860786 -18.242969248635916 ;
+	setAttr ".lr" -type "double3" -173.38850482438789 1.7250425991424814 -18.242969248887441 ;
 	setAttr ".rst" -type "double3" 396.51334360715543 591.59261545315553 -3.1852183558303846 ;
 	setAttr ".rsrr" -type "double3" -173.38850482438789 1.7250425991424734 -18.24296924888743 ;
 	setAttr -k on ".w0";
@@ -3856,7 +3856,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_04_FK_Ctrl_Grp_parentConstra
 		1.7763568394002505e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -1.9878466759146975e-16 1.1927080055488188e-15 
 		-7.6345736396848862e-15 ;
-	setAttr ".lr" -type "double3" 178.33843601257337 1.4767495972734455 -25.276054012232006 ;
+	setAttr ".lr" -type "double3" 178.33843600434142 1.4767496171719738 -25.27605401252308 ;
 	setAttr ".rst" -type "double3" 396.73321461622419 587.7389680212965 -17.9837676702974 ;
 	setAttr ".rsrr" -type "double3" 178.33843600434142 1.4767496171719632 -25.276054012523076 ;
 	setAttr -k on ".w0";
@@ -3949,7 +3949,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_01_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 24.303140262703153 4.3714065774109514 -1.0372470781665015 ;
 	setAttr ".tg[0].tor" -type "double3" 92.808151213354577 -0.21004409105687813 85.176360175672102 ;
-	setAttr ".lr" -type "double3" -179.99999999992107 -89.999999978467002 0 ;
+	setAttr ".lr" -type "double3" 180 -89.999999999999972 0 ;
 	setAttr ".rst" -type "double3" 317.55537291104679 597.94766832871699 -18.021053902237245 ;
 	setAttr ".rsrr" -type "double3" 180 -90 0 ;
 	setAttr -k on ".w0";
@@ -4047,7 +4047,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_02_Ctrl_Grp_parentConstraint
 	setAttr ".tg[0].tot" -type "double3" 14.826746018059708 -2.2737367544323206e-13 
 		1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 0.85540170456218689 2.4346726066857736 6.8466298555374108 ;
-	setAttr ".lr" -type "double3" 173.82414004083802 9.220794723878992 -19.475320227920406 ;
+	setAttr ".lr" -type "double3" 173.82414003458123 9.2207947445073497 -19.475320229001941 ;
 	setAttr ".rst" -type "double3" 366.21093750000006 595.74255371093761 -47.056274414062422 ;
 	setAttr ".rsrr" -type "double3" 173.82414003458123 9.2207947445073373 -19.475320229001937 ;
 	setAttr -k on ".w0";
@@ -4146,7 +4146,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_03_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 16.281208909916444 -5.6843418860808015e-14 
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" 24.477498782553024 -19.381237387011158 25.064924001159586 ;
-	setAttr ".lr" -type "double3" -88.643944793201342 -5.6212959186765552 -13.586058071825716 ;
+	setAttr ".lr" -type "double3" -88.643944788118645 -5.6212959396069682 -13.586058072402491 ;
 	setAttr ".rst" -type "double3" 337.006703575004 589.51082284549136 13.68378457979315 ;
 	setAttr ".rsrr" -type "double3" -88.643944788118645 -5.6212959396070081 -13.586058072402489 ;
 	setAttr -k on ".w0";
@@ -4247,7 +4247,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_04_Ctrl_Grp_parentConstraint
 		-1.5987211554602254e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 3.975693351829396e-16 7.7029058691694544e-16 
 		-5.9021963217295399e-15 ;
-	setAttr ".lr" -type "double3" 176.52248441268628 0.10815261566461803 -31.041110896378246 ;
+	setAttr ".lr" -type "double3" 176.52248440249986 0.10815263463588086 -31.041110896476425 ;
 	setAttr ".rst" -type "double3" 394.4938803448083 584.51967981745815 -34.06361414608925 ;
 	setAttr ".rsrr" -type "double3" 176.52248440249986 0.10815263463586734 -31.041110896476386 ;
 	setAttr -k on ".w0";
@@ -4350,7 +4350,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_04_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 16.044216902613044 -3.907985046680551e-14 -2.2737367544323206e-13 ;
 	setAttr ".tg[0].tor" -type "double3" -2.0077251426738454e-14 -4.0005414352783313e-15 
 		-5.5659706925611567e-15 ;
-	setAttr ".lr" -type "double3" -91.35605521188144 -5.621295939607279 -166.41394192759748 ;
+	setAttr ".lr" -type "double3" -91.356055211881412 -5.6212959396070588 -166.41394192759748 ;
 	setAttr ".rst" -type "double3" -352.52697753906244 585.76007080078125 15.25536060333279 ;
 	setAttr ".rsrr" -type "double3" -91.356055211881397 -5.6212959396069913 -166.41394192759751 ;
 	setAttr -k on ".w0";
@@ -4445,7 +4445,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_01_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -61.790416295891532 -1.2716925994780368 4.6803432538779361 ;
 	setAttr ".tg[0].tor" -type "double3" -89.39410431516616 5.889492333235979 176.50133819967405 ;
-	setAttr ".lr" -type "double3" 0.67890748054756311 -1.3395326305986819 -171.30563874290615 ;
+	setAttr ".lr" -type "double3" 0.67890748054760897 -1.3395326305984125 -171.30563874290613 ;
 	setAttr ".rst" -type "double3" -355.30425172899805 599.74362701402436 -17.970911627870873 ;
 	setAttr ".rsrr" -type "double3" 0.67890748054771444 -1.3395326305983704 -171.30563874290615 ;
 	setAttr -k on ".w0";
@@ -4547,7 +4547,7 @@ createNode parentConstraint -n "R_Finger_02_Knuckle_04_FK_Ctrl_Grp_parentConstra
 		1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 2.9420130803537528e-14 -1.9878466759146984e-15 
 		-1.2672522558956202e-15 ;
-	setAttr ".lr" -type "double3" -6.6114951756122844 1.725042599142242 -161.75703075111258 ;
+	setAttr ".lr" -type "double3" -6.6114951756121991 1.7250425991424998 -161.75703075111258 ;
 	setAttr ".rst" -type "double3" -396.51334360715543 591.59261545315553 -3.1852183558304135 ;
 	setAttr ".rsrr" -type "double3" -6.6114951756121068 1.7250425991424727 -161.75703075111258 ;
 	setAttr -k on ".w0";
@@ -4642,7 +4642,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_01_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -60.719788501570179 12.811797472307809 4.7339267950874273 ;
 	setAttr ".tg[0].tor" -type "double3" -86.955214465422614 10.451794705445359 170.19201024620727 ;
-	setAttr ".lr" -type "double3" 4.158479140109006 4.8631695416630185 -166.68361798483249 ;
+	setAttr ".lr" -type "double3" 4.1584791401090628 4.8631695416632885 -166.68361798483249 ;
 	setAttr ".rst" -type "double3" -355.42162966873377 599.73967830019205 -32.094651022906277 ;
 	setAttr ".rsrr" -type "double3" 4.1584791401091445 4.8631695416632716 -166.68361798483249 ;
 	setAttr -k on ".w0";
@@ -4738,7 +4738,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_03_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 8.9413063290383263 4.5474735088646412e-13 4.9737991503207013e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -1.3604863889601535 -1.7622925211149483 18.330607185854436 ;
-	setAttr ".lr" -type "double3" 7.3703338584296487 5.0759466646397833 -142.4392031731355 ;
+	setAttr ".lr" -type "double3" 7.3703338584298095 5.0759466646400053 -142.43920317313547 ;
 	setAttr ".rst" -type "double3" -374.53174114923195 592.80003556534325 -48.489024379505352 ;
 	setAttr ".rsrr" -type "double3" 7.3703338584299001 5.075946664639976 -142.43920317313547 ;
 	setAttr -k on ".w0";
@@ -4839,7 +4839,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_03_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 16.281208909916415 -1.9895196601282805e-13 
 		-4.5474735088646412e-13 ;
 	setAttr ".tg[0].tor" -type "double3" -24.477498782552995 19.381237387011193 25.064924001159611 ;
-	setAttr ".lr" -type "double3" -91.35605521188144 -5.6212959396072755 -166.41394192759748 ;
+	setAttr ".lr" -type "double3" -91.356055211881383 -5.6212959396070588 -166.41394192759748 ;
 	setAttr ".rst" -type "double3" -337.00670357500405 589.5108228454917 13.683784579793109 ;
 	setAttr ".rsrr" -type "double3" -91.356055211881369 -5.6212959396069948 -166.41394192759751 ;
 	setAttr -k on ".w0";
@@ -4938,7 +4938,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_02_Ctrl_Grp_parentConstraint
 	setAttr ".tg[0].tot" -type "double3" 14.826746018059822 -3.4106051316484809e-13 
 		2.8421709430404007e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -0.85540170456223019 -2.4346726066857736 6.846629855537409 ;
-	setAttr ".lr" -type "double3" 6.1758599654185726 9.2207947445070744 -160.52467977099809 ;
+	setAttr ".lr" -type "double3" 6.1758599654186606 9.2207947445073355 -160.52467977099806 ;
 	setAttr ".rst" -type "double3" -366.21093750000011 595.74255371093784 -47.056274414062436 ;
 	setAttr ".rsrr" -type "double3" 6.1758599654187609 9.2207947445073355 -160.52467977099806 ;
 	setAttr -k on ".w0";
@@ -5035,7 +5035,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_03_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 10.101922203662582 6.8212102632969618e-13 1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -1.245671889161998 -2.0507647450209374 12.41050160517349 ;
-	setAttr ".lr" -type "double3" 3.4775155974999254 0.10815263463566854 -148.9588891035236 ;
+	setAttr ".lr" -type "double3" 3.4775155975000622 0.1081526346359066 -148.9588891035236 ;
 	setAttr ".rst" -type "double3" -380.86352066480936 592.7229429084374 -34.033584922927183 ;
 	setAttr ".rsrr" -type "double3" 3.4775155975001373 0.1081526346358675 -148.95888910352363 ;
 	setAttr -k on ".w0";
@@ -5132,7 +5132,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_03_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 9.9023653286277238 3.4106051316484809e-13 7.1054273576010019e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 0.8545087901757249 1.8136543387290296 11.892057885407656 ;
-	setAttr ".lr" -type "double3" 1.6615639956583408 1.4767496171717069 -154.72394598747692 ;
+	setAttr ".lr" -type "double3" 1.6615639956584616 1.4767496171719516 -154.7239459874769 ;
 	setAttr ".rst" -type "double3" -381.52785235806073 594.91873654126755 -17.550273410975194 ;
 	setAttr ".rsrr" -type "double3" 1.6615639956585742 1.4767496171719623 -154.72394598747692 ;
 	setAttr -k on ".w0";
@@ -5227,7 +5227,7 @@ createNode parentConstraint -n "R_Finger_02_Knuckle_01_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -59.367918743470682 -15.90508417666387 2.6016210642919759 ;
 	setAttr ".tg[0].tor" -type "double3" -97.176776294576314 -4.235463728264186 178.06873274335928 ;
-	setAttr ".lr" -type "double3" -6.7532462222435514 -2.868914833698049 178.55677892530474 ;
+	setAttr ".lr" -type "double3" -6.7532462222435594 -2.8689148336977763 178.55677892530477 ;
 	setAttr ".rst" -type "double3" -351.56494586265268 597.89860736940534 -3.5855293412195834 ;
 	setAttr ".rsrr" -type "double3" -6.7532462222434635 -2.8689148336977683 178.55677892530474 ;
 	setAttr -k on ".w0";
@@ -5325,7 +5325,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_02_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 16.786676296118969 -3.4106051316484809e-13 
 		-7.1054273576010019e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 0.2910190049201104 1.2269922922695675 4.6520317656916319 ;
-	setAttr ".lr" -type "double3" 0.85886908608658508 -0.16324831618621508 -166.64039868656923 ;
+	setAttr ".lr" -type "double3" 0.8588690860866528 -0.1632483161859504 -166.6403986865692 ;
 	setAttr ".rst" -type "double3" -371.89349365234358 597.20678710937466 -17.578487396240696 ;
 	setAttr ".rsrr" -type "double3" 0.85886908608676127 -0.1632483161859169 -166.64039868656923 ;
 	setAttr -k on ".w0";
@@ -5424,7 +5424,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_02_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 22.11659043851882 3.6323140408874224 -7.2014432912495749 ;
 	setAttr ".tg[0].tor" -type "double3" -31.759836607071705 48.798199854002995 26.614782250903975 ;
-	setAttr ".lr" -type "double3" -65.422971151374881 -36.080050615684165 -158.58437920499648 ;
+	setAttr ".lr" -type "double3" -65.422971151374767 -36.080050615683994 -158.58437920499654 ;
 	setAttr ".rst" -type "double3" -324.75681620229648 594.31535428782956 4.0955365362815677 ;
 	setAttr ".rsrr" -type "double3" -65.422971151374739 -36.080050615683909 -158.58437920499657 ;
 	setAttr -k on ".w0";
@@ -5525,7 +5525,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_04_Ctrl_Grp_parentConstraint
 		1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 3.180554681463516e-15 5.5659706925611543e-15 
 		-6.3611093629270335e-15 ;
-	setAttr ".lr" -type "double3" 7.3703338584296469 5.0759466646397797 -142.4392031731355 ;
+	setAttr ".lr" -type "double3" 7.3703338584298059 5.0759466646400053 -142.43920317313547 ;
 	setAttr ".rst" -type "double3" -383.85501952283266 585.63030177130724 -49.533717391914223 ;
 	setAttr ".rsrr" -type "double3" 7.3703338584299001 5.0759466646399778 -142.43920317313547 ;
 	setAttr -k on ".w0";
@@ -5628,7 +5628,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_04_Ctrl_Grp_parentConstraint
 		-1.7763568394002505e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -7.9513867036587939e-16 -5.9635400277440939e-16 
 		4.4726550208080709e-16 ;
-	setAttr ".lr" -type "double3" 3.4775155974999263 0.10815263463566835 -148.9588891035236 ;
+	setAttr ".lr" -type "double3" 3.4775155975000613 0.10815263463590659 -148.9588891035236 ;
 	setAttr ".rst" -type "double3" -394.49388034480836 584.51967981745793 -34.063614146089243 ;
 	setAttr ".rsrr" -type "double3" 3.4775155975001382 0.10815263463586755 -148.95888910352363 ;
 	setAttr -k on ".w0";
@@ -5727,7 +5727,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_02_Ctrl_Grp_parentConstraint
 	setAttr ".tg[0].tot" -type "double3" 16.392583479778978 -3.4106051316484809e-13 
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -0.45179562788889288 -1.3212812050996947 5.6118359528300523 ;
-	setAttr ".lr" -type "double3" 4.1549942766131664 3.1166372883266953 -161.17618111753666 ;
+	setAttr ".lr" -type "double3" 4.154994276613249 3.1166372883269573 -161.17618111753666 ;
 	setAttr ".rst" -type "double3" -371.31604003906267 595.97760009765648 -33.484355926513899 ;
 	setAttr ".rsrr" -type "double3" 4.1549942766133308 3.1166372883269342 -161.17618111753666 ;
 	setAttr -k on ".w0";
@@ -5799,7 +5799,7 @@ createNode parentConstraint -n "R_Hand_FK_Ctrl_Grp_parentConstraint1" -p "R_Hand
 		4.4337866711430252e-12 ;
 	setAttr ".tg[0].tor" -type "double3" -5.0864026819967349e-14 5.6715750472191216e-15 
 		7.9513867036587899e-16 ;
-	setAttr ".lr" -type "double3" -90.210790652241528 4.8236073344711432 2.7904260817059132 ;
+	setAttr ".lr" -type "double3" -90.210790652241528 4.8236073344708714 2.7904260817059146 ;
 	setAttr ".rst" -type "double3" -293.68296712827947 598.05653761733265 -24.416792063163083 ;
 	setAttr ".rsrr" -type "double3" -90.210790652241528 4.8236073344708723 2.7904260817059132 ;
 	setAttr -k on ".w0";
@@ -5900,7 +5900,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_04_FK_Ctrl_Grp_parentConstra
 		6.2172489379008766e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 5.963540027744093e-16 1.987846675914698e-16 
 		1.8946663629811964e-15 ;
-	setAttr ".lr" -type "double3" 1.661563995658341 1.4767496171717067 -154.72394598747692 ;
+	setAttr ".lr" -type "double3" 1.6615639956584618 1.4767496171719516 -154.7239459874769 ;
 	setAttr ".rst" -type "double3" -396.73321461622419 587.7389680212965 -17.9837676702974 ;
 	setAttr ".rsrr" -type "double3" 1.6615639956585742 1.4767496171719623 -154.72394598747692 ;
 	setAttr -k on ".w0";
@@ -5995,7 +5995,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_01_Ctrl_Grp_parentConstraint
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -56.452437111866061 24.275616762852813 3.8315471353769226 ;
 	setAttr ".tg[0].tor" -type "double3" -86.74280028078023 9.7326807387392602 162.55883034116366 ;
-	setAttr ".lr" -type "double3" 5.6361532510966788 12.396557532632954 -167.17754498217232 ;
+	setAttr ".lr" -type "double3" 5.6361532510967338 12.396557532633221 -167.17754498217229 ;
 	setAttr ".rst" -type "double3" -352.0909966339492 598.95634552923252 -43.873318308184494 ;
 	setAttr ".rsrr" -type "double3" 5.636153251096836 12.396557532633235 -167.17754498217229 ;
 	setAttr -k on ".w0";
@@ -6091,7 +6091,7 @@ createNode parentConstraint -n "R_Finger_02_Knuckle_02_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 14.959214013129554 0 1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 0.1744080140984606 1.4117876092408781 8.4846066478781985 ;
-	setAttr ".lr" -type "double3" -6.9225795751273393 -0.44283440735059071 -173.18801407045981 ;
+	setAttr ".lr" -type "double3" -6.9225795751273065 -0.44283440735031998 -173.18801407045979 ;
 	setAttr ".rst" -type "double3" -366.50067138671903 598.27490234374977 -2.8368043899536732 ;
 	setAttr ".rsrr" -type "double3" -6.9225795751272079 -0.44283440735032742 -173.18801407045981 ;
 	setAttr -k on ".w0";
@@ -6191,7 +6191,7 @@ createNode parentConstraint -n "R_Finger_02_Knuckle_03_FK_Ctrl_Grp_parentConstra
 	setAttr ".tg[0].tot" -type "double3" 15.384717978472509 -2.2737367544323206e-13 
 		-2.8421709430404007e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 0.2614945489577829 0.774854989820006 11.607880525205672 ;
-	setAttr ".lr" -type "double3" -6.6114951756122844 1.7250425991422418 -161.75703075111258 ;
+	setAttr ".lr" -type "double3" -6.6114951756121991 1.7250425991425002 -161.75703075111258 ;
 	setAttr ".rst" -type "double3" -381.77632802086896 596.45014947699667 -2.7178983431717745 ;
 	setAttr ".rsrr" -type "double3" -6.611495175612105 1.7250425991424727 -161.75703075111258 ;
 	setAttr -k on ".w0";
@@ -6286,7 +6286,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_01_FK_Ctrl_Grp_parentConstra
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -24.302740018197596 -4.3714740857020615 1.0373615224029891 ;
 	setAttr ".tg[0].tor" -type "double3" -92.808151213354535 0.21004409105694893 -94.823639824327842 ;
-	setAttr ".lr" -type "double3" 180 -89.999999999999702 0 ;
+	setAttr ".lr" -type "double3" 180 -89.999999999999915 0 ;
 	setAttr ".rst" -type "double3" -317.5553729110469 597.94766832871699 -18.021053902237259 ;
 	setAttr ".rsrr" -type "double3" 180 -89.999999999999986 0 ;
 	setAttr -k on ".w0";
@@ -8989,7 +8989,7 @@ createNode joint -n "L_Leg_01_IK_Jnt" -p "L_Leg_Clav_FK_Jnt";
 	setAttr ".oc" 2;
 	setAttr ".ove" yes;
 	setAttr ".ovc" 13;
-	setAttr ".r" -type "double3" 5.9779952682852954e-16 -2.2014454500825374e-14 0.00019933374958036921 ;
+	setAttr ".r" -type "double3" 5.9780111820547729e-16 -2.2014513121605841e-14 0.00019933557798649086 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -3.8449011938315918e-17 -1.5518351520423322e-14 -2.7752203202027847e-15 ;
@@ -9000,7 +9000,7 @@ createNode joint -n "L_Leg_02_IK_Jnt" -p "L_Leg_01_IK_Jnt";
 	setAttr ".uoc" 1;
 	setAttr ".oc" 3;
 	setAttr ".t" -type "double3" 149.30548095703125 0 -1.4210854715202004e-14 ;
-	setAttr ".r" -type "double3" -1.6792126267931478e-19 -2.7090526569178657e-18 -0.00036146584222692199 ;
+	setAttr ".r" -type "double3" -1.6792235583239961e-19 -2.7090702931881655e-18 -0.00036146819533869703 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0 0 2.8210225678700498 ;
@@ -9021,7 +9021,7 @@ createNode joint -n "L_Foot_01_IK_Jnt" -p "L_Leg_03_IK_Jnt";
 	setAttr ".uoc" 1;
 	setAttr ".oc" 5;
 	setAttr ".t" -type "double3" 8.5265128291212022e-14 -7.1054273576010019e-15 0 ;
-	setAttr ".r" -type "double3" 4.0383802176721519e-15 2.1478161636694765e-07 -1.1420693430974803e-05 ;
+	setAttr ".r" -type "double3" -2.1420081191631804e-14 2.1492237807351083e-07 -1.14206907828924e-05 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -9033,7 +9033,7 @@ createNode joint -n "L_Foot_02_IK_Jnt" -p "L_Foot_01_IK_Jnt";
 	setAttr ".uoc" 1;
 	setAttr ".oc" 6;
 	setAttr ".t" -type "double3" 54.969556725686665 -3.5527136788005009e-15 6.3948846218409017e-14 ;
-	setAttr ".r" -type "double3" -2.1278296064634216e-13 2.7229221618453968e-07 6.8247594131342695e-06 ;
+	setAttr ".r" -type "double3" -2.1302314172965506e-13 2.7038045790332658e-07 6.7712221250753378e-06 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -9075,7 +9075,7 @@ createNode orientConstraint -n "L_Leg_03_IK_Jnt_orientConstraint1" -p "L_Leg_03_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 89.996834650835694 -89.155547058179039 -2.8057773023597341 ;
+	setAttr ".lr" -type "double3" 89.996834650836135 -89.155547058179039 -2.8057773018351577 ;
 	setAttr ".o" -type "double3" -89.999953293115567 2.8091044398290324 -89.15554477043402 ;
 	setAttr ".rsrr" -type "double3" 2.2263882770244617e-14 9.5416640443905471e-15 1.5902773407317587e-14 ;
 	setAttr -k on ".w0";
@@ -9250,7 +9250,7 @@ createNode parentConstraint -n "L_Foot_02_RK_Jnt_parentConstraint1" -p "L_Foot_0
 	setAttr ".tg[1].tot" -type "double3" -2.1316282072803006e-14 -2.8954616482224083e-13 
 		0 ;
 	setAttr ".tg[1].tor" -type "double3" 0 0 1.5902773407317584e-14 ;
-	setAttr ".lr" -type "double3" 0 0 6.8247594161160914e-06 ;
+	setAttr ".lr" -type "double3" 0 0 6.7712221251349689e-06 ;
 	setAttr ".rst" -type "double3" 54.969556725686672 0 7.815970093361102e-14 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -9300,7 +9300,7 @@ createNode parentConstraint -n "L_Foot_01_RK_Jnt_parentConstraint1" -p "L_Foot_0
 		7.1054273576010019e-15 ;
 	setAttr ".tg[1].tor" -type "double3" -3.2998254820183994e-14 1.3914926731402889e-14 
 		1.5443083863512313e-14 ;
-	setAttr ".lr" -type "double3" 3.3147344826570054e-14 -1.5107631433343158e-14 -1.1420693420749833e-05 ;
+	setAttr ".lr" -type "double3" 3.2849167805370759e-14 -1.4908846795470063e-14 -1.1420690778820845e-05 ;
 	setAttr ".rst" -type "double3" 7.815970093361102e-14 -1.0658141036401503e-14 0 ;
 	setAttr ".rsrr" -type "double3" 1.6151254241806921e-14 -6.5598940305185035e-15 -4.4415949164969116e-16 ;
 	setAttr -k on ".w0";
@@ -9346,7 +9346,7 @@ createNode parentConstraint -n "L_Leg_03_RK_Jnt_parentConstraint1" -p "L_Leg_03_
 		0 ;
 	setAttr ".tg[1].tot" -type "double3" -3.1263880373444408e-13 2.1316282072803006e-14 
 		1.4210854715202004e-14 ;
-	setAttr ".lr" -type "double3" 0 0 0.00016213209287092558 ;
+	setAttr ".lr" -type "double3" 0 0 0.00016213261789144794 ;
 	setAttr ".rst" -type "double3" 183.54097711071142 3.801403636316536e-13 -9.2370555648813024e-14 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -9392,7 +9392,7 @@ createNode parentConstraint -n "L_Leg_02_RK_Jnt_parentConstraint1" -p "L_Leg_02_
 	setAttr ".tg[1].tot" -type "double3" -4.8316906031686813e-13 3.907985046680551e-14 
 		2.1316282072803006e-14 ;
 	setAttr ".tg[1].tor" -type "double3" 0 0 -2.7829853462805764e-15 ;
-	setAttr ".lr" -type "double3" 0 0 -0.00036146584222697219 ;
+	setAttr ".lr" -type "double3" 0 0 -0.00036146819533888454 ;
 	setAttr ".rst" -type "double3" 149.30548648962628 1.7763568394002505e-15 1.4210854715202004e-14 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -9447,7 +9447,7 @@ createNode parentConstraint -n "joint5_parentConstraint1" -p "L_Lower_Leg_Twist_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 0 0 -4.4102629980239499e-07 ;
+	setAttr ".lr" -type "double3" 0 0 -4.4102630139267235e-07 ;
 	setAttr ".rst" -type "double3" 91.770484451583883 -0.00025968734782111369 -1.1368683772161603e-13 ;
 	setAttr ".rsrr" -type "double3" 0 0 -4.4102629980239499e-07 ;
 	setAttr -k on ".w0";
@@ -9482,7 +9482,7 @@ createNode parentConstraint -n "joint4_parentConstraint1" -p "L_Lower_Leg_Twist_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 0 0 -4.4102629900723207e-07 ;
+	setAttr ".lr" -type "double3" 0 0 -4.4102630059750943e-07 ;
 	setAttr ".rst" -type "double3" 183.54096984863321 3.5882408155885059e-13 -1.0658141036401503e-13 ;
 	setAttr ".rsrr" -type "double3" 0 0 -4.4102629900723207e-07 ;
 	setAttr -k on ".w0";
@@ -9591,7 +9591,7 @@ createNode parentConstraint -n "L_Leg_01_RK_Jnt_parentConstraint1" -p "L_Leg_01_
 		-7.1054273576010019e-15 ;
 	setAttr ".tg[1].tot" -type "double3" -2.2737367544323206e-13 1.1546319456101628e-14 
 		-1.4210854715202004e-14 ;
-	setAttr ".lr" -type "double3" 0 0 0.00019933374958036923 ;
+	setAttr ".lr" -type "double3" 0 0 0.00019933557798649086 ;
 	setAttr ".rst" -type "double3" 22.207270341765593 -1.7763568394002505e-15 0 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -9963,7 +9963,7 @@ createNode joint -n "R_Leg_01_IK_Jnt" -p "R_Leg_Clav_FK_Jnt";
 	setAttr ".oc" 2;
 	setAttr ".ove" yes;
 	setAttr ".ovc" 13;
-	setAttr ".r" -type "double3" 1.3795793830258884e-14 8.9422419636224915e-15 0.00021924036156552608 ;
+	setAttr ".r" -type "double3" 1.3795795343945399e-14 8.9421862221440499e-15 0.00021924036156552608 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".ssc" no;
@@ -9972,7 +9972,7 @@ createNode joint -n "R_Leg_02_IK_Jnt" -p "R_Leg_01_IK_Jnt";
 	rename -uid "892CD741-4165-D41D-5F49-D48F2A1B1CC7";
 	setAttr ".uoc" 1;
 	setAttr ".oc" 3;
-	setAttr ".r" -type "double3" 0 0 -0.00039754970052668242 ;
+	setAttr ".r" -type "double3" 0 0 -0.00039755228898425397 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0 0 2.8210225678698504 ;
@@ -9991,7 +9991,7 @@ createNode joint -n "R_Foot_01_IK_Jnt" -p "R_Leg_03_IK_Jnt";
 	setAttr ".uoc" 1;
 	setAttr ".oc" 5;
 	setAttr ".t" -type "double3" 2.6672450204046072e-05 -5.8793607848883767e-07 6.9038294725487503e-07 ;
-	setAttr ".r" -type "double3" -5.2680999856870011e-14 -6.2116815561650862e-08 3.3060676167813953e-06 ;
+	setAttr ".r" -type "double3" -5.2691823946020161e-14 -6.2492122842830083e-08 3.3060605439236485e-06 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -10003,7 +10003,7 @@ createNode joint -n "R_Foot_02_IK_Jnt" -p "R_Foot_01_IK_Jnt";
 	setAttr ".uoc" 1;
 	setAttr ".oc" 6;
 	setAttr ".t" -type "double3" -54.969573791404301 0 0 ;
-	setAttr ".r" -type "double3" -5.941832349966642e-07 -6.9918305872372003e-08 -1.7061152325206246e-06 ;
+	setAttr ".r" -type "double3" -5.9419552465262833e-07 -7.0411123197908709e-08 -1.7060949650781389e-06 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -10043,7 +10043,7 @@ createNode orientConstraint -n "R_Leg_03_IK_Jnt_orientConstraint1" -p "R_Leg_03_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -90.003164953699496 -89.155547058180687 -2.8057615205352602 ;
+	setAttr ".lr" -type "double3" -90.003164953699496 -89.155547058180687 -2.8057615179469946 ;
 	setAttr ".o" -type "double3" 90.000046701040048 -2.8088788011544734 89.155544770905493 ;
 	setAttr ".rsrr" -type "double3" -9.5416640443905503e-15 1.2722218725854067e-14 6.361109362927032e-15 ;
 	setAttr -k on ".w0";
@@ -10219,7 +10219,7 @@ createNode parentConstraint -n "R_Foot_02_RK_Jnt_parentConstraint1" -p "R_Foot_0
 	setAttr ".tg[1].tot" -type "double3" -6.3380412029800937e-12 9.5923269327613525e-13 
 		3.3395508580724709e-13 ;
 	setAttr ".tg[1].tor" -type "double3" 0 0 6.3611093629270335e-15 ;
-	setAttr ".lr" -type "double3" 0 0 -1.7061152286745307e-06 ;
+	setAttr ".lr" -type "double3" 0 0 -1.7060949621801002e-06 ;
 	setAttr ".rst" -type "double3" -54.969573791404315 7.1054273576010019e-15 7.1054273576010019e-15 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -10269,7 +10269,7 @@ createNode parentConstraint -n "R_Foot_01_RK_Jnt_parentConstraint1" -p "R_Foot_0
 		2.4868995751603507e-13 ;
 	setAttr ".tg[1].tor" -type "double3" -7.1562480332929123e-14 7.3152757673660895e-14 
 		-1.6706236185638858e-12 ;
-	setAttr ".lr" -type "double3" 7.2755186187809397e-14 -7.454425244585364e-14 3.3060693289115867e-06 ;
+	setAttr ".lr" -type "double3" 7.2407313025264036e-14 -7.4345467768221233e-14 3.306062243474379e-06 ;
 	setAttr ".rst" -type "double3" 7.1054273576010019e-15 0 -1.4210854715202004e-14 ;
 	setAttr ".rsrr" -type "double3" 3.6228505668545094e-14 -3.7371517507196593e-14 8.5159972798271885e-13 ;
 	setAttr -k on ".w0";
@@ -10316,7 +10316,7 @@ createNode parentConstraint -n "R_Leg_03_RK_Jnt_parentConstraint1" -p "R_Leg_03_
 	setAttr ".tg[1].tot" -type "double3" 2.6672450019304961e-05 -5.8793058954620392e-07 
 		6.9038292593859296e-07 ;
 	setAttr ".tg[1].tor" -type "double3" 0 0 0.00022563867452148737 ;
-	setAttr ".lr" -type "double3" 0 0 -4.7329335355194861e-05 ;
+	setAttr ".lr" -type "double3" 0 0 -4.7326747089767268e-05 ;
 	setAttr ".rst" -type "double3" -183.54086244596215 3.5527136788005009e-15 0 ;
 	setAttr ".rsrr" -type "double3" 0 0 2.4265706493099341e-20 ;
 	setAttr -k on ".w0";
@@ -10362,7 +10362,7 @@ createNode parentConstraint -n "R_Leg_02_RK_Jnt_parentConstraint1" -p "R_Leg_02_
 	setAttr ".tg[1].tot" -type "double3" 2.6671026745361814e-05 0.00072222127585774842 
 		6.903829188331656e-07 ;
 	setAttr ".tg[1].tor" -type "double3" 0 0 0.00022563867452267996 ;
-	setAttr ".lr" -type "double3" 0 0 0.00010548921568699251 ;
+	setAttr ".lr" -type "double3" 0 0 0.00010548662723033405 ;
 	setAttr ".rst" -type "double3" -149.30521841476533 1.7763568394002505e-15 2.8421709430404007e-14 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -11183,7 +11183,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_03_FK_Jnt_parentConstraint1"
 	setAttr ".tg[0].tot" -type "double3" 4.2632564145606011e-14 0 2.5757174171303632e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -6.5996509640367925e-14 2.2661452105427551e-14 
 		-1.1066715166068857e-14 ;
-	setAttr ".lr" -type "double3" 2.8003790046948302e-14 -2.9134377843874795e-14 2.7974282947852692e-14 ;
+	setAttr ".lr" -type "double3" 1.1479814553407373e-14 -2.1046326681246868e-14 3.7842078087510503e-14 ;
 	setAttr ".rst" -type "double3" 9.9023653286278375 0 -1.7763568394002505e-15 ;
 	setAttr ".rsrr" -type "double3" 6.5971661556919043e-14 -2.3816887985802989e-14 1.7868878010214449e-14 ;
 	setAttr -k on ".w0";
@@ -11226,7 +11226,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_02_FK_Jnt_parentConstraint1"
 		1.9539925233402755e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -9.9938991631611379e-14 1.2324649390671127e-14 
 		-6.0947689684587753e-15 ;
-	setAttr ".lr" -type "double3" 6.2859439104940087e-14 -2.5677388234041898e-14 1.6756926275874665e-14 ;
+	setAttr ".lr" -type "double3" 4.4857002646187605e-14 -2.0560236048777104e-14 1.2986229612498979e-14 ;
 	setAttr ".rst" -type "double3" 16.786676296118571 4.5474735088646412e-13 0 ;
 	setAttr ".rsrr" -type "double3" 9.9758843026606671e-14 -1.3223839410479422e-14 7.6458329274976734e-15 ;
 	setAttr -k on ".w0";
@@ -11269,7 +11269,7 @@ createNode parentConstraint -n "L_Finger_03_Knuckle_01_FK_Jnt_parentConstraint1"
 		2.1316282072803006e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -5.8343299938096362e-14 6.1374766118866298e-15 
 		-1.2722218725854067e-14 ;
-	setAttr ".lr" -type "double3" 2.5096564283423058e-14 -2.0276036094329924e-14 1.9083328088781094e-14 ;
+	setAttr ".lr" -type "double3" -6.9450393239769774e-15 -1.8288189418415221e-14 1.1927080055488189e-14 ;
 	setAttr ".rst" -type "double3" 61.790816540397202 1.2716250911869125 -4.6802288096415623 ;
 	setAttr ".rsrr" -type "double3" 5.7573009351179439e-14 -7.553817368475863e-15 1.5902773407317581e-14 ;
 	setAttr -k on ".w0";
@@ -11394,7 +11394,7 @@ createNode parentConstraint -n "L_Figner_02_Knuckle_03_FK_Jnt_parentConstraint1"
 		-2.8421709430404007e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -6.5002586302410562e-14 1.8288189418415214e-14 
 		-5.0395019244868692e-15 ;
-	setAttr ".lr" -type "double3" 3.468792449471147e-14 -2.7134107126235623e-14 7.6551509587910245e-15 ;
+	setAttr ".lr" -type "double3" 3.8228776386184525e-14 -2.4804599302898096e-14 3.4672782693859771e-14 ;
 	setAttr ".rst" -type "double3" 15.384717978472622 1.1368683772161603e-13 -2.8421709430404007e-14 ;
 	setAttr ".rsrr" -type "double3" 6.4828649718268062e-14 -1.8847271296016229e-14 9.0606206788713341e-15 ;
 	setAttr -k on ".w0";
@@ -11436,7 +11436,7 @@ createNode parentConstraint -n "L_Figner_02_Knuckle_02_FK_Jnt_parentConstraint1"
 	setAttr ".tg[0].tot" -type "double3" 0 -3.4106051316484809e-13 -4.2632564145606011e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -3.3445520322264773e-14 3.776908684237926e-15 
 		-1.2866648210900995e-15 ;
-	setAttr ".lr" -type "double3" 1.2125864723079656e-14 -1.7686399897386358e-14 9.3665627063363446e-15 ;
+	setAttr ".lr" -type "double3" 8.324107955392795e-15 -1.5402705727907795e-14 2.0550529766179858e-14 ;
 	setAttr ".rst" -type "double3" 14.959214013129667 -1.1368683772161603e-13 0 ;
 	setAttr ".rsrr" -type "double3" 3.3358552030193523e-14 -4.6714396883995409e-15 2.7628933413042896e-15 ;
 	setAttr -k on ".w0";
@@ -11478,7 +11478,7 @@ createNode parentConstraint -n "L_Figner_02_Knuckle_01_FK_Jnt_parentConstraint1"
 	setAttr ".tg[0].tot" -type "double3" 0 -2.2737367544323206e-13 4.2632564145606011e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -2.7829853462805755e-14 -3.3793393490549872e-15 
 		-8.7465253740246719e-15 ;
-	setAttr ".lr" -type "double3" 1.9897102821733677e-14 -1.5902773407317587e-14 1.1131941385122306e-14 ;
+	setAttr ".lr" -type "double3" -4.3713990807536656e-14 -1.3119788061036998e-14 2.0276036094329924e-14 ;
 	setAttr ".rst" -type "double3" 59.368318987976238 15.905016668372767 -2.6015066200553747 ;
 	setAttr ".rsrr" -type "double3" 2.5518981702054934e-14 1.192708005548818e-15 3.3793393490549868e-15 ;
 	setAttr -k on ".w0";
@@ -11603,7 +11603,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_03_FK_Jnt_parentConstraint1"
 		3.5527136788005009e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -7.4743035014392605e-14 2.7829853462805777e-14 
 		1.0616343653556935e-14 ;
-	setAttr ".lr" -type "double3" 4.209265336249373e-14 -3.1482521729799037e-14 9.0509143962740973e-15 ;
+	setAttr ".lr" -type "double3" 9.4422717105947439e-16 -3.1296161103932027e-14 2.5810946682579906e-14 ;
 	setAttr ".rst" -type "double3" 10.10192220366261 -1.1368683772161603e-13 3.5527136788005009e-15 ;
 	setAttr ".rsrr" -type "double3" 7.5090908182677718e-14 -2.7121683084511154e-14 -6.3145192064603015e-15 ;
 	setAttr -k on ".w0";
@@ -11646,7 +11646,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_02_FK_Jnt_parentConstraint1"
 		2.1316282072803006e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -1.0157896513924102e-13 1.8089404750823754e-14 
 		-1.4147877513736641e-15 ;
-	setAttr ".lr" -type "double3" 8.5402862813985213e-14 -2.7050244844595486e-14 1.7792004252044307e-14 ;
+	setAttr ".lr" -type "double3" 3.4725196619884875e-14 -3.5352610726970456e-14 9.2869711890389687e-15 ;
 	setAttr ".rst" -type "double3" 16.39258347977875 2.2737367544323206e-13 2.1316282072803006e-14 ;
 	setAttr ".rsrr" -type "double3" 1.0169078151476127e-13 -1.7328432195200159e-14 3.6270436809365293e-15 ;
 	setAttr -k on ".w0";
@@ -11689,7 +11689,7 @@ createNode parentConstraint -n "L_Finger_04_Knuckle_01_FK_Jnt_parentConstraint1"
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -3.975693351829393e-14 1.1529510720305252e-14 
 		0 ;
-	setAttr ".lr" -type "double3" 4.5198663793610429e-14 -2.4885355574107129e-14 2.3854160110976362e-14 ;
+	setAttr ".lr" -type "double3" 3.5719119957842221e-15 -3.5756392083015629e-14 3.1805546814635156e-15 ;
 	setAttr ".rst" -type "double3" 60.720188746075735 -12.811864980598912 -4.7338123508508261 ;
 	setAttr ".rsrr" -type "double3" 4.4318109836388854e-14 -1.7008513120795132e-14 6.3611093629270256e-15 ;
 	setAttr -k on ".w0";
@@ -11814,7 +11814,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_03_FK_Jnt_parentConstraint1"
 		-2.8421709430404007e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -5.267793691173946e-14 2.9817700138720461e-14 
 		-5.2926417746228823e-15 ;
-	setAttr ".lr" -type "double3" 1.9878466759146981e-14 -1.9580289757759776e-14 -5.8268755687749619e-15 ;
+	setAttr ".lr" -type "double3" -3.3047950987081846e-14 -3.3718849240203046e-14 1.8980829744554252e-14 ;
 	setAttr ".rst" -type "double3" 8.9413063290381274 -2.2737367544323206e-13 -7.1054273576010019e-15 ;
 	setAttr ".rsrr" -type "double3" 5.3075506246922426e-14 -2.8873472967660988e-14 1.7064421308555217e-14 ;
 	setAttr -k on ".w0";
@@ -11857,7 +11857,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_02_FK_Jnt_parentConstraint1"
 		2.1316282072803006e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -6.5996509640367925e-14 2.3059021440610497e-14 
 		8.2868358302193967e-15 ;
-	setAttr ".lr" -type "double3" 3.3694001156754133e-14 -2.0766785742446359e-14 7.7650260777911792e-17 ;
+	setAttr ".lr" -type "double3" -6.1871727787845004e-15 -4.9068752790781873e-14 7.395410836488903e-15 ;
 	setAttr ".rst" -type "double3" 14.826746018059936 0 -4.2632564145606011e-14 ;
 	setAttr ".rsrr" -type "double3" 6.6294686641755174e-14 -2.0741937658997424e-14 -3.2116147857746958e-15 ;
 	setAttr -k on ".w0";
@@ -11900,7 +11900,7 @@ createNode parentConstraint -n "L_Finger_05_Knuckle_01_FK_Jnt_parentConstraint1"
 		1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -6.2020816288538538e-14 1.4213103732790092e-14 
 		0 ;
-	setAttr ".lr" -type "double3" 4.6515612216403916e-14 -2.4649298781342254e-14 1.4312496066585811e-14 ;
+	setAttr ".lr" -type "double3" 4.0750856856251311e-14 -5.7249984266343308e-14 -4.7708320221952957e-15 ;
 	setAttr ".rst" -type "double3" 56.452837356371617 -24.27568427114393 -3.8314326911404351 ;
 	setAttr ".rsrr" -type "double3" 7.792358969585615e-14 -2.4649298781342251e-14 4.7708320221952586e-15 ;
 	setAttr -k on ".w0";
@@ -12025,7 +12025,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_03_FK_Jnt_parentConstraint1"
 		-5.6843418860808015e-13 ;
 	setAttr ".tg[0].tor" -type "double3" 5.4069429584879763e-14 -2.2263882770244617e-14 
 		-5.4069429584879788e-14 ;
-	setAttr ".lr" -type "double3" -9.0413123016517324e-09 1.0627505744756908e-10 4.2092941202684022e-08 ;
+	setAttr ".lr" -type "double3" -8.3091991053234408e-14 8.0309005706953764e-14 -4.6913181551586931e-14 ;
 	setAttr ".rst" -type "double3" 16.281208909916415 5.6843418860808015e-14 -2.2737367544323206e-13 ;
 	setAttr ".rsrr" -type "double3" -4.0949641523842781e-14 1.2722218725854092e-14 6.9972202992197363e-14 ;
 	setAttr -k on ".w0";
@@ -12068,7 +12068,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_02_FK_Jnt_parentConstraint1"
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" 3.6576378836830441e-14 6.9972202992197363e-14 
 		-6.3611093629270335e-14 ;
-	setAttr ".lr" -type "double3" -1.1907308144467366e-08 -2.4715910724865732e-08 3.3179994897805751e-08 ;
+	setAttr ".lr" -type "double3" -6.0430538947806853e-14 4.4527765540489216e-14 -4.6118042881221026e-14 ;
 	setAttr ".rst" -type "double3" 22.116590438518831 3.6323140408875361 7.2014432912496318 ;
 	setAttr ".rsrr" -type "double3" -4.9298597562684552e-14 -6.6791648310733855e-14 
 		5.5659706925611586e-14 ;
@@ -12112,7 +12112,7 @@ createNode parentConstraint -n "L_Finger_01_Knuckle_01_FK_Jnt_parentConstraint1"
 		5.6843418860808015e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 1.2324649390671124e-14 4.9685295861358506e-14 
 		1.9953011009493768e-14 ;
-	setAttr ".lr" -type "double3" -1.2722614954720718e-14 -4.3040169227093846e-08 1.054932737857187e-09 ;
+	setAttr ".lr" -type "double3" -1.9083328088781097e-14 -1.272221872585407e-14 -1.9083328088781097e-14 ;
 	setAttr ".rst" -type "double3" 24.303140262703209 4.3714065774109443 -1.0372470781663878 ;
 	setAttr ".rsrr" -type "double3" -1.5902773407317574e-14 -3.4986101496098688e-14 
 		-2.5444437451708128e-14 ;
@@ -12191,7 +12191,6 @@ createNode parentConstraint -n "L_Arm_03_RK_Jnt_parentConstraint1" -p "L_Arm_03_
 		2.5810835040829261e-05 ;
 	setAttr ".tg[1].tor" -type "double3" 1.1389006797303694e-05 -1.823787317939737e-06 
 		-3.6252454085400024e-13 ;
-	setAttr ".lr" -type "double3" 5.7920882222816034e-14 2.9607119798569516e-13 3.6252453901030825e-13 ;
 	setAttr ".rst" -type "double3" 119.10757378904668 2.1316282072803006e-14 -4.5474735088646412e-13 ;
 	setAttr ".rsrr" -type "double3" 4.4014947997198696e-21 3.5835392572038611e-20 1.8126227042699658e-13 ;
 	setAttr -k on ".w0";
@@ -12373,7 +12372,6 @@ createNode parentConstraint -n "L_Arm_02_RK_Jnt_parentConstraint1" -p "L_Arm_02_
 		2.2019510879545123e-05 ;
 	setAttr ".tg[1].tor" -type "double3" 1.138900679716897e-05 -1.8237873187094261e-06 
 		-1.797013395026888e-13 ;
-	setAttr ".lr" -type "double3" 5.7889746891563995e-14 2.9660291748448423e-13 1.5003124031923731e-06 ;
 	setAttr ".rst" -type "double3" 90.710716017677754 -1.0658141036401503e-14 4.5474735088646412e-13 ;
 	setAttr ".rsrr" -type "double3" 4.4444983944678194e-21 1.7617918057156836e-20 8.9055531080978469e-14 ;
 	setAttr -k on ".w0";
@@ -12402,6 +12400,8 @@ createNode joint -n "L_Upper_Arm_Twist_01_Jnt" -p "L_Arm_01_RK_Jnt";
 	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 16;
+	setAttr ".t" -type "double3" -1.4210854715202004e-14 7.1054273576010019e-15 0 ;
+	setAttr ".r" -type "double3" -0.98228524063755085 1.5593871771362278 -3.89518396818913 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -12416,7 +12416,7 @@ createNode joint -n "L_Upper_Arm_Twist_01_Corrective_Jnt" -p "L_Upper_Arm_Twist_
 	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 16;
-	setAttr ".r" -type "double3" 0 0 -1.4787792298011734e-06 ;
+	setAttr ".r" -type "double3" -0.098228529095649719 0 -1.4787792298011734e-06 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -12426,27 +12426,7 @@ createNode joint -n "L_Upper_Arm_Twist_01_Corrective_Jnt" -p "L_Upper_Arm_Twist_
 		 0.074619697473074578 -1.2679853553850681e-09 0.99721206408116969 0 -0.048991535759299383 -0.99879246603804805 0.0036659527520000509 0
 		 84.788976248080402 608.29111576271271 -27.671695896190403 1;
 	setAttr ".radi" 5;
-createNode parentConstraint -n "L_Upper_Arm_Twist_01_Jnt_parentConstraint1" -p "L_Upper_Arm_Twist_01_Jnt";
-	rename -uid "CE8F68B3-4569-4C15-F6A8-A4886614A7EC";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Aim_LocatorW0" 
-		-dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 0 0 -1.4787792298011736e-06 ;
-	setAttr ".rst" -type "double3" 0 7.1054273576010019e-15 0 ;
-	setAttr ".rsrr" -type "double3" 0 0 -1.4787792298011734e-06 ;
-	setAttr -k on ".w0";
-createNode joint -n "L_Upper_Arm_Twist_02_Jnt" -p "L_Arm_01_RK_Jnt";
+createNode joint -n "L_Upper_Arm_Twist_02_Jnt" -p "L_Upper_Arm_Twist_01_Jnt";
 	rename -uid "59756FED-4D79-F054-8D59-30B0EABAB6D7";
 	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
@@ -12454,7 +12434,7 @@ createNode joint -n "L_Upper_Arm_Twist_02_Jnt" -p "L_Arm_01_RK_Jnt";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 0 0 1.4787792298011742e-06 ;
+	setAttr ".jo" -type "double3" 0.87444982990638453 -1.622305846929579 3.8694347550836432 ;
 	setAttr ".ssc" no;
 	setAttr ".bps" -type "matrix" 0.99600789664187506 -0.049128502782342202 -0.074529591716265817 0
 		 0.074619697473074578 -1.2679853553850681e-09 0.99721206408116969 0 -0.048991535759299383 -0.99879246603804805 0.0036659527520000509 0
@@ -12476,7 +12456,7 @@ createNode parentConstraint -n "L_Upper_Arm_Twist_02_Jnt_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 0 0 -1.4787792298011744e-06 ;
+	setAttr ".lr" -type "double3" -0.49114263057707458 -6.4084317249425137e-16 -1.4787792312358782e-06 ;
 	setAttr ".rst" -type "double3" 45.355358123779368 -1.4210854715202004e-14 2.2737367544323206e-13 ;
 	setAttr ".rsrr" -type "double3" 0 0 -1.4787792298011744e-06 ;
 	setAttr -k on ".w0";
@@ -12504,7 +12484,7 @@ createNode parentConstraint -n "L_Arm_01_RK_Jnt_parentConstraint1" -p "L_Arm_01_
 		2.201951053848461e-05 ;
 	setAttr ".tg[1].tor" -type "double3" 1.1534109242174682e-05 3.975693351829396e-16 
 		-1.6211400966018372e-15 ;
-	setAttr ".lr" -type "double3" 1.0361650797163222e-14 8.0756404923891845e-17 -1.478779226790673e-06 ;
+	setAttr ".lr" -type "double3" -1.2424041724466862e-16 -2.5845894498851751e-33 -2.3838630058820793e-15 ;
 	setAttr ".rst" -type "double3" 75.368067636940651 -6.3948846218409017e-14 -1.5916157281026244e-12 ;
 	setAttr ".rsrr" -type "double3" -6.2120208622334312e-17 -2.3295078233375367e-18 
 		1.5530052155583578e-18 ;
@@ -12945,7 +12925,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_03_FK_Jnt_parentConstraint1"
 		1.6742668863756194e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -3.1576944446904963e-13 -3.9756933518293952e-15 
 		180 ;
-	setAttr ".lr" -type "double3" 3.901646063151574e-13 7.5786654519247636e-15 6.608037192200838e-15 ;
+	setAttr ".lr" -type "double3" 3.8415137012051541e-13 2.8301967048335489e-14 6.8565180266902441e-15 ;
 	setAttr ".rst" -type "double3" -9.9029775421735167 -3.4106051316484809e-13 0 ;
 	setAttr ".rsrr" -type "double3" 3.1529733088352007e-13 3.714788475615575e-15 6.1747487370600422e-15 ;
 	setAttr -k on ".w0";
@@ -12988,7 +12968,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_02_FK_Jnt_parentConstraint1"
 		1.3315942494429578e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 2.9646248362922819e-12 -1.9083328088781101e-14 
 		-180 ;
-	setAttr ".lr" -type "double3" -2.8923044894141616e-12 3.5630598660555243e-14 -6.3145192064611826e-15 ;
+	setAttr ".lr" -type "double3" -2.8966653280594492e-12 5.9574833074035933e-14 7.0135656791133384e-14 ;
 	setAttr ".rst" -type "double3" -16.786460845624219 -2.2737367544323206e-13 3.5527136788005009e-15 ;
 	setAttr ".rsrr" -type "double3" -2.9648422570224611e-12 1.8465232012988711e-14 -6.3766394150830942e-15 ;
 	setAttr -k on ".w0";
@@ -13031,7 +13011,7 @@ createNode parentConstraint -n "R_Finger_03_Knuckle_01_FK_Jnt_parentConstraint1"
 		2.4261501010869324e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -3.1904939148430909e-14 -3.4911557245751871e-15 
 		180 ;
-	setAttr ".lr" -type "double3" 1.0995276926153173e-13 3.2401900817409584e-14 -6.3611093629270028e-15 ;
+	setAttr ".lr" -type "double3" 7.5128180307851154e-14 5.6852414931160318e-14 6.5201370970002133e-14 ;
 	setAttr ".rst" -type "double3" -61.790139021243249 -1.2717352524180114 4.6802399503856122 ;
 	setAttr ".rsrr" -type "double3" 3.227766040016491e-14 6.9574633657014427e-15 7.9513867036588116e-16 ;
 	setAttr -k on ".w0";
@@ -13116,6 +13096,7 @@ createNode parentConstraint -n "R_Figner_02_Knuckle_04_FK_Jnt1_parentConstraint1
 	setAttr ".tg[0].tot" -type "double3" -0.00049957506814735098 9.1868554818574921e-05 
 		1.6952564891425936e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 180 ;
+	setAttr ".lr" -type "double3" 0 0 -6.4922293500486023e-14 ;
 	setAttr ".rst" -type "double3" -15.523788382030318 0 -4.2632564145606011e-14 ;
 	setAttr -k on ".w0";
 createNode scaleConstraint -n "R_Figner_02_Knuckle_04_FK_Jnt1_scaleConstraint1" -p
@@ -13157,7 +13138,7 @@ createNode parentConstraint -n "R_Figner_02_Knuckle_03_FK_Jnt_parentConstraint1"
 		1.6952564934058501e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 6.9358952292677645e-12 2.097178243090005e-14 
 		-180 ;
-	setAttr ".lr" -type "double3" -6.8696502387929108e-12 -3.2563413359826103e-14 2.5703789322708336e-14 ;
+	setAttr ".lr" -type "double3" -6.982274177025203e-12 1.2812293028351771e-14 -7.6804455312395215e-14 ;
 	setAttr ".rst" -type "double3" -15.384095264444341 0 -1.4210854715202004e-14 ;
 	setAttr ".rsrr" -type "double3" -6.9359573494763906e-12 -2.0679817450375239e-14 
 		-2.4471479684148305e-15 ;
@@ -13201,7 +13182,7 @@ createNode parentConstraint -n "R_Figner_02_Knuckle_02_FK_Jnt_parentConstraint1"
 		2.1666175769041729e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 2.0937641164241214e-11 9.7404487119820156e-15 
 		179.99999999999994 ;
-	setAttr ".lr" -type "double3" -2.0868339859502154e-11 -8.9592870885582993e-15 -1.1696847032280033e-14 ;
+	setAttr ".lr" -type "double3" -2.0989884259692614e-11 1.6834576536645494e-14 -3.8789411269004191e-14 ;
 	setAttr ".rst" -type "double3" -14.959480890784675 -1.1368683772161603e-13 0 ;
 	setAttr ".rsrr" -type "double3" -2.0937603892116058e-11 -9.2201919647719546e-15 
 		-1.0843858917634549e-14 ;
@@ -13245,7 +13226,7 @@ createNode parentConstraint -n "R_Figner_02_Knuckle_01_FK_Jnt_parentConstraint1"
 		1.4511956592855313e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 3.021526947390342e-14 -8.8558569411999776e-14 
 		-179.99999999999997 ;
-	setAttr ".lr" -type "double3" 9.5292400026660795e-15 9.0645808421710229e-14 -4.9696166897867373e-15 ;
+	setAttr ".lr" -type "double3" 1.0403271337982324e-13 1.1330726052713781e-13 -1.689669674527483e-14 ;
 	setAttr ".rst" -type "double3" -59.367943904360231 -15.905089104790669 2.601552411601233 ;
 	setAttr ".rsrr" -type "double3" -2.8743020529554095e-14 8.9453100416161409e-14 -6.9574633657014656e-15 ;
 	setAttr -k on ".w0";
@@ -13372,7 +13353,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_03_FK_Jnt_parentConstraint1"
 		-3.397623811984829e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -2.5521963472068795e-12 8.7465253740246719e-15 
 		180 ;
-	setAttr ".lr" -type "double3" 2.6060172959572714e-12 -3.5147614038516191e-14 -2.4565436499702906e-14 ;
+	setAttr ".lr" -type "double3" 2.6840899741538214e-12 2.0909662222277767e-14 -1.5033090486600008e-15 ;
 	setAttr ".rst" -type "double3" -10.102521943137504 -2.2737367544323206e-13 -1.0658141036401503e-14 ;
 	setAttr ".rsrr" -type "double3" 2.5531405743779405e-12 -7.9016905367609165e-15 -3.5097917871636498e-16 ;
 	setAttr -k on ".w0";
@@ -13415,7 +13396,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_02_FK_Jnt_parentConstraint1"
 		-1.2975725706354524e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -2.9075239405266328e-12 3.3793393490549872e-15 
 		180 ;
-	setAttr ".lr" -type "double3" 2.9670847965537271e-12 -1.7735319561675707e-14 -2.8541906354139737e-14 ;
+	setAttr ".lr" -type "double3" 3.0211169540134337e-12 4.6984619791501286e-14 4.8170339273582598e-14 ;
 	setAttr ".rst" -type "double3" -16.392167217568357 2.2737367544323206e-13 0 ;
 	setAttr ".rsrr" -type "double3" 2.9079960541121627e-12 -3.4103994533660766e-15 -3.0369016990244554e-15 ;
 	setAttr -k on ".w0";
@@ -13458,7 +13439,7 @@ createNode parentConstraint -n "R_Finger_04_Knuckle_01_FK_Jnt_parentConstraint1"
 		-1.456995545368045e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -6.2020816288538601e-14 -7.2556403670886469e-15 
 		-180 ;
-	setAttr ".lr" -type "double3" 1.1522677497356795e-13 -1.5151118882987345e-14 3.1805546814635022e-15 ;
+	setAttr ".lr" -type "double3" 8.3556339612686375e-14 5.6442421554252899e-14 8.428469905878324e-14 ;
 	setAttr ".rst" -type "double3" -60.720127740800137 12.81186774195691 4.733802965219752 ;
 	setAttr ".rsrr" -type "double3" 5.3106566351233603e-14 8.8521297286826368e-15 6.3611093629270375e-15 ;
 	setAttr -k on ".w0";
@@ -13543,7 +13524,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_04_FK_Jnt1_parentConstraint1
 	setAttr ".tg[0].tot" -type "double3" 0.00062806768077194874 0.00060186382586380205 
 		-2.0928585037438552e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 180 ;
-	setAttr ".lr" -type "double3" 0 0 -3.9477856048777889e-14 ;
+	setAttr ".lr" -type "double3" 0 0 -1.4033418597069752e-14 ;
 	setAttr ".rst" -type "double3" -11.807566512406638 5.6843418860808015e-13 0 ;
 	setAttr -k on ".w0";
 createNode scaleConstraint -n "R_Finger_05_Knuckle_04_FK_Jnt1_scaleConstraint1" -p
@@ -13585,7 +13566,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_03_FK_Jnt_parentConstraint1"
 		-2.0928584994805988e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -1.930596691648354e-12 -1.8089404750823747e-14 
 		180 ;
-	setAttr ".lr" -type "double3" 1.9796965045434476e-12 -7.0320076160476168e-15 -3.6281307845874479e-14 ;
+	setAttr ".lr" -type "double3" 2.1052787182943579e-12 7.2755188338478157e-14 -1.3020395727239933e-14 ;
 	setAttr ".rst" -type "double3" -8.9416396218954901 0 0 ;
 	setAttr ".rsrr" -type "double3" 1.9314415264856186e-12 1.8064556667375071e-14 -1.5051726549191297e-14 ;
 	setAttr -k on ".w0";
@@ -13628,7 +13609,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_02_FK_Jnt_parentConstraint1"
 		-1.4111412987460881e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -5.9118560141703088e-13 -2.0673605429512854e-14 
 		180 ;
-	setAttr ".lr" -type "double3" 6.4781438359715109e-13 1.2604190329471805e-14 -3.0879955706162305e-14 ;
+	setAttr ".lr" -type "double3" 7.2499253078953936e-13 1.224699912989318e-13 4.4726550208081481e-14 ;
 	setAttr ".rst" -type "double3" -14.826640124411682 -1.1368683772161603e-13 0 ;
 	setAttr ".rsrr" -type "double3" 5.911607533335822e-13 2.0108311531049638e-14 -4.2925064158031975e-15 ;
 	setAttr -k on ".w0";
@@ -13671,7 +13652,7 @@ createNode parentConstraint -n "R_Finger_05_Knuckle_01_FK_Jnt_parentConstraint1"
 		-2.0341770436971274e-05 ;
 	setAttr ".tg[0].tor" -type "double3" -3.021526947390342e-14 -2.2860236773019015e-14 
 		180 ;
-	setAttr ".lr" -type "double3" 1.0833764383735103e-13 1.0336802714756452e-14 -2.3854160110976368e-14 ;
+	setAttr ".lr" -type "double3" 8.6868899737472375e-14 1.2960760326963826e-13 7.1562480332929224e-14 ;
 	setAttr ".rst" -type "double3" -56.452449144631771 24.275594414186962 3.830738657316374 ;
 	setAttr ".rsrr" -type "double3" 3.4787316828507218e-14 3.3395824155366928e-14 -3.1805546814635065e-15 ;
 	setAttr -k on ".w0";
@@ -13756,7 +13737,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_04_FK_Jnt1_parentConstraint1
 	setAttr ".tg[0].tot" -type "double3" 7.7747996556354337e-05 3.7043313444229398e-05 
 		0.00075229120329822763 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 180 ;
-	setAttr ".lr" -type "double3" 0 0 -3.9477856048777889e-14 ;
+	setAttr ".lr" -type "double3" 0 0 3.0533324942049761e-13 ;
 	setAttr ".rst" -type "double3" -16.04401219972064 3.5527136788005009e-15 -2.2737367544323206e-13 ;
 	setAttr -k on ".w0";
 createNode scaleConstraint -n "R_Finger_01_Knuckle_04_FK_Jnt1_scaleConstraint1" -p
@@ -13797,7 +13778,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_03_FK_Jnt_parentConstraint1"
 	setAttr ".tg[0].tot" -type "double3" 0.00028245088861922341 3.7043313422913116e-05 
 		0.00075229120341191447 ;
 	setAttr ".tg[0].tor" -type "double3" -6.043053894780679e-14 0 180 ;
-	setAttr ".lr" -type "double3" 4.1347210859025715e-14 3.180554681463518e-14 -2.7829853462805761e-14 ;
+	setAttr ".lr" -type "double3" 3.2163359216299727e-13 -3.4668046027952423e-13 2.9976727872793554e-13 ;
 	setAttr ".rst" -type "double3" -16.281143864500862 1.1368683772161603e-13 2.2737367544323206e-13 ;
 	setAttr ".rsrr" -type "double3" 6.9177064321831495e-14 -7.1562480332929072e-15 -1.0336802714756433e-14 ;
 	setAttr -k on ".w0";
@@ -13840,7 +13821,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_02_FK_Jnt_parentConstraint1"
 		0.00053766798680499051 ;
 	setAttr ".tg[0].tor" -type "double3" 3.4986101496098681e-14 -2.5444437451708128e-14 
 		-180 ;
-	setAttr ".lr" -type "double3" -1.5902773407317584e-15 3.1805546814635168e-14 -4.4139062980501586e-31 ;
+	setAttr ".lr" -type "double3" 1.1768052321414963e-13 -2.878401986724485e-13 2.0196522227293301e-13 ;
 	setAttr ".rst" -type "double3" -22.116640000000054 -3.6329999999996971 -7.202000000000055 ;
 	setAttr ".rsrr" -type "double3" -1.9083328088781104e-14 1.5902773407317578e-14 -2.7034714792439894e-14 ;
 	setAttr -k on ".w0";
@@ -13883,7 +13864,7 @@ createNode parentConstraint -n "R_Finger_01_Knuckle_01_FK_Jnt_parentConstraint1"
 		0.00040578276735914187 ;
 	setAttr ".tg[0].tor" -type "double3" 1.1927080055488182e-15 -4.1681106980370776e-14 
 		-180 ;
-	setAttr ".lr" -type "double3" -9.5416640443905471e-15 4.1347210859025721e-14 6.3611093629270304e-15 ;
+	setAttr ".lr" -type "double3" -3.1805546814635251e-15 7.3152757673660883e-14 -1.272221872585407e-14 ;
 	setAttr ".rst" -type "double3" -24.302339284006905 -4.371469053052742 1.0372112288314383 ;
 	setAttr ".rsrr" -type "double3" -9.5416640443905487e-15 3.4986101496098675e-14 -2.9131781567131034e-30 ;
 	setAttr -k on ".w0";
@@ -13961,7 +13942,6 @@ createNode parentConstraint -n "R_Arm_03_RK_Jnt_parentConstraint1" -p "R_Arm_03_
 		-1.8371558098806418e-05 ;
 	setAttr ".tg[1].tor" -type "double3" 8.0968933961352895e-06 -1.2966022192896094e-06 
 		-1.8323251792714273e-13 ;
-	setAttr ".lr" -type "double3" -4.3415667828305717e-08 6.9507842722296108e-09 8.5110137081938703e-06 ;
 	setAttr ".rst" -type "double3" -119.10756713678637 4.2632564145606011e-14 -2.2737367544323206e-13 ;
 	setAttr ".rsrr" -type "double3" -4.7996970188690911e-22 1.2824278370574045e-20 9.1616258963570432e-14 ;
 	setAttr -k on ".w0";
@@ -14009,7 +13989,7 @@ createNode parentConstraint -n "R_Arm_02_RK_Jnt_parentConstraint1" -p "R_Arm_02_
 		-1.5676156408517272e-05 ;
 	setAttr ".tg[1].tor" -type "double3" 8.0968933960326122e-06 -1.2966022199843625e-06 
 		-9.2236085762442015e-14 ;
-	setAttr ".lr" -type "double3" -4.3415861505503435e-08 6.9495746555020211e-09 -1.9610070887883498e-05 ;
+	setAttr ".lr" -type "double3" 0 0 4.7708320221952752e-15 ;
 	setAttr ".rst" -type "double3" -90.711098819853447 1.7763568394002505e-14 -4.5474735088646412e-13 ;
 	setAttr ".rsrr" -type "double3" -2.5598952908330716e-22 6.3436818678624681e-21 4.7708320221952742e-14 ;
 	setAttr -k on ".w0";
@@ -14264,7 +14244,7 @@ createNode parentConstraint -n "R_Arm_01_RK_Jnt_parentConstraint1" -p "R_Arm_01_
 		-1.5676155953769921e-05 ;
 	setAttr ".tg[1].tor" -type "double3" 8.2000524378682136e-06 1.5902773407317584e-15 
 		1.464989374833541e-15 ;
-	setAttr ".lr" -type "double3" -4.3968552564400173e-08 -2.7065351124716481e-16 1.1099057453353097e-05 ;
+	setAttr ".lr" -type "double3" 2.112087093159367e-16 2.3892985241365332e-15 4.7681142630680466e-15 ;
 	setAttr ".rst" -type "double3" -75.368089999999981 7.1054273576010019e-15 -3.4106051316484809e-12 ;
 	setAttr ".rsrr" -type "double3" 1.7393658414253602e-16 7.9746817818921639e-16 2.383086503274299e-15 ;
 	setAttr -k on ".w0";
@@ -14900,7 +14880,7 @@ createNode parentConstraint -n "L_Forearm_Twist_Aim_Locator_Grp_parentConstraint
 		-1.1368683772161603e-12 ;
 	setAttr ".tg[0].tor" -type "double3" -2.9320738469741805e-15 -1.2424041724466862e-17 
 		-1.5902773407317584e-15 ;
-	setAttr ".lr" -type "double3" 89.789209347751793 -4.8236073560039161 -2.7904260816264617 ;
+	setAttr ".lr" -type "double3" 89.789209347758472 -4.8236073344708865 -2.7904260817059612 ;
 	setAttr ".rst" -type "double3" 293.68256944438241 598.05667182020477 -24.416761120438785 ;
 	setAttr ".rsrr" -type "double3" 89.789209347751807 -4.8236073560039161 -2.7904260816264617 ;
 	setAttr -k on ".w0";
@@ -14925,6 +14905,7 @@ createNode transform -n "L_Upper_Arm_Twist_Aim_Grp" -p "Limb_Twist_Locator_Grp";
 	rename -uid "5B775E75-4678-57B7-9DF9-54AE7146BAB8";
 createNode transform -n "L_Upper_Arm_Twist_Aim_Locator_Grp" -p "L_Upper_Arm_Twist_Aim_Grp";
 	rename -uid "F5F54A1A-40B6-8B07-FDF0-AEA84D9A7639";
+	setAttr ".r" -type "double3" 89.789370103367787 4.2741927701103446 -2.8238494384570108 ;
 createNode transform -n "L_Upper_Arm_Twist_Aim_Locator" -p "L_Upper_Arm_Twist_Aim_Locator_Grp";
 	rename -uid "4427EBA3-4187-5F50-0AC0-B497C42FE909";
 	setAttr ".t" -type "double3" 0 7.1054273576010019e-15 0 ;
@@ -14933,9 +14914,10 @@ createNode locator -n "L_Upper_Arm_Twist_Aim_LocatorShape" -p "L_Upper_Arm_Twist
 	rename -uid "6DD3EDF6-447F-ED91-441D-C997F86C0306";
 	setAttr -k off ".v";
 	setAttr ".los" -type "double3" 5 5 5 ;
-createNode aimConstraint -n "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1" -p "L_Upper_Arm_Twist_Aim_Locator";
-	rename -uid "02371ED0-461F-9C91-DD3D-65891A2E69C7";
-	addAttr -dcb 0 -ci true -sn "w0" -ln "L_Upper_Arm_Twist_Target_LocatorW0" -dv 1 
+createNode orientConstraint -n "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1" 
+		-p "L_Upper_Arm_Twist_Aim_Locator";
+	rename -uid "1E585E85-4FC8-115B-BD74-3D9D6980D623";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_01_FK_CtrlW0" -dv 1 -min 0 
 		-at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -14949,8 +14931,8 @@ createNode aimConstraint -n "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1" -p "L
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".u" -type "double3" 0 -1 0 ;
-	setAttr ".wut" 1;
+	setAttr ".o" -type "double3" -0.98228524063755163 1.5593871771362264 -3.8951824894099003 ;
+	setAttr ".rsrr" -type "double3" -0.98228524063755185 1.5593871771362262 -3.8951824894099003 ;
 	setAttr -k on ".w0";
 createNode transform -n "L_Upper_Arm_Twist_Target_Locator" -p "L_Upper_Arm_Twist_Aim_Locator_Grp";
 	rename -uid "483B6194-4AA2-B6AF-A5DA-D3BB89852511";
@@ -15003,7 +14985,7 @@ createNode parentConstraint -n "L_Upper_Arm_Twist_Up_Locator_parentConstraint1" 
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 75.378239860807824 42.794246670419682 -1.4009961604467662 ;
 	setAttr ".tg[0].tor" -type "double3" 178.54014093673953 1.007004727104934 38.866440225243899 ;
-	setAttr ".lr" -type "double3" -3.553275933197523e-15 -4.9696166897867252e-17 6.3611093629270335e-15 ;
+	setAttr ".lr" -type "double3" -0.95496032873756176 0.9612240805407517 -3.5500103880772533 ;
 	setAttr ".rst" -type "double3" 90.710722360275355 -54.999999999999986 3.4106051316484809e-13 ;
 	setAttr ".rsrr" -type "double3" -3.553275933197523e-15 -4.9696166897867252e-17 6.3611093629270335e-15 ;
 	setAttr -k on ".w0";
@@ -15017,10 +14999,10 @@ createNode locator -n "L_Upper_Arm_Twist_Mid_LocatorShape" -p "L_Upper_Arm_Twist
 createNode pointConstraint -n "L_Upper_Arm_Twist_Mid_Locator_pointConstraint1" -p
 		 "L_Upper_Arm_Twist_Mid_Locator";
 	rename -uid "06D68F59-42AB-A37E-81C9-6493A422A221";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Aim_LocatorW0" 
-		-dv 1 -min 0 -at "double";
 	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Upper_Arm_Twist_Target_LocatorW1" 
 		-dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Aim_LocatorW0" -dv 
+		1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
 	setAttr -k off ".tx";
@@ -15035,11 +15017,11 @@ createNode pointConstraint -n "L_Upper_Arm_Twist_Mid_Locator_pointConstraint1" -
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
 	setAttr ".rst" -type "double3" 45.355358123779368 -1.4210854715202004e-14 2.2737367544323206e-13 ;
-	setAttr -k on ".w0";
 	setAttr -k on ".w1";
+	setAttr -k on ".w0";
 createNode parentConstraint -n "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1" 
 		-p "L_Upper_Arm_Twist_Aim_Locator_Grp";
-	rename -uid "F70E7369-435B-849B-8B7E-6C9BCABDE25B";
+	rename -uid "1F8B6317-40BA-BBFE-D976-35953E9BE7A2";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_01_RK_JntW0" -dv 1 -min 0 -at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -15053,9 +15035,12 @@ createNode parentConstraint -n "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstrai
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 89.789370102961485 4.2741942488795797 -2.8238494439084261 ;
-	setAttr ".rst" -type "double3" 84.788976248080402 608.29111576271271 -27.67169589619041 ;
-	setAttr ".rsrr" -type "double3" 89.789370102961485 4.2741942488795797 -2.8238494439084261 ;
+	setAttr ".tg[0].tot" -type "double3" 7.1054273576010019e-15 0 0 ;
+	setAttr ".tg[0].tor" -type "double3" 1.2771914892751938e-14 -5.7150591932547564e-16 
+		-7.9513867036587919e-16 ;
+	setAttr ".lr" -type "double3" 89.789370103367787 4.2741927701103446 -2.8238494384570108 ;
+	setAttr ".rst" -type "double3" 84.788976248080445 608.29111576271293 -27.671695896190439 ;
+	setAttr ".rsrr" -type "double3" 89.789370103367787 4.2741927701103446 -2.8238494384570108 ;
 	setAttr -k on ".w0";
 createNode scaleConstraint -n "L_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1" 
 		-p "L_Upper_Arm_Twist_Aim_Locator_Grp";
@@ -15085,7 +15070,7 @@ createNode joint -n "L_Upper_Arm_Twist_IK_01_Jnt" -p "|Gentleman|Deformers|Limb_
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
 	setAttr ".t" -type "double3" -7.1054273576010019e-15 -1.4210854715202004e-14 1.1368683772161603e-13 ;
-	setAttr ".r" -type "double3" 8.5377363222468051e-07 1.1485497079528729e-05 -1.3994749459946152e-07 ;
+	setAttr ".r" -type "double3" -0.14523650959909559 -1.237477414413096 3.5833302567563399 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -15264,7 +15249,7 @@ createNode parentConstraint -n "R_Forearm_Twist_Up_Locator_parentConstraint1" -p
 	setAttr ".tg[0].tot" -type "double3" -2.113220210731015e-05 -36.273822354089774 
 		-1.4449142327066511e-08 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 -8.5110137084537654e-06 ;
-	setAttr ".lr" -type "double3" 0 0 1.5166066558187088e-21 ;
+	setAttr ".lr" -type "double3" 0 0 -8.5110137084537637e-06 ;
 	setAttr ".rst" -type "double3" -119.10758257739562 -36.273822354092246 0 ;
 	setAttr ".rsrr" -type "double3" 0 0 1.5166066558187088e-21 ;
 	setAttr -k on ".w0";
@@ -15377,7 +15362,7 @@ createNode parentConstraint -n "R_Forearm_Twist_Aim_Locator_Grp_parentConstraint
 	setAttr ".tg[0].tot" -type "double3" 0 -2.1316282072803006e-14 -1.1368683772161603e-13 ;
 	setAttr ".tg[0].tor" -type "double3" 7.7774501195162588e-15 -1.9971647072080479e-15 
 		-2.3854160110976372e-15 ;
-	setAttr ".lr" -type "double3" -90.21079064959919 4.8235988235150327 2.7904261131290777 ;
+	setAttr ".lr" -type "double3" -90.210790652241513 4.8236073344708696 2.7904260817059128 ;
 	setAttr ".rst" -type "double3" -175.13797112539271 603.83449958340304 -34.432341219197077 ;
 	setAttr ".rsrr" -type "double3" -90.21079064959919 4.8235988235150327 2.7904261131290777 ;
 	setAttr -k on ".w0";
@@ -15411,7 +15396,7 @@ createNode joint -n "R_Upper_Arm_Twist_IK_01_Jnt" -p "|Gentleman|Deformers|Limb_
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
 	setAttr ".t" -type "double3" 0 1.4210854715202004e-14 1.1368683772161603e-13 ;
-	setAttr ".r" -type "double3" 1.2074182426855247e-06 -1.4079075624510775e-05 2.2008402142213234e-07 ;
+	setAttr ".r" -type "double3" 1.909096785773362e-06 -1.38094164642981e-05 -7.2637765351671382e-06 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
@@ -15513,6 +15498,7 @@ createNode scaleConstraint -n "R_Upper_Arm_Twist_IK_Jnt_Grp_scaleConstraint1" -p
 	setAttr -k on ".w0";
 createNode transform -n "R_Upper_Arm_Twist_Aim_Locator_Grp" -p "R_Upper_Arm_Twist_Aim_Grp";
 	rename -uid "F0CEB63A-4D7D-4350-43C7-19AEEB912986";
+	setAttr ".r" -type "double3" -90.210629896632227 -4.2741927701102691 2.8238494384569601 ;
 createNode transform -n "R_Upper_Arm_Twist_Aim_Locator" -p "R_Upper_Arm_Twist_Aim_Locator_Grp";
 	rename -uid "1A4B2D99-413D-6AD5-64A8-459D3C459853";
 	setAttr ".s" -type "double3" 1.0000000000000002 1 0.99999999999999989 ;
@@ -15520,9 +15506,10 @@ createNode locator -n "R_Upper_Arm_Twist_Aim_LocatorShape" -p "R_Upper_Arm_Twist
 	rename -uid "CBC08C54-441D-CCEA-6491-44A4FE295BF8";
 	setAttr -k off ".v";
 	setAttr ".los" -type "double3" 5 5 5 ;
-createNode aimConstraint -n "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1" -p "R_Upper_Arm_Twist_Aim_Locator";
-	rename -uid "4159464C-43DF-5FFD-C59B-EDA3E5A2DB5A";
-	addAttr -dcb 0 -ci true -sn "w0" -ln "R_Upper_Arm_Twist_Target_LocatorW0" -dv 1 
+createNode orientConstraint -n "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1" 
+		-p "R_Upper_Arm_Twist_Aim_Locator";
+	rename -uid "E2320DCD-4BFB-05B1-EACC-41AD3FB39F6A";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_01_FK_CtrlW0" -dv 1 -min 0 
 		-at "double";
 	setAttr -k on ".nds";
 	setAttr -k off ".v";
@@ -15536,8 +15523,6 @@ createNode aimConstraint -n "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1" -p "R
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".a" -type "double3" -1 0 0 ;
-	setAttr ".wut" 1;
 	setAttr -k on ".w0";
 createNode transform -n "R_Upper_Arm_Twist_Target_Locator" -p "R_Upper_Arm_Twist_Aim_Locator_Grp";
 	rename -uid "DA0CA60B-4AF3-EA5C-EBF8-94A76AE65E3F";
@@ -15590,7 +15575,7 @@ createNode parentConstraint -n "R_Upper_Arm_Twist_Up_Locator_parentConstraint1" 
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 69.534779164803609 -50.038775804462489 -1.6381628356970168 ;
 	setAttr ".tg[0].tor" -type "double3" -1.4598577887574229 -1.0069989943688178 141.13369154160284 ;
-	setAttr ".lr" -type "double3" 5.96354002774409e-16 -1.3914926731402888e-15 3.179156976769514e-14 ;
+	setAttr ".lr" -type "double3" -1.4446863507940584e-06 -1.2230324833625606e-06 3.8260332312609135e-06 ;
 	setAttr ".rst" -type "double3" -90.71109798773675 64.310696248334395 -2.2737367544323206e-13 ;
 	setAttr ".rsrr" -type "double3" 3.9756933518293955e-16 -3.478731682850722e-16 1.2716783207599613e-14 ;
 	setAttr -k on ".w0";
@@ -15624,26 +15609,6 @@ createNode pointConstraint -n "R_Upper_Arm_Twist_Mid_Locator_pointConstraint1" -
 	setAttr ".rst" -type "double3" -45.355548858642521 -1.1723955140041653e-13 -5.6843418860808015e-13 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
-createNode parentConstraint -n "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1" 
-		-p "R_Upper_Arm_Twist_Aim_Locator_Grp";
-	rename -uid "65DE93EA-4476-D953-B3F5-C4A16383001D";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_01_RK_JntW0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -90.210629893582791 -4.2741816711278142 2.8238493975410672 ;
-	setAttr ".rst" -type "double3" -84.789000000000073 608.29099999999653 -27.671700000000126 ;
-	setAttr ".rsrr" -type "double3" -90.210629893582791 -4.2741816711278142 2.8238493975410672 ;
-	setAttr -k on ".w0";
 createNode scaleConstraint -n "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1" 
 		-p "R_Upper_Arm_Twist_Aim_Locator_Grp";
 	rename -uid "1A166175-495E-A4F8-8A96-B397326E8D2A";
@@ -15660,6 +15625,29 @@ createNode scaleConstraint -n "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1" 
+		-p "R_Upper_Arm_Twist_Aim_Locator_Grp";
+	rename -uid "5406D664-4698-09DF-68DF-D986BA41CA4D";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_01_RK_JntW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 0 -3.5527136788005009e-15 -1.1368683772161603e-13 ;
+	setAttr ".tg[0].tor" -type "double3" -2.5469285535157063e-14 -6.0877804449887637e-16 
+		0 ;
+	setAttr ".lr" -type "double3" -90.210629896632227 -4.2741927701102691 2.8238494384569601 ;
+	setAttr ".rst" -type "double3" -84.788999999999987 608.2909999999963 -27.671700000000005 ;
+	setAttr ".rsrr" -type "double3" -90.210629896632227 -4.2741927701102691 2.8238494384569601 ;
 	setAttr -k on ".w0";
 createNode transform -n "L_Lower_Leg_Twist_Aim_Locator_Grp" -p "Limb_Twist_Locator_Grp";
 	rename -uid "763F382E-45DF-044D-BA56-81B2E7720385";
@@ -15740,7 +15728,7 @@ createNode parentConstraint -n "L_Lower_Leg_Twist_Up_Locator_parentConstraint1" 
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.9739055458061969 -2.1714437698822913 52.457498359576178 ;
 	setAttr ".tg[0].tor" -type "double3" 3.0439603046256689 -0.99352593109480258 60.33129461237516 ;
-	setAttr ".lr" -type "double3" 8.4483483726374669e-16 -3.975693351829396e-16 3.1060104311167129e-18 ;
+	setAttr ".lr" -type "double3" 4.6316827548815696e-14 1.4014319065198515e-13 2.6441622100618157e-12 ;
 	setAttr ".rst" -type "double3" 2.1316282072803006e-14 7.1054273576010019e-15 52.539514703644208 ;
 	setAttr ".rsrr" -type "double3" 8.4483483726374669e-16 -3.975693351829396e-16 3.1060104311167129e-18 ;
 	setAttr -k on ".w0";
@@ -15792,7 +15780,7 @@ createNode parentConstraint -n "L_Lower_Leg_Twist_Aim_Locator_Grp_parentConstrai
 	setAttr ".tg[0].tot" -type "double3" 183.54096984863307 3.6237679523765109e-13 -7.1054273576010019e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 6.731980354540943e-15 -7.6611680956979977e-15 
 		0.00016213261790274216 ;
-	setAttr ".lr" -type "double3" -89.999953293115567 2.8091044403540906 -89.155544770434005 ;
+	setAttr ".lr" -type "double3" -89.999953293115581 2.809104439829381 -89.155544770434005 ;
 	setAttr ".rst" -type "double3" 40.23149732191645 44.394547520400437 -14.731168292128903 ;
 	setAttr ".rsrr" -type "double3" -89.999953293115581 2.809104439829381 -89.155544770434005 ;
 	setAttr -k on ".w0";
@@ -15890,7 +15878,7 @@ createNode parentConstraint -n "L_Upper_Leg_Twist_Up_Locator_parentConstraint1" 
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 149.31959145619211 -68.994005426208744 5.6175565902094604e-05 ;
-	setAttr ".lr" -type "double3" 0 0 -9.5969170580753382e-15 ;
+	setAttr ".lr" -type "double3" 0 0 -1.8284151054993861e-09 ;
 	setAttr ".rst" -type "double3" 149.31959145619209 -68.994005426208744 5.6175565816829476e-05 ;
 	setAttr -k on ".w0";
 createNode transform -n "L_Upper_Leg_Twist_Mid_Locator" -p "L_Upper_Leg_Twist_Aim_Locator_Grp";
@@ -15938,7 +15926,7 @@ createNode parentConstraint -n "L_Upper_Leg_Twist_Aim_Locator_Grp_parentConstrai
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.999953349239348 -0.011718794290704973 -89.155547069009046 ;
+	setAttr ".lr" -type "double3" -89.999953349239348 -0.011718792462302645 -89.155547069009046 ;
 	setAttr ".rst" -type "double3" 35.329265594482408 376.98434448242199 -5.7671604156494265 ;
 	setAttr ".rsrr" -type "double3" -89.999953349239348 -0.011718794290704973 -89.155547069009046 ;
 	setAttr -k on ".w0";
@@ -15966,7 +15954,7 @@ createNode joint -n "L_Upper_Leg_Twist_IK_01_Jnt" -p "L_Upper_Leg_Twist_IK_Jnt_G
 	setAttr ".ove" yes;
 	setAttr ".ovc" 19;
 	setAttr ".t" -type "double3" -5.6843418860808015e-14 2.6645352591003757e-15 0 ;
-	setAttr ".r" -type "double3" -1.4033445761730465e-14 -1.7104153760919882e-14 0.00019933374958036921 ;
+	setAttr ".r" -type "double3" -1.4033436275278771e-14 -1.1650650319372057e-14 0.00019933374958036921 ;
 	setAttr ".s" -type "double3" 1 1.0000000000000009 0.99999999999999978 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -16130,7 +16118,7 @@ createNode parentConstraint -n "R_Lowe_Leg_Twist_Up_Locator_parentConstraint1" -
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -2.0233916258650524 2.2258830535891043 -53.772626880419459 ;
 	setAttr ".tg[0].tor" -type "double3" 3.0439602988040666 -0.99352593080808771 60.331283191696762 ;
-	setAttr ".lr" -type "double3" 5.732536225665115e-08 1.7553296450910329e-07 -4.4028426943444695e-05 ;
+	setAttr ".lr" -type "double3" 5.732523886104705e-08 1.7553258801094994e-07 -4.4025845768700395e-05 ;
 	setAttr ".rst" -type "double3" 7.1054273576010019e-15 0 -53.856699403701541 ;
 	setAttr ".rsrr" -type "double3" 2.981770013872048e-16 -7.9513867036587919e-16 -6.351791331633684e-15 ;
 	setAttr -k on ".w0";
@@ -16183,7 +16171,7 @@ createNode parentConstraint -n "R_Lower_Leg_Twist_Aim_Locator_Grp_parentConstrai
 		-1.4210854715202004e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -1.5247023021474691e-14 -2.4312907462896722e-14 
 		-1.1529510720305249e-14 ;
-	setAttr ".lr" -type "double3" 90.000046701050962 -2.8091517691641408 89.155544770682695 ;
+	setAttr ".lr" -type "double3" 90.000046701050962 -2.8091517665756753 89.15554477068271 ;
 	setAttr ".rst" -type "double3" -40.23151763772622 44.394598249167728 -14.731162598421289 ;
 	setAttr ".rsrr" -type "double3" 90.000046701049087 -2.809104439828582 89.155544770721335 ;
 	setAttr -k on ".w0";
@@ -16382,7 +16370,7 @@ createNode joint -n "R_Upper_Leg_Twist_IK_01_Jnt" -p "R_Upper_Leg_Twist_IK_Jnt_G
 	setAttr ".ove" yes;
 	setAttr ".ovc" 19;
 	setAttr ".t" -type "double3" 5.6843418860808015e-14 0 0 ;
-	setAttr ".r" -type "double3" -6.1466606192325986e-21 -2.3019449337512874e-14 -5.8163231740988106e-05 ;
+	setAttr ".r" -type "double3" -6.1466606192325994e-21 -2.3019449337512871e-14 -5.8163231740988106e-05 ;
 	setAttr ".s" -type "double3" 1 1.0000000000000002 1.0000000000000007 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -16488,7 +16476,7 @@ createNode mesh -n "Proxy_Skin_GeoShape" -p "Proxy_Skin_Geo";
 	setAttr -s 6 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.35190264182165265 0.5008799135684967 ;
+	setAttr ".pv" -type "double2" 0.46957311406731606 0.53439891338348389 ;
 	setAttr ".uvst[0].uvsn" -type "string" "UVMap";
 	setAttr ".cuvs" -type "string" "UVMap";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
@@ -16496,6 +16484,7 @@ createNode mesh -n "Proxy_Skin_GeoShape" -p "Proxy_Skin_Geo";
 	setAttr ".clst[0].clsn" -type "string" "Col";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
+	setAttr ".dr" 1;
 	setAttr ".vcs" 2;
 createNode mesh -n "Proxy_Skin_GeoShapeOrig" -p "Proxy_Skin_Geo";
 	rename -uid "F6ACB11A-4B2E-0702-B46C-6B8A14734B12";
@@ -48363,8 +48352,14 @@ createNode mesh -n "Proxy_Skin_GeoShapeOrig" -p "Proxy_Skin_Geo";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode joint -n "joint6";
+	rename -uid "C643A971-4122-AD73-43D9-5CA46F1514C7";
+	setAttr ".t" -type "double3" -2017.522256412452 0 -2371.2416588249894 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".radi" 0.5;
 createNode fosterParent -n "Human_LowPolyRNfosterParent1";
-	rename -uid "BD0BE904-4080-BB7C-4675-23B44191E865";
+	rename -uid "D2AA4CB3-44EC-74B9-B942-3995D2422623";
 createNode mesh -n "Shoes_GeoShapeTag" -p "Human_LowPolyRNfosterParent1";
 	rename -uid "F9AD43E0-4967-7B04-3CED-6681DA1D67E9";
 	setAttr -k off ".v";
@@ -48522,15 +48517,15 @@ createNode mesh -n "Pants_GeoShapeDeformed" -p "Human_LowPolyRNfosterParent1";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "DDA1E75A-43D9-3E41-01AF-2EB99528473A";
+	rename -uid "DECDD109-4758-0BA4-1BAA-33B511563938";
 	setAttr -s 5 ".lnk";
 	setAttr -s 5 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "C7FA0920-4E31-4797-9217-E9A2FEBFFD00";
+	rename -uid "0995E8E4-42F9-AC38-3175-DF8FA501ABB1";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "DE89892E-4BE4-70A2-2905-E9B2EB88682D";
+	rename -uid "2AF5FB16-4CD4-12C8-3929-A5A1CA483298";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "F06D2C85-45B5-9AD9-E3B7-849FAC1F8964";
+	rename -uid "937EBDF8-4B7F-4E3C-57A1-E5A7789DC63B";
 	setAttr ".cdl" 3;
 	setAttr -s 4 ".dli[1:3]"  1 2 3;
 	setAttr -s 4 ".dli";
@@ -48538,7 +48533,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "57FF6058-44EF-5F7D-727A-B9B62E835D29";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "42ABBEA0-4316-0A12-14FD-32938F55FF8F";
+	rename -uid "C4170DFD-4EC4-1DA1-776B-A6A1D8AEEDFC";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "C27B74C7-4E22-DDF6-C3BC-FEB685695FA8";
 	setAttr ".g" yes;
@@ -48690,7 +48685,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
 		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 1\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
-		+ "            -imagePlane 0\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1478\n            -height 1043\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "            -imagePlane 0\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1520\n            -height 1043\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
 		+ "            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n"
@@ -48718,8 +48713,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n"
 		+ "                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n"
 		+ "\t\t\t\t-removeAllPanels\n\t\t\t\t-ap true\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 0\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1478\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 0\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1478\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 0\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1520\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 1\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 0\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1520\\n    -height 1043\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 10 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -49212,11 +49207,6 @@ createNode animCurveUU -n "R_Leg_IK_Ctrl_Grp_scaleConstraint1_R_Leg_Clav_FK_Ctrl
 	setAttr ".tan" 2;
 	setAttr ".wgt" no;
 	setAttr -s 4 ".ktv[0:3]"  0 0 1 0 2 0 3 1;
-createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "F7BEC1D6-45CA-AB30-C997-7AB708C04EE1";
-	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -61.111108682773832 -53.968251823748318 ;
-	setAttr ".tgi[0].vh" -type "double2" 595.23807158545935 35.714284295127563 ;
 createNode ikSCsolver -n "ikSCsolver";
 	rename -uid "8608149B-41B2-F180-B03D-F89958573BB7";
 createNode unitConversion -n "unitConversion1";
@@ -49598,18 +49588,12 @@ createNode unitConversion -n "unitConversion25";
 createNode multiplyDivide -n "L_Upper_Arm_IK_Twist_MD";
 	rename -uid "A722A26F-4481-D8A5-B739-169C667A5CBE";
 	setAttr ".i2" -type "float3" 0.5 1 1 ;
-createNode unitConversion -n "unitConversion26";
-	rename -uid "74F1748F-4594-DCD4-CA68-8F9FC5606DFD";
-	setAttr ".cf" 57.295779513082323;
 createNode unitConversion -n "unitConversion27";
 	rename -uid "E8FD29DA-4AB6-800E-6186-788824511F06";
 	setAttr ".cf" 0.017453292519943295;
 createNode multiplyDivide -n "L_Upper_Arm_IK_Twist_Corrective_MD";
 	rename -uid "9AFC5A08-4E00-F6DA-30D5-90A07677401D";
 	setAttr ".i2" -type "float3" 0.1 1 1 ;
-createNode unitConversion -n "unitConversion28";
-	rename -uid "0DA6B23B-4960-004B-DECB-0487CEC14B57";
-	setAttr ".cf" 57.295779513082323;
 createNode unitConversion -n "unitConversion29";
 	rename -uid "90E2C60A-45DB-B344-3C07-7482507578B3";
 	setAttr ".cf" 0.017453292519943295;
@@ -50339,24 +50323,24 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.95648801100000003 25 0.043511989000000001
-		2 0 0.97381482500000005 25 0.026185175000000002
-		2 0 0.936191459 25 0.063808540999999996
+		2 0 0.97525037700000006 25 0.024749622999999998
+		2 0 0.98075148999999995 25 0.01924851
+		2 0 0.98230017599999997 25 0.017699823999999999
 		2 0 0.99902520800000005 25 0.00097479200000000004
 		2 0 0.999682081 25 0.000317919
-		2 0 0.81860871400000002 25 0.18139128600000001
-		2 0 0.81857577400000003 25 0.18142422599999999
+		2 0 0.969873922 25 0.030126078000000001
+		2 0 0.96485604400000002 25 0.035143955999999997
 		1 0 1
 		2 0 0.99508611199999997 25 0.0049138879999999999
-		2 0 0.99312431000000001 25 0.0068756900000000003
-		2 0 0.94393838200000002 25 0.056061618000000001
-		2 0 0.83362895100000001 25 0.16637104899999999
-		2 0 0.952398034 25 0.047601966000000002
-		2 0 0.85807788699999998 25 0.14192211299999999
-		2 0 0.85997930499999997 25 0.140020695
+		2 0 0.99346809400000002 25 0.0065319059999999996
+		2 0 0.97884494700000002 25 0.021155053
+		2 0 0.97528418800000005 25 0.024715812
+		2 0 0.96675777200000002 25 0.033242227999999999
+		2 0 0.99197226599999999 25 0.0080277339999999999
+		2 0 0.99122460099999998 25 0.0087753989999999997
 		1 0 1
 		1 0 1;
-	setAttr ".wl[486:962].w"
+	setAttr ".wl[486:957].w"
 		1 0 1
 		1 0 1
 		1 0 1
@@ -50487,10 +50471,10 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.726172559 25 0.273827441
-		2 0 0.73393539800000007 25 0.26606460199999998
-		2 0 0.70038058400000003 25 0.29961941600000003
-		2 0 0.67256600799999999 25 0.32743399200000001
+		3 0 0.8742496139999999 25 0.115262268 26 0.010488117999999999
+		3 0 0.87553816699999998 25 0.116572314 26 0.0078895189999999994
+		3 0 0.89647276300000001 25 0.095802676000000003 26 0.0077245609999999996
+		3 0 0.88505137900000008 25 0.10712703599999999 26 0.0078215850000000007
 		1 0 1
 		1 0 1
 		1 0 1
@@ -50604,18 +50588,18 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.94389679500000001 25 0.056103205000000003
-		2 0 0.967055789 25 0.032944211000000001
-		2 0 0.99686008500000001 25 0.0031399150000000001
+		2 0 0.97400787700000002 25 0.025992122999999999
+		2 0 0.98027508399999996 25 0.019724915999999999
+		2 0 0.99701708099999997 25 0.0029829190000000001
 		1 0 1
-		2 0 0.89030866799999997 25 0.109691332
-		2 0 0.932574668 25 0.067425332000000004
-		2 0 0.798323279 25 0.201676721
-		2 0 0.82766494700000004 25 0.17233505299999999
-		2 0 0.64011506600000001 25 0.35988493399999999
-		2 0 0.65188232000000002 25 0.34811767999999998
-		2 0 0.65566133300000007 25 0.34433866699999999
-		2 0 0.64970830400000001 25 0.35029169599999999
+		2 0 0.969572769 25 0.030427230999999999
+		2 0 0.97455680899999997 25 0.025443191
+		3 0 0.93799621700000002 25 0.061470849000000001 26 0.00053293399999999999
+		2 0 0.97017173400000001 25 0.029828265999999999
+		3 0 0.86071068100000003 25 0.13619836099999999 26 0.003090958
+		3 0 0.91183001100000005 25 0.086193212000000005 26 0.0019767769999999999
+		3 0 0.92372822700000001 25 0.073128282000000003 26 0.003143491
+		3 0 0.93926844999999992 25 0.058468923999999999 26 0.0022626259999999998
 		1 0 1
 		1 0 1
 		1 0 1
@@ -50824,28 +50808,27 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.99985534899999995 25 0.00014465100000000001
+		2 0 0.99986945299999996 25 0.00013054700000000001
 		1 0 1
-		2 0 0.99826473299999996 25 0.001735267
-		2 0 0.97688111899999996 25 0.023118881000000001
-		2 0 0.95702414199999997 25 0.042975857999999999
-		2 0 0.94322044000000005 25 0.05677956
-		2 0 0.99998218400000005 25 1.7816e-05
-		2 0 0.90166800400000002 25 0.098331996000000005
-		2 0 0.88724904500000001 25 0.112750955
-		1 0 0.87207021200000001;
-	setAttr ".wl[962:1427].w"
-		1 25 0.12792978799999999
-		2 0 0.86679730700000002 25 0.13320269300000001
-		2 0 0.93972243300000002 25 0.060277566999999997
-		2 0 0.80461420800000005 25 0.195385792
-		2 0 0.77075075400000004 25 0.22924924599999999
-		2 0 0.75836168300000006 25 0.24163831699999999
-		2 0 0.75844874400000006 25 0.24155125599999999
-		2 0 0.86799998499999997 25 0.132000015
-		2 0 0.65056565399999999 25 0.34943434600000001
-		2 0 0.63196667100000004 25 0.36803332900000002
-		2 0 0.63276815500000005 25 0.367231845
+		2 0 0.99843392200000003 25 0.001566078
+		2 0 0.98211105099999996 25 0.017888949000000001
+		2 0 0.97904174899999996 25 0.020958251000000001;
+	setAttr ".wl[958:1314].w"
+		2 0 0.97744634600000002 25 0.022553653999999999
+		2 0 0.999983921 25 1.6079e-05
+		2 0 0.96977698599999995 25 0.030223013999999999
+		2 0 0.96156405899999997 25 0.038435941000000001
+		2 0 0.967682983 25 0.032317017000000003
+		2 0 0.96081167499999998 25 0.039188325000000003
+		2 0 0.97725404299999996 25 0.022745957000000001
+		2 0 0.94229247900000002 25 0.057707520999999998
+		3 0 0.91928537999999993 25 0.080605101999999998 26 0.000109518
+		3 0 0.89671453499999998 25 0.102693426 26 0.00059203900000000004
+		3 0 0.91059154900000006 25 0.089276131999999994 26 0.00013231899999999999
+		2 0 0.97017650600000005 25 0.029823493999999999
+		3 0 0.82479557800000003 25 0.171840347 26 0.0033640749999999998
+		3 0 0.83029436200000006 25 0.16639884799999999 26 0.00330679
+		3 0 0.81223753300000001 25 0.18467583100000001 26 0.0030866359999999998
 		1 0 1
 		1 0 1
 		1 0 1
@@ -50868,11 +50851,11 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.657725381 25 0.342274619
-		2 0 0.67805736500000002 25 0.32194263499999998
-		2 0 0.81591859799999999 25 0.18408140200000001
-		2 0 0.84555260399999999 25 0.15444739599999999
-		2 0 0.92954683400000004 25 0.070453165999999998
+		3 0 0.84528157500000001 25 0.150962282 26 0.003756143
+		3 0 0.8748159350000001 25 0.12124956100000001 26 0.0039345040000000001
+		2 0 0.96236209500000003 25 0.037637904999999999
+		2 0 0.97684984100000005 25 0.023150159
+		2 0 0.97942844900000003 25 0.020571551
 		1 0 1
 		1 0 1
 		1 0 1
@@ -50893,17 +50876,17 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.44690475699999999 25 0.55309524300000001
-		2 0 0.44453587700000002 25 0.55546412300000003
-		2 0 0.41962432199999999 25 0.58037567800000001
-		2 0 0.42515571800000002 25 0.57484428200000004
-		2 0 0.45251729000000002 25 0.54748271000000004
-		2 0 0.441024888 25 0.55897511200000005
-		2 0 0.47123639699999997 25 0.52876360300000003
-		2 0 0.43082631300000002 25 0.56917368700000004
-		2 0 0.45812080900000002 25 0.54187919100000004
-		2 0 0.491089049 25 0.50891095100000006
-		2 0 0.62470696400000003 25 0.37529303600000002
+		3 0 0.74021329300000005 25 0.201731928 26 0.058054779000000001
+		3 0 0.70086806999999995 25 0.237833558 26 0.061298371999999997
+		3 0 0.64467753400000005 25 0.26671687799999999 26 0.088605587999999999
+		3 0 0.67115340600000006 25 0.24934134399999999 26 0.07950525
+		3 0 0.683011653 25 0.24723624499999999 26 0.069752101999999996
+		3 0 0.78792607300000006 25 0.154324399 26 0.057749528000000001
+		3 0 0.77515582599999999 25 0.17161828600000001 26 0.053225887999999999
+		3 0 0.71356271099999991 25 0.21678066100000001 26 0.069656627999999998
+		3 0 0.78366216199999994 25 0.15498226500000001 26 0.061355572999999997
+		3 0 0.81382705799999999 25 0.133831845 26 0.052341097000000003
+		3 0 0.80944102000000007 25 0.13659207700000001 26 0.053966902999999997
 		1 0 1
 		1 0 1
 		1 0 1
@@ -50944,3124 +50927,3602 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.56054357600000004 25 0.43945642400000001
+		3 0 0.81633502899999999 25 0.129396074 26 0.054268897000000003
 		1 0 1
 		1 0 1
 		1 0 1
 		2 0 0.99999956199999995 25 4.3799999999999998e-07
 		1 0 1
-		2 0 0.95661869399999999 25 0.043381306000000001
-		2 0 0.85865649300000002 25 0.14134350700000001
-		2 0 0.71263944400000001 25 0.28736055599999999
-		1 0 1
-		1 0 1
-		2 0 0.99903673299999995 25 0.00096326699999999996
-		2 0 0.92389821800000005 25 0.076101782000000007
-		1 0 1
-		2 0 0.82384895400000002 25 0.17615104600000001
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[1428:1927].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[1928:2427].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[2428:2927].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[2928:3427].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[3428:3927].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[3928:4396].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.035375095000000002 25 0.96462490499999998
-		2 0 0.033833447000000003 25 0.96616655299999998
-		2 0 0.019390586000000001 25 0.98060941400000001
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.00034920699999999998 25 0.99965079300000004
-		2 0 4.0772999999999997e-05 25 0.99995922699999995
-		2 0 0.070872584000000002 25 0.92912741600000004
-		2 0 0.036203352000000001 25 0.96379664799999998
-		2 0 0.0013210699999999999 25 0.99867892999999996
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.13805056299999999 25 0.86194943700000004
-		2 0 0.13191976499999999 25 0.86808023499999998
-		2 0 0.112483218 25 0.88751678200000006
-		2 0 0.0059771870000000001 25 0.99402281299999995
-		2 0 0.074402573 25 0.92559742700000003
-		2 0 0.221656885 25 0.77834311499999997
-		2 0 0.22663330700000001 25 0.77336669300000005
-		2 0 0.219557012 25 0.780442988
-		2 0 0.211541698 25 0.788458302
-		2 0 0.16902769000000001 25 0.83097231000000005
-		2 0 0.087491181000000001 25 0.91250881900000003
-		2 0 0.26284128000000001 25 0.73715872000000005
-		2 0 0.26904213599999999 25 0.73095786400000007
-		2 0 0.24538347299999999 25 0.75461652700000004
-		2 0 0.228297476 25 0.77170252400000006
-		2 0 0.090928303000000002 25 0.90907169700000001
-		2 0 0.224870449 25 0.77512955100000003
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.079193497000000002 25 0.920806503
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.64856225200000006 25 0.35143774799999999
-		2 0 0.43242191499999999 25 0.56757808500000007
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.13831840000000001 25 0.86168160000000005
-		2 0 0.25854127399999999 25 0.74145872600000007
-		2 0 0.032938431999999997 25 0.96706156799999998
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
+		2 0 0.96643221000000001 25 0.03356779
+		2 0 0.98442750000000001 25 0.0155725
+		3 0 0.87150056999999992 25 0.120210106 26 0.0082893240000000007
+		1 0 1
+		1 0 1
+		2 0 0.99903636799999995 25 0.00096363199999999997
+		2 0 0.97128311099999998 25 0.028716888999999999
+		1 0 1
+		2 0 0.965876387 25 0.034123612999999997
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 5.5483999999999999e-05 28 0.000108013 29 0.0012201860000000001 
+		30 0.99861631699999998
+		3 27 4.0000000000000002e-09 29 9.9999999999999995e-08 30 0.99999989600000005
+		4 27 0.00089696600000000002 28 0.0035501780000000002 29 0.019509571999999999 
+		30 0.97604328399999996
+		1 30 1
+		1 30 1
+		4 27 0.00019022099999999999 28 0.00028248100000000001 29 0.0011210689999999999 
+		30 0.99840622899999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00061626499999999996 28 0.00074434100000000003 29 0.0082477690000000003 
+		30 0.990391625
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.019300239 28 0.0067092860000000001 29 0.016418780000000001 
+		30 0.95757169500000006
+		4 27 0.016983887999999999 28 0.0052272200000000003 29 0.041833203999999999 
+		30 0.93595568799999995
+		4 27 0.028578998000000001 28 0.008163867 29 0.038996517000000001 
+		30 0.92426061800000003
+		4 27 0.020767888000000002 28 0.0081634289999999998 29 0.021800835000000001 
+		30 0.94926784799999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 8.9000000000000003e-08 28 1.08e-07 29 1.6060000000000002e-06 
+		30 0.99999819700000003
+		4 27 1.4e-08 28 1.4e-08 29 2.29e-07 30 0.99999974300000005
+		4 27 0.00049461800000000005 28 0.0011217169999999999 29 0.013490343 
+		30 0.98489332200000002
+		4 27 9.3885e-05 28 0.00014325199999999999 29 0.0019321119999999999 
+		30 0.99783075099999996
+		4 27 0.00088708999999999999 28 0.00071147799999999998 29 0.008400724 
+		30 0.99000070799999995
+		4 27 8.3380999999999993e-05 28 0.00011776400000000001 29 0.0015851039999999999 
+		30 0.99821375099999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 8.7660000000000004e-06 28 5.7100000000000004e-06 29 7.6977999999999994e-05 
+		30 0.99990854600000001
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0031473310000000002 28 0.0022998990000000002 29 0.010968344 
+		30 0.98358442599999996
+		1 30 1
+		1 30 1
+		4 27 1.5710000000000001e-06 28 2.058e-06 29 2.6522000000000001e-05 
+		30 0.99996984899999997
+		4 27 0.00037416400000000002 28 0.00050030099999999998 29 0.0064063940000000002 
+		30 0.99271914100000003
+		4 27 0.0091247010000000007 28 0.0029605819999999998 29 0.027668295999999998 
+		30 0.96024642100000002
+		4 27 0.00010203400000000001 28 0.000136995 29 0.001842755 30 
+		0.99791821599999997
+		4 27 1.0844e-05 28 1.2626000000000001e-05 29 0.00017693599999999999 
+		30 0.99979959399999996
+		4 27 0.0044514730000000001 28 0.0028276159999999998 29 0.0037990250000000001 
+		30 0.98892188599999997
+		4 27 0.060469984999999997 28 0.02250574 29 0.036024246000000003 
+		30 0.88100002899999996
+		4 27 0.062447213000000001 28 0.024732961000000001 29 0.048347582 
+		30 0.864472244
+		4 27 0.066994663999999995 28 0.015638868 29 0.059949301000000003 
+		30 0.85741716700000004
+		4 27 0.058160156999999997 28 0.008476094 29 0.052384791 30 
+		0.88097895800000003
+		4 27 0.021151953000000001 28 0.005476313 29 0.043389367999999998 
+		30 0.92998236599999995
+		1 30 1
+		1 30 1
+		1 30 1;
+	setAttr ".wl[1315:1640].w"
+		4 27 1.5800000000000001e-07 28 1.66e-07 29 2.3949999999999999e-06 
+		30 0.99999728099999996
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		2 29 2.0000000000000001e-09 30 0.99999999799999995
+		4 27 8.2399999999999997e-07 28 8.1399999999999996e-07 29 1.2675000000000001e-05 
+		30 0.99998568700000001
+		4 27 1.1199000000000001e-05 28 1.3208e-05 29 0.00019639000000000001 
+		30 0.99977920300000001
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 2.0000000000000001e-09 28 2.0000000000000001e-09 29 3.1e-08 
+		30 0.99999996499999999
+		2 29 1.0000000000000001e-09 30 0.99999999900000003
+		4 27 4.6999999999999997e-08 28 4.1999999999999999e-08 29 6.7299999999999995e-07 
+		30 0.99999923800000001
+		2 29 6.9999999999999998e-09 30 0.99999999299999998
+		4 27 1.0443e-05 28 1.1251e-05 29 0.00016896000000000001 30 
+		0.99980934600000004
+		4 27 5.82e-07 28 5.2900000000000004e-07 29 8.3450000000000006e-06 
+		30 0.99999054399999998
+		4 27 4.9509999999999997e-06 28 5.5269999999999998e-06 29 7.8793000000000003e-05 
+		30 0.999910729
+		4 27 1.0300000000000001e-07 28 8.3999999999999998e-08 29 1.2869999999999999e-06 
+		30 0.99999852600000005
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		2 29 2.0000000000000001e-09 30 0.99999999799999995
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 1.4999999999999999e-08 28 1.2e-08 29 1.86e-07 30 0.99999978700000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 5.8100000000000003e-07 28 2.7799999999999997e-07 29 4.087e-06 
+		30 0.99999505399999999
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00021600300000000001 28 0.000104443 29 0.0015316939999999999 
+		30 0.99814786
+		4 27 2.3815000000000002e-05 28 6.5681999999999999e-05 29 0.00057127999999999996 
+		30 0.999339223
+		4 27 1.15e-07 28 2.0699999999999999e-07 29 1.6199999999999999e-06 
+		30 0.99999805799999997
+		4 27 2.5299999999999999e-06 28 1.9180000000000001e-06 29 1.9038e-05 
+		30 0.99997651399999998
+		4 27 0.00087277700000000004 28 0.00151537 29 0.016328700000000002 
+		30 0.98128315300000002
+		4 27 0.00077320799999999995 28 0.0020599540000000001 29 0.017011117999999999 
+		30 0.98015571999999995
+		4 27 0.002242385 28 0.0044347329999999997 29 0.035138964000000002 
+		30 0.95818391800000002
+		4 27 0.003336173 28 0.0054507069999999999 29 0.047979123999999998 
+		30 0.94323399600000002
+		4 27 0.001241224 28 0.002752544 29 0.02322364 30 0.97278259199999995
+		4 27 0.0024470339999999998 28 0.0076644959999999998 29 0.056386907 
+		30 0.93350156299999998
+		4 27 0.0052892310000000001 28 0.017771987999999999 29 0.11362707800000001 
+		30 0.86331170299999993
+		4 27 0.0063223649999999999 28 0.022533773999999999 29 0.141548286 
+		30 0.82959557500000003
+		4 27 0.0044972889999999998 28 0.033688492 29 0.204055456 30 
+		0.757758763
+		4 27 0.0076234739999999999 28 0.047536107000000001 29 0.25758503700000002 
+		30 0.68725538199999991
+		4 27 0.011878733000000001 28 0.067893629999999996 29 0.30328585600000002 
+		30 0.61694178099999997
+		4 27 0.028667862999999998 28 0.071152240000000005 29 0.31650803999999999 
+		30 0.58367185700000002
+		4 27 0.063949997999999994 28 0.037038158000000002 29 0.028205072000000001 
+		30 0.87080677200000001
+		4 27 0.095270288999999994 28 0.083971680000000007 29 0.078144612000000002 
+		30 0.742613419
+		4 27 0.103033732 28 0.107247231 29 0.13480811600000001 30 
+		0.65491092100000003
+		4 27 0.10987056100000001 28 0.096566242999999996 29 0.15203955999999999 
+		30 0.64152363599999995
+		4 27 0.101133661 28 0.051186923000000002 29 0.14858709 30 
+		0.69909232600000004
+		4 27 0.087254735 28 0.029003752000000001 29 0.13140607900000001 
+		30 0.75233543400000003
+		4 27 0.017722620000000001 28 0.088124834999999999 29 0.34271165799999997 
+		30 0.55144088700000005
+		4 27 0.101651966 28 0.203948149 29 0.37072516599999994 30 
+		0.323674719
+		4 27 0.017018307999999999 28 0.013467016 29 0.091385884000000001 
+		30 0.87812879200000005
+		4 27 0.00093923200000000002 28 0.0031882439999999998 29 0.033000046999999998 
+		30 0.962872477
+		4 27 0.00020690300000000001 28 0.000306247 29 0.0041725770000000002 
+		30 0.99531427299999997
+		4 27 9.4600000000000003e-07 28 1.401e-06 29 1.9089999999999998e-05 
+		30 0.99997856299999999
+		2 29 6.9999999999999998e-09 30 0.99999999299999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0089525479999999994 28 0.099846168999999999 29 0.43484811400000001 
+		30 0.45635316899999995
+		4 27 0.063898125 28 0.13582029800000001 29 0.42777916300000002 
+		30 0.372502414
+		4 27 0.083994385000000005 28 0.13831263499999999 29 0.4332830290000001 
+		30 0.34440995099999999
+		4 27 0.12709489199999999 28 0.20064205199999999 29 0.51002386700000002 
+		30 0.16223918900000001
+		4 27 0.17368453 28 0.275389675 29 0.43293861299999992 30 0.117987182
+		4 27 0.21161279499999999 28 0.27393077199999999 29 0.40977245999999995 
+		30 0.104683973
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 1.4387000000000001e-05 28 2.3961e-05 29 0.00032694400000000002 
+		30 0.99963470799999998
+		4 27 0.051627961999999999 28 0.060997312999999997 29 0.257370247 
+		30 0.63000447800000003
+		4 27 0.058577495 28 0.13732828 29 0.280353723 30 0.523740502
+		4 27 0.080330249000000006 28 0.233730773 29 0.26022469999999998 
+		30 0.425714278
+		4 27 0.14598081700000001 28 0.22581263700000001 29 0.22285849299999999 
+		30 0.40534805300000004
+		4 27 0.31056678399999998 28 0.178423465 29 0.13732683600000001 
+		30 0.37368291500000006
+		4 27 0.41978624600000003 28 0.134118459 29 0.087920140999999993 
+		30 0.358175154
+		4 27 0.002348653 28 0.025045601000000001 29 0.16046269399999999 
+		30 0.81214305200000003
+		4 27 1.2801e-05 28 9.1726999999999998e-05 29 0.00078590799999999998 
+		30 0.99910956399999995
+		4 27 0.00056712899999999998 28 0.00088825099999999995 29 0.012008216 
+		30 0.98653640399999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 7.0200000000000001e-07 28 1.5900000000000001e-07 29 1.6583999999999999e-05 
+		30 0.999982555
+		2 27 0.0034229320000000001 28 0.0019812779999999999;
+	setAttr ".wl[1640:2064].w"
+		2 29 0.0097597559999999996 30 0.98483603399999997
+		4 27 5.6885999999999997e-05 28 0.00024418200000000001 29 0.0014455869999999999 
+		30 0.99825334499999996
+		1 30 1
+		4 27 3.3639999999999999e-06 28 6.1026000000000002e-05 29 0.001721251 
+		30 0.998214359
+		4 27 0.001166147 28 0.00302045 29 0.015033247 30 0.98078015600000001
+		1 30 1
+		1 30 1
+		4 27 4.316e-05 28 5.6901999999999998e-05 29 0.00019803400000000001 
+		30 0.99970190400000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00029059799999999998 28 0.00057306399999999997 29 0.0053038629999999998 
+		30 0.99383247500000005
+		1 30 1
+		1 30 1
+		4 27 0.0012203750000000001 28 0.001596641 29 0.0055002890000000002 
+		30 0.99168269499999995
+		4 27 1.7810000000000001e-05 28 0.001250424 29 0.0057594630000000003 
+		30 0.99297230299999995
+		4 27 0.026982010000000001 28 0.0098695680000000004 29 0.034204024 
+		30 0.92894439800000006
+		4 27 0.024905890999999999 28 0.0061134980000000002 29 0.039977259000000001 
+		30 0.92900335200000006
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 7.2699999999999999e-07 28 1.2230000000000002e-06 29 1.1995e-05 
+		30 0.99998605500000004
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 4.0000000000000002e-09 28 1.4e-08 29 7.1099999999999995e-07 
+		30 0.99999927099999997
+		1 30 1
+		4 27 3.7580000000000003e-05 28 0.000121193 29 0.00086168599999999996 
+		30 0.99897954099999997
+		1 30 1
+		4 27 4.5399999999999997e-06 28 5.1630000000000004e-06 29 6.4500999999999998e-05 
+		30 0.99992579599999998
+		4 27 0.00048483400000000001 28 0.00060410499999999996 29 0.0073563969999999998 
+		30 0.99155466400000003
+		4 27 0.010588159 28 0.0039526279999999997 29 0.037665425000000002 
+		30 0.94779378800000003
+		4 27 1.4e-08 28 2e-08 29 2.6199999999999999e-07 30 0.99999970400000004
+		4 27 0.00026074799999999999 28 0.00035408400000000001 29 0.0046088279999999997 
+		30 0.99477634000000004
+		4 27 0.0047276159999999996 28 0.001934568 29 0.019232956999999998 
+		30 0.97410485899999999
+		1 30 1
+		4 27 0.044601343000000002 28 0.012753244 29 0.018909820000000001 
+		30 0.92373559299999997
+		4 27 0.064060495999999995 28 0.02275286 29 0.060340193 30 
+		0.85284645100000001
+		4 27 0.039425485000000003 28 0.0074146749999999999 29 0.051059818 
+		30 0.90210002199999995
+		4 27 0.069143857000000003 28 0.010141226 29 0.050202709999999998 
+		30 0.87051220699999998
+		4 27 0.0080314889999999993 28 0.0036345370000000002 29 0.034336186999999997 
+		30 0.95399778700000004
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 6e-09 28 5.0000000000000001e-09 29 8.2000000000000006e-08 
+		30 0.99999990699999997
+		3 27 1.0000000000000001e-09 29 1.0999999999999999e-08 30 0.99999998800000001
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1;
+	setAttr ".wl[2065:2321].w"
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 2.7999999999999999e-08 28 5.2999999999999998e-08 29 7.3900000000000004e-07 
+		30 0.99999917999999999
+		1 30 1
+		1 30 1
+		4 27 4.1423e-05 28 6.4004000000000006e-05 29 0.00088624000000000005 
+		30 0.99900833300000003
+		4 27 5.9039999999999997e-06 28 2.3946000000000001e-05 29 0.00032725199999999999 
+		30 0.99964289799999995
+		4 27 1.7056999999999999e-05 28 4.0608999999999997e-05 29 0.00032156099999999999 
+		30 0.99962077299999996
+		4 27 4.9361999999999999e-05 28 7.0085000000000004e-05 29 0.00099007600000000011 
+		30 0.998890477
+		4 27 0.00074042699999999999 28 0.0017975039999999999 29 0.016911028000000002 
+		30 0.98055104100000001
+		4 27 0.0013909739999999999 28 0.0031468889999999999 29 0.024609795 
+		30 0.97085234200000003
+		4 27 0.0043452289999999999 28 0.0058356800000000002 29 0.060660145999999998 
+		30 0.92915894499999996
+		4 27 0.00087034199999999997 28 0.0024057319999999998 29 0.026841324 
+		30 0.96988260199999998
+		4 27 0.001582504 28 0.0051802259999999996 29 0.040627943 30 
+		0.95260932700000001
+		4 27 0.003916681 28 0.011444914 29 0.080204211999999997 30 
+		0.90443419299999994
+		4 27 0.0074164549999999997 28 0.023654228999999999 29 0.160211574 
+		30 0.80871774200000002
+		4 27 0.022340509000000001 28 0.0085577359999999998 29 0.061991286 
+		30 0.90711046900000003
+		4 27 0.0033896210000000002 28 0.014728541 29 0.107336931 30 
+		0.87454490699999998
+		4 27 0.0091900720000000005 28 0.057765217000000001 29 0.28266808399999999 
+		30 0.65037662699999998
+		4 27 0.0060257740000000002 28 0.039166769999999997 29 0.230493114 
+		30 0.724314342
+		4 27 0.0058478840000000002 28 0.023727501000000002 29 0.15446153200000001 
+		30 0.81596308299999998
+		4 27 0.0080953789999999998 28 0.041946557000000002 29 0.21410438400000001 
+		30 0.73585367999999995
+		4 27 0.033248303999999999 28 0.069041258999999994 29 0.33039045700000003 
+		30 0.56731997999999995
+		4 27 0.011902464999999999 28 0.046917568 29 0.23804758000000001 
+		30 0.70313238699999991
+		4 27 0.069311901999999995 28 0.034551353999999999 29 0.024720223999999999 
+		30 0.87141652000000003
+		1 30 1
+		4 27 0.085181795000000005 28 0.058137815000000002 29 0.047674917999999997 
+		30 0.80900547199999995
+		4 27 0.049988139000000001 28 0.029073272000000001 29 0.032712845999999997 
+		30 0.88822574300000001
+		4 27 0.10016813500000001 28 0.10382825599999999 29 0.10932270199999999 
+		30 0.68668090699999995
+		4 27 0.085529938999999999 28 0.059820955000000002 29 0.082797493999999999 
+		30 0.77185161199999996
+		4 27 0.093967102999999996 28 0.054907958 29 0.094142516999999995 
+		30 0.75698242199999999
+		4 27 0.10214527499999999 28 0.037212255 29 0.137893247 30 
+		0.722749223
+		4 27 0.098718016000000006 28 0.074936991999999994 29 0.15878072700000001 
+		30 0.66756426499999999
+		4 27 0.097427416000000003 28 0.027984999 29 0.088302338999999994 
+		30 0.78628524599999994
+		4 27 0.074473443 28 0.017864983000000001 29 0.086581544999999996 
+		30 0.82108002899999999
+		4 27 0.075192564000000003 28 0.044761904999999998 29 0.19240500699999999 
+		30 0.68764052399999998
+		4 27 0.027115667999999999 28 0.137678309 29 0.379745789 30 
+		0.45546023399999996
+		4 27 0.063262529999999997 28 0.17801382599999999 29 0.32977648799999998 
+		30 0.428947156
+		4 27 0.091607735999999995 28 0.15700725300000001 29 0.218710024 
+		30 0.53267498699999993
+		4 27 0.22398410199999999 28 0.28943692999999998 29 0.31850941799999993 
+		30 0.16806955000000001
+		4 27 0.25926043999999998 28 0.26564413500000017 29 0.215614853 
+		30 0.25948057200000002
+		4 27 0.19253812300000001 28 0.136885693 29 0.116048821 30 
+		0.55452736299999994
+		4 27 0.20041102899999999 28 0.100478897 29 0.070613369999999995 
+		30 0.62849670400000002
+		4 27 0.0096866720000000003 28 0.019972152 29 0.12941913799999999 
+		30 0.84092203799999998
+		4 27 0.00026297099999999997 28 0.0012903979999999999 29 0.012437391000000001 
+		30 0.98600924000000001
+		4 27 0.0037000560000000002 28 0.0081137870000000008 29 0.069763285999999994 
+		30 0.91842287099999997
+		4 27 0.000479307 28 0.00066918399999999997 29 0.0094325350000000006 
+		30 0.98941897400000001
+		4 27 6.06e-07 28 8.6000000000000002e-07 29 1.2153e-05 30 0.99998638100000004
+		4 27 1.0000000000000001e-09 28 2.0000000000000001e-09 29 2.7999999999999999e-08 
+		30 0.99999996899999999
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.056864244000000001 28 0.020694010999999998 29 0.114796287 
+		30 0.80764545799999998
+		4 27 0.0055102900000000002 28 0.055421757000000002 29 0.28519520300000001 
+		30 0.65387275
+		4 27 0.039700149999999997 28 0.119416523 29 0.4349429170000001 
+		30 0.40594040999999997
+		4 27 0.011262961 28 0.095171685000000006 29 0.38992126700000002 
+		30 0.50364408699999996
+		4 27 0.0082582909999999992 28 0.071814166999999998 29 0.35003803300000003 
+		30 0.56988950899999991
+		4 27 0.034108910999999999 28 0.096584 29 0.37393686300000001 30 
+		0.49537022599999997
+		4 27 0.095371876999999994 28 0.13127398500000001 29 0.45267844100000004 
+		30 0.32067569699999998
+		4 27 0.055818744000000003 28 0.099118297999999994 29 0.38153414800000002 
+		30 0.46352881000000001
+		4 27 0.120982988 28 0.21376682399999999 29 0.42335988799999996 
+		30 0.2418903
+		4 27 0.245337255 28 0.30513220200000002 29 0.39496761299999994 
+		30 0.054562930000000003
+		4 27 0.042654821000000002 28 0.135074583 29 0.50994112899999988 
+		30 0.31232946700000003
+		4 27 0.098569183000000005 28 0.19550453700000001 29 0.45876264200000005 
+		30 0.24716363799999999
+		4 27 0.14972013200000001 28 0.23716248400000001 29 0.49729557300000005 
+		30 0.115821811
+		4 27 0.12661826500000001 28 0.19716753200000001 29 0.45399528099999997 
+		30 0.22221892200000001
+		4 27 0.29918066799999998 28 0.36274026000000004 29 0.329053235 
+		30 0.0090258370000000001
+		4 27 0.33193998899999999 28 0.35599592300000005 29 0.30280508699999997 
+		30 0.0092590009999999993
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 9.0296000000000004e-05 28 3.2969999999999998e-05 29 0.00043975999999999998 
+		30 0.99943697399999998
+		1 30 1
+		4 27 0.238235902 28 0.25944993399999999 29 0.41459769299999993 
+		30 0.087716471000000004
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 3.2399999999999999e-07 28 4.4700000000000002e-07 29 6.3300000000000004e-06 
+		30 0.99999289899999999
+		4 27 0.029372861 28 0.075274542999999999 29 0.30168994799999999 
+		30 0.59366264800000002
+		4 27 0.077799027000000007 28 0.092144821000000002 29 0.222298629 
+		30 0.60775752299999997
+		4 27 0.19774524900000001 28 0.28372797600000005 29 0.24854500400000001 
+		30 0.26998177099999998
+		4 27 0.107732516 28 0.166795203 29 0.18878092099999999 30 
+		0.53669135999999995
+		4 27 0.47452658700000006 28 0.18862121800000001 29 0.12606360999999999 
+		30 0.210788585
+		4 27 0.54634590599999999 28 0.15968291800000001 29 0.095116319000000005 
+		30 0.198854857
+		4 27 0.0032268309999999999 28 0.029107345999999999 29 0.180436507 
+		30 0.78722931600000001
+		4 27 7.8825999999999994e-05 28 0.00033665300000000002 29 0.0029440809999999999 
+		30 0.99664043999999996
+		4 27 0.00071650100000000003 28 0.001095096 29 0.013799478 30 
+		0.98438892499999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.028829611000000002 28 0.040832657000000001 29 0.21036922499999999 
+		30 0.71996850700000004
+		4 27 0.38498738700000001 28 0.138321623 29 0.089651770000000006 
+		30 0.38703921999999996
+		4 27 0.40278844999999996 28 0.14540819999999999 29 0.101098626 
+		30 0.35070472400000002
+		4 27 0.21780527799999999 28 0.20792432999999999 29 0.179828563 
+		30 0.39444182899999997
+		4 27 0.068296133999999994 28 0.201560393 29 0.27381575000000002 
+		30 0.45632772300000007
+		4 27 0.058481877000000002 28 0.089886859999999999 29 0.27487062000000001 
+		30 0.57676064299999996
+		4 27 0.00082774499999999996 28 0.0095417279999999993 29 0.076823090999999996 
+		30 0.91280743600000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 5.8838999999999997e-05 28 0.00015772599999999999 29 0.00085171200000000002 
+		30 0.99893172299999999
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 2.23e-07 28 3.77e-07 29 1.8686999999999999e-05 30 0.99998071300000002
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1;
+	setAttr ".wl[2322:2632].w"
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.001979321 28 0.011935388999999999 29 0.089227907999999995 
+		30 0.89685738199999998
+		4 27 0.00457413 28 0.017788602000000001 29 0.126785227 30 
+		0.850852041
+		4 27 0.0069552320000000004 28 0.033188282 29 0.18500957300000001 
+		30 0.77484691299999997
+		4 27 0.00080892599999999996 28 0.00037523199999999997 29 0.00028379399999999997 
+		30 0.99853204799999995
+		4 27 0.0032436330000000001 28 0.002064696 29 0.002080396 30 
+		0.99261127500000002
+		4 27 0.072471358999999999 28 0.052847170999999998 29 0.062177367999999997 
+		30 0.81250410200000001
+		4 27 0.097326649000000001 28 0.041135347000000003 29 0.096005209999999994 
+		30 0.76553279399999996
+		4 27 0.090008650999999995 28 0.021546664 29 0.085640118000000001 
+		30 0.80280456700000002
+		4 27 0.039589759000000002 28 0.115526593 29 0.32638358499999998 
+		30 0.51850006299999996
+		4 27 0.15422881199999999 28 0.27333468399999999 29 0.287470948 
+		30 0.28496555600000001
+		4 27 0.34907239799999995 28 0.23286389699999999 29 0.17493563400000001 
+		30 0.243128071
+		4 27 0.53905405000000006 28 0.163137535 29 0.10070090600000001 
+		30 0.19710750899999999
+		4 27 0.18926795199999999 28 0.093483337999999999 29 0.063571207000000005 
+		30 0.65367750300000005
+		4 27 0.0045539650000000001 28 0.005569119 29 0.052403717000000002 
+		30 0.93747319900000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.051753820999999998 28 0.013152594 29 0.077157558000000001 
+		30 0.85793602699999993
+		4 27 0.046550332 28 0.030772982000000001 29 0.16257402500000001 
+		30 0.76010266100000001
+		4 27 0.0060869840000000001 28 0.062059153999999998 29 0.31939530300000002 
+		30 0.61245855900000001
+		4 27 0.012210692 28 0.086229940000000005 29 0.36859223200000002 
+		30 0.53296713600000001
+		4 27 0.23347178699999999 28 0.30373896900000003 29 0.35255939199999992 
+		30 0.110229852
+		4 27 0.030035389999999999 28 0.14476423799999999 29 0.43967744999999997 
+		30 0.38552292199999999
+		4 27 0.067976540000000002 28 0.16784802300000001 29 0.48973943500000006 
+		30 0.27443600200000001
+		4 27 0.25936762899999999 28 0.32960590899999997 29 0.40250229700000012 
+		30 0.0085241650000000002
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.36200459399999996 28 0.33079979399999998 29 0.30404737700000001 
+		30 0.0031482350000000001
+		4 27 0.15052780299999999 28 0.18682707600000001 29 0.46628178800000003 
+		30 0.196363333
+		4 27 0.059055541000000003 28 0.094701623999999998 29 0.40067570400000002 
+		30 0.44556713100000006
+		1 30 1
+		4 27 0.017156360999999998 28 0.046940949000000003 29 0.25285565199999999 
+		30 0.683047038
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0065521850000000003 28 0.048764960000000003 29 0.25391782600000001 
+		30 0.69076502899999992
+		4 27 0.55765328800000002 28 0.15947450599999999 29 0.096449491999999998 
+		30 0.18642271399999999
+		4 27 0.24670726000000001 28 0.109417309 29 0.082640095999999996 
+		30 0.561235335
+		4 27 0.122319579 28 0.163678394 29 0.15676643500000001 30 
+		0.55723559199999995
+		4 27 0.076958548000000002 28 0.12910523500000001 29 0.22919458100000001 
+		30 0.56474163599999994
+		4 27 0.086655217000000007 28 0.061389831999999998 29 0.211840679 
+		30 0.64011427199999993
+		4 27 0.001765682 28 0.0098787170000000004 29 0.081521705 30 
+		0.90683389599999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.049306931999999998 28 0.022855845 29 0.016499419000000001 
+		30 0.91133780399999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 9.1022999999999999e-05 28 4.6165999999999998e-05 29 3.4044999999999997e-05 
+		30 0.99982876600000004
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.20798528499999999 28 0.087766093000000003 29 0.059866933999999997 
+		30 0.64438168799999995
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00041164400000000002 28 0.00027232599999999998 29 0.0034283349999999998 
+		30 0.99588769499999996
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0054236349999999996 28 0.0052718319999999997 29 0.062947074000000006 
+		30 0.92635745899999999
+		4 27 0.0079117990000000006 28 0.025133976999999998 29 0.16825156499999999 
+		30 0.79870265900000004
+		4 27 0.037068451000000002 28 0.067529708999999993 29 0.33447060099999998 
+		30 0.56093123900000008
+		4 27 0.100012618 28 0.133423081 29 0.45286011199999993 30 
+		0.31370418900000002
+		1 30 1
+		2 27 5.8599999999999998e-07 30 0.99999941400000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		2 27 6.3670000000000002e-06 30 0.99999363299999999
+		1 30 1
+		4 27 0.020292239 28 0.045516237000000001 29 0.25737373400000002 
+		30 0.67681778999999997
+		1 30 1
+		4 27 0.062833758000000003 28 0.094968735999999998 29 0.40345946900000002 
+		30 0.43873803699999997
+		1 30 1
+		2 27 9.9210000000000004e-06 30 0.99999007900000003
+		1 30 1
+		3 27 0.52020261899999998 28 0.35443960299999999 29 0.125357778
+		4 27 0.39593132400000003 28 0.38057917699999999 29 0.22193950800000001 
+		30 0.0015499909999999999
+		3 27 0.40310412099999998 28 0.40139359000000002 29 0.195502289
+		3 27 0.42820755799999999 28 0.39818613000000003 29 0.17360631200000001
+		4 27 0.40715166300000005 28 0.33906028399999999 29 0.23004986199999999 
+		30 0.023738190999999999
+		4 27 0.41062816999999996 28 0.31362553100000001 29 0.22383177200000001 
+		30 0.051914527000000002
+		4 27 0.39001955999999993 28 0.30718241000000002 29 0.208285523 
+		30 0.094512506999999996
+		4 27 0.38839912200000015 28 0.30011036200000002 29 0.19666429499999999 
+		30 0.11482622100000001
+		4 27 0.69583050999999996 28 0.14854094000000001 29 0.079499558999999997 
+		30 0.076128990999999993
+		4 27 0.42813356899999999 28 0.27615078999999998 29 0.17553558899999999 
+		30 0.120180052
+		4 27 0.52462986 28 0.22568366100000001 29 0.14001023800000001 
+		30 0.10967624099999999
+		4 27 0.625895698 28 0.17700290599999999 29 0.101164579 30 
+		0.095936816999999994
+		4 27 0.67818104300000004 28 0.15286829399999999 29 0.080726215000000004 
+		30 0.088224447999999997
+		4 27 0.6849611550000001 28 0.150539704 29 0.079460243 30 0.085038898000000002
+		3 27 0.47830032799999994 28 0.37934433899999997 29 0.142355333
+		2 27 0.87309745299999997 28 0.126902547
+		2 27 0.93716983500000006 28 0.062830164999999993
+		1 27 1
+		1 27 1
+		2 27 0.89477550400000005 28 0.105224496
+		2 27 0.95452620099999996 28 0.045473799000000002
+		1 27 1
+		1 27 1
+		4 27 0.90367040399999998 28 0.068476227000000001 29 1.6064000000000001e-05 
+		31 0.027837305
+		2 27 0.89090163499999997 28 0.109098365
+		2 27 0.93989509800000004 28 0.060104902000000002
+		2 27 0.974 31 0.026
+		3 27 0.94273166399999997 28 0.030444941999999999 31 0.026823394
+		2 27 0.99999981400000004 31 1.86e-07
+		1 27 1
+		2 27 0.89273279800000005 28 0.10726720200000001
+		3 27 0.86289437700000005 28 0.137030016 29 7.5606999999999996e-05
+		1 27 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1;
+	setAttr ".wl[2633:3064].w"
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		3 27 0.93243013299999999 28 0.042679534999999998 31 0.024890332000000001
+		4 27 0.78082020399999996 28 0.194158994 29 0.0041720610000000003 
+		31 0.020848741
+		4 27 0.79344257600000001 28 0.16838119600000001 29 0.016996036999999999 
+		31 0.021180191000000001
+		3 27 0.820392813 28 0.155900385 29 0.023706801999999999
+		3 27 0.82060147300000008 28 0.14453007400000001 29 0.034868453000000001
+		3 27 0.81230552199999995 28 0.15288464399999999 29 0.034809833999999998
+		3 27 0.78259008500000005 28 0.17962323199999999 29 0.037786683000000001
+		4 27 0.74800344099999994 28 0.21186632599999999 29 0.040012988999999999 
+		30 0.000117244
+		4 27 0.72293881500000012 28 0.234072266 29 0.041998527000000001 
+		30 0.0009903920000000001
+		4 27 0.82210775800000002 28 0.146224199 29 0.026695091000000001 
+		30 0.0049729520000000001
+		4 27 0.84765927399999996 28 0.127689096 29 0.020061572 30 
+		0.0045900580000000002
+		4 27 0.84785371899999995 28 0.11930323900000001 29 0.025247410000000001 
+		30 0.0075956319999999997
+		2 27 0.93577408699999998 28 0.064225912999999996
+		3 27 0.69177662699999998 28 0.28854990800000002 29 0.019673465000000001
+		3 27 0.64501643899999994 28 0.31630657200000001 29 0.038676989000000002
+		3 27 0.67127646299999999 28 0.29994676300000001 29 0.028776774000000001
+		3 27 0.61138126899999989 28 0.32245415199999999 29 0.066164579000000001
+		3 27 0.603595361 28 0.30430140300000003 29 0.092103236000000005
+		3 27 0.61242412700000004 28 0.27810312500000001 29 0.10947274799999999
+		4 27 0.80759629399999999 28 0.12477788200000001 29 0.051547027000000002 
+		30 0.016078796999999999
+		4 27 0.61344442099999996 28 0.25385300599999999 29 0.13240434600000001 
+		30 0.00029822699999999998
+		4 27 0.60764361600000005 28 0.25439983599999999 29 0.123553972 
+		30 0.014402576
+		4 27 0.59551382900000005 28 0.25976363600000002 29 0.124646015 
+		30 0.02007652
+		4 27 0.60291596299999994 28 0.25503119800000001 29 0.117350196 
+		30 0.024702643
+		4 27 0.74839448600000003 28 0.15977994200000001 29 0.073704858999999998 
+		30 0.018120713
+		4 27 0.67100539800000014 28 0.20702216800000001 29 0.102856691 
+		30 0.019115743000000001
+		4 27 0.80309401299999994 28 0.12875932700000001 29 0.051410393999999998 
+		30 0.016736266
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1;
+	setAttr ".wl[3065:3564].w"
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1;
+	setAttr ".wl[3565:3932].w"
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		4 27 0.83498787099999994 28 0.11552942300000001 29 0.044127947000000001 
+		30 0.0053547589999999997
+		4 27 0.79051506500000002 28 0.12856055799999999 29 0.058700803000000003 
+		30 0.022223573999999999
+		3 27 0.291848196 31 0.63533034599999993 32 0.072821458000000006
+		3 27 0.21362641499999999 31 0.71741234399999998 32 0.068961241000000006
+		2 27 0.77836175299999999 31 0.22163824700000001
+		2 27 0.83229264300000005 31 0.167707357
+		3 27 0.27133372300000003 31 0.63052466799999995 32 0.098141609000000005
+		3 27 0.054118732000000003 31 0.55003560100000004 32 0.39584566700000001
+		3 27 0.053963273999999999 31 0.50515289000000008 32 0.44088383599999997
+		3 27 0.13890820300000001 31 0.77455441600000008 32 0.086537380999999997
+		3 27 0.054597488 31 0.62350117299999996 32 0.32190133900000001
+		3 27 0.017783087 31 0.66307531200000003 32 0.319141601
+		2 27 0.88892871500000004 31 0.11107128500000001
+		2 27 0.89439649300000001 31 0.105603507
+		2 27 0.78381813700000003 31 0.216181863
+		2 27 0.63571022600000004 31 0.36428977400000001
+		2 27 0.709268805 31 0.290731195
+		2 27 0.90464816000000003 31 0.095351839999999993
+		2 27 0.58732904900000005 31 0.41267095100000001
+		2 27 0.60234481900000003 31 0.39765518100000002
+		2 27 0.64483776999999998 31 0.35516223000000002
+		2 27 0.34025295799999999 31 0.65974704200000001
+		2 27 0.30507388099999999 31 0.69492611900000001
+		2 27 0.31517608000000003 31 0.68482392000000003
+		2 27 0.371467885 31 0.62853211500000006
+		3 27 0.49210704199999999 31 0.50789286700000003 32 9.0999999999999994e-08
+		3 27 0.106063903 31 0.79424282700000004 32 0.09969327
+		3 27 0.141612505 31 0.77385866700000006 32 0.084528828
+		3 27 0.1704909 31 0.72684310699999999 32 0.102665993
+		3 27 0.19047538 31 0.71019050400000006 32 0.099334116
+		3 27 0.0091243580000000008 31 0.60556993700000006 32 0.385305705
+		3 27 0.019364322 31 0.65944892999999993 32 0.32118674800000002
+		3 27 0.019266864000000002 31 0.70174807100000003 32 0.27898506499999998
+		3 27 0.029834449999999998 31 0.62493882200000006 32 0.34522672799999998
+		3 27 0.22596418600000001 31 0.660066025 32 0.113969789
+		3 27 0.011503180999999999 31 0.29830549200000001 32 0.69019132699999997
+		3 27 0.00980024 31 0.25589020400000001 32 0.73430955600000003
+		3 27 0.011281737999999999 31 0.21473663100000001 32 0.77398163100000006
+		3 27 0.0074333860000000002 31 0.23940067000000001 32 0.75316594399999992
+		2 31 0.05 32 0.95
+		2 31 0.029977315000000001 32 0.970022685
+		2 31 0.053333528999999998 32 0.94666647100000001
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		2 31 0.0045539539999999998 32 0.99544604599999997
+		1 32 1
+		2 31 0.017 32 0.983
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		2 31 0.033494613999999999 32 0.96650538600000002
+		3 27 0.013023303999999999 31 0.185895323 32 0.80108137299999993
+		3 27 0.0039486549999999997 31 0.19834210999999999 32 0.79770923500000002
+		3 27 0.037367606999999997 31 0.36812749900000002 32 0.59450489399999995
+		3 27 0.159826687 31 0.58658735900000003 32 0.253585954
+		3 27 0.31686884199999998 31 0.58380939600000004 32 0.099321761999999994
+		3 27 0.49442820700000001 31 0.50457724999999998 32 0.00099454300000000008
+		2 27 0.66380094099999998 31 0.33619905900000002
+		2 27 0.62635107700000003 31 0.37364892300000002
+		3 27 0.64564523900000004 31 0.35146770999999999 32 0.0028870509999999999
+		4 27 0.58675399699999997 28 0.028033170999999999 31 0.38506978200000003 
+		32 0.00014305000000000001
+		3 27 0.56137350899999994 31 0.43859800700000001 32 2.8483999999999997e-05
+		3 27 0.92573678300000006 28 6.7000000000000004e-08 31 0.07426315
+		2 27 0.97650458500000004 31 0.023495414999999999
+		2 27 0.92923723800000002 31 0.070762762000000007
+		2 27 0.86088116800000003 31 0.139118832
+		3 27 0.83781387899999993 28 4.7784000000000002e-05 31 0.16213833699999999
+		2 27 0.88346775600000005 31 0.11653224399999999
+		2 27 0.926028132 31 0.073971867999999996
+		2 27 0.70554388099999998 31 0.29445611900000002
+		2 27 0.64013542700000003 31 0.35986457300000002
+		2 27 0.445589024 31 0.554410976
+		2 27 0.37436007799999999 31 0.62563992200000007
+		3 27 0.17918506200000001 31 0.75423234500000003 32 0.066582592999999995
+		3 27 0.097018914999999997 31 0.81588946099999993 32 0.087091624000000006
+		3 27 0.015300289999999999 31 0.67051009799999994 32 0.31418961200000001
+		3 27 0.01054604 31 0.67625023699999998 32 0.31320372299999999
+		3 27 0.011361626 31 0.66302418699999999 32 0.325614187
+		3 27 0.0037959259999999998 31 0.31539424799999999 32 0.68080982600000006
+		3 27 0.0036996120000000001 31 0.29534143400000001 32 0.70095895399999997
+		3 27 0.0051270129999999997 31 0.28125708399999999 32 0.713615903
+		1 32 1
+		1 32 1
+		2 31 0.001869905 32 0.99813009500000005
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		2 31 0.074105889999999994 32 0.92589410999999999
+		2 31 0.052740350999999998 32 0.94725964900000004
+		3 27 0.024576054999999999 31 0.29090783399999998 32 0.68451611100000009
+		3 27 0.073649112000000003 31 0.34685455799999998 32 0.57949633
+		3 27 0.22316529700000001 31 0.48438576900000008 32 0.29244893399999999
+		3 27 0.38831675300000001 31 0.46956741400000007 32 0.142115833;
+	setAttr ".wl[3933:4108].w"
+		3 27 0.61596342699999995 31 0.333036573 32 0.051
+		3 27 0.52777328999999995 31 0.43922628899999999 32 0.033000421000000002
+		2 27 0.71053781199999999 31 0.28946218800000001
+		2 27 0.73949252500000007 31 0.26050747499999999
+		2 27 0.92510956499999997 31 0.074890435000000005
+		2 27 0.77879625600000002 31 0.22120374400000001
+		2 27 0.46880322499999999 31 0.53119677500000007
+		2 27 0.42868608400000002 31 0.57131391600000003
+		3 27 0.49241813400000006 31 0.444082806 32 0.063499059999999996
+		3 27 0.21071801100000001 31 0.55742460400000005 32 0.231857385
+		3 27 0.071305297000000004 31 0.44404953699999999 32 0.48464516599999996
+		3 27 0.019693918000000001 31 0.27576014399999998 32 0.70454593800000009
+		3 27 0.0092156510000000001 31 0.348636638 32 0.64214771100000001
+		2 31 0.36757677700000002 32 0.63242322299999998
+		2 31 0.36487778700000001 32 0.63512221300000005
+		2 31 0.34146555000000001 32 0.65853444999999999
+		3 27 0.025418019 31 0.28436314400000001 32 0.69021883699999997
+		3 27 0.029815657999999998 31 0.34135179100000002 32 0.62883255099999991
+		3 27 0.15223778399999999 31 0.48351642599999994 32 0.36424579000000001
+		3 27 0.15249262799999999 31 0.46600645100000004 32 0.38150092099999999
+		3 27 0.35972540600000003 31 0.47502645300000007 32 0.16524814099999999
+		3 27 0.54915030700000012 31 0.34560330099999997 32 0.10524639199999999
+		3 27 0.7568356650000001 31 0.240182277 32 0.0029820580000000001
+		2 27 0.77881690400000003 31 0.221183096
+		2 27 0.82960706200000001 31 0.17039293799999999
+		2 27 0.87172697700000001 31 0.12827302300000001
+		2 27 0.96354891899999995 31 0.036451081000000003
+		5 0 0.0084126019999999999 25 0.00079260799999999998 26 0.016940747999999999 
+		27 0.92138765099999997 31 0.052466391000000001
+		2 27 0.88265809200000001 31 0.11734190799999999
+		2 27 0.70510478500000007 31 0.29489521499999999
+		2 27 0.57751848000000006 31 0.42248152
+		2 27 0.55065347600000003 31 0.44934652400000002
+		2 27 0.67373153500000005 31 0.32626846500000001
+		2 27 0.75572611700000003 31 0.244273883
+		3 27 0.57954915799999995 31 0.35657242700000003 32 0.063878414999999994
+		3 27 0.31959253100000001 31 0.47209193499999996 32 0.208315534
+		3 27 0.11771685599999999 31 0.41963591700000002 32 0.46264722699999988
+		3 27 0.36686215999999999 31 0.46606645400000007 32 0.16707138599999999
+		3 27 0.59559690600000004 31 0.34299692599999998 32 0.061406167999999997
+		3 27 0.79027678800000001 31 0.20080594800000001 32 0.0089172639999999994
+		2 27 0.90503664500000003 31 0.094963354999999999
+		2 27 0.87440231899999998 31 0.12559768099999999
+		2 27 0.93570961600000002 31 0.064290384000000006
+		2 27 0.90192542799999997 31 0.098074571999999999
+		5 0 0.051701908999999997 25 0.010914966999999999 26 0.112287686 
+		27 0.77052085999999997 31 0.054574577999999999
+		5 0 0.045429525999999998 25 0.0075387060000000001 26 0.095478228999999998 
+		27 0.79866066599999996 31 0.052892873
+		5 0 0.020974111 25 0.0053350380000000003 26 0.081733360000000005 
+		27 0.85212004299999999 31 0.039837447999999998
+		5 0 0.028534337 25 0.003410536 26 0.058409123 27 0.89744400299999993 
+		31 0.012202001000000001
+		4 0 0.054655950000000002 25 0.0048977689999999997 26 0.107702425 
+		27 0.832743856
+		5 0 0.0089281059999999999 25 0.0012203349999999999 26 0.017918639 
+		27 0.85467166100000003 31 0.11726125900000001
+		2 27 0.70842634900000001 31 0.29157365099999999
+		2 27 0.79204431500000005 31 0.207955685
+		2 27 0.85872041700000001 31 0.14127958299999999
+		5 0 0.031112626000000001 25 0.00020947199999999999 26 0.0019336690000000001 
+		27 0.924517319 31 0.042226913999999997
+		5 0 0.025335434 25 0.018208090999999999 26 0.12784469800000001 
+		27 0.78514700299999995 31 0.043464773999999998
+		5 0 0.043468105999999999 25 0.046675291000000001 26 0.32060829099999999 
+		27 0.56697315300000006 31 0.022275158999999999
+		4 0 0.037087857000000002 25 0.031748615000000001 26 0.33750108600000001 
+		27 0.59366244199999996
+		5 0 0.01110099 25 0.021139953999999999 26 0.35108679500000001 
+		27 0.61666922099999999 31 3.0400000000000001e-06
+		4 0 0.043266619999999999 25 0.020314479999999999 26 0.32661831099999999 
+		27 0.609800589
+		4 0 0.135117089 25 0.013544029000000001 26 0.26877481199999997 
+		27 0.58256406999999999
+		4 0 0.11671477 25 0.023122348000000001 26 0.28220624900000002 
+		27 0.577956633
+		5 0 0.055285051000000002 25 0.0069744280000000004 26 0.103377619 
+		27 0.80682282099999991 31 0.027540081000000001
+		5 0 0.094168348999999998 25 0.010365032999999999 26 0.107264522 
+		27 0.74770965700000003 31 0.040492438999999998
+		5 0 0.028566425999999999 25 0.0023934809999999998 26 0.025309924000000001 
+		27 0.82350512899999995 31 0.12022504000000001
+		5 0 0.047009470999999997 25 0.0011956289999999999 26 0.009993844 
+		27 0.85964940499999998 31 0.082151651000000006
+		5 0 0.037903246000000002 25 0.0022179740000000002 26 0.017658696000000002 
+		27 0.87721775300000004 31 0.065002330999999997
+		5 0 0.10141786999999999 25 0.015104833 26 0.116003631 27 
+		0.73065145200000003 31 0.036822213999999999
+		5 0 0.082303604000000002 25 0.020066084000000001 26 0.129445484 
+		27 0.73657827499999995 31 0.031606553000000003
+		5 0 0.095579168000000006 25 0.063204721000000005 26 0.30894166299999998 
+		27 0.52906750300000005 31 0.0032069450000000001
+		5 0 0.061437591 25 0.058579131 26 0.31084942100000001 27 
+		0.54901682600000001 31 0.020117031
+		4 0 0.10770680000000001 25 0.11352029900000001 26 0.47054768799999996 
+		27 0.308225213
+		4 0 0.09910447 25 0.100239509 26 0.50182510899999999 27 0.298830912
+		4 0 0.10925718199999999 25 0.080848212000000003 26 0.54144731900000009 
+		27 0.26844728699999998
+		4 0 0.088735112000000005 25 0.060975538000000003 26 0.54797225299999996 
+		27 0.30231709699999998
+		4 0 0.120111649 25 0.062111377000000002 26 0.49008277899999997 
+		27 0.32769419500000002
+		4 0 0.20619591400000001 25 0.034763001000000002 26 0.46489510800000006 
+		27 0.294145977
+		4 0 0.16979148799999999 25 0.051920830000000001 26 0.48008882300000005 
+		27 0.29819885899999998
+		5 0 0.110915929 25 0.030610096 26 0.28255059500000002 27 
+		0.55492078899999997 31 0.021002591000000001
+		5 0 0.150626075 25 0.013727916999999999 26 0.10764132899999999 
+		27 0.69140064999999995 31 0.036604029000000003
+		5 0 0.119945499 25 0.058672551000000003 26 0.29939225400000002 
+		27 0.52087708700000002 31 0.0011126090000000001
+		4 0 0.12850418 25 0.117497114 26 0.45551685800000008 27 0.29848184799999999
+		4 0 0.20322393699999999 25 0.17006876000000001 26 0.52331187099999998 
+		27 0.103395432
+		4 0 0.149478632 25 0.16342960200000001 26 0.59246851099999998 
+		27 0.094623255000000003
+		4 0 0.22514488699999999 25 0.12997597699999999 26 0.58117843200000008 
+		27 0.063700703999999997
+		4 0 0.20883427099999999 25 0.12109879 26 0.56481374800000006 
+		27 0.105253191
+		4 0 0.221300723 25 0.114035622 26 0.534799786 27 0.12986386899999999
+		4 0 0.34483529400000001 25 0.060585253999999998 26 0.48632757000000004 
+		27 0.10825188199999999
+		4 0 0.29802845 25 0.084659297999999994 26 0.51804218699999993 
+		27 0.099270065000000005
+		4 0 0.222872775 25 0.119373855 26 0.55351198599999996 27 
+		0.10424138400000001
+		5 0 0.13114890500000001 25 0.073608268000000004 26 0.49839061900000003 
+		27 0.29668983799999998 31 0.00016237000000000001
+		5 0 0.14225030699999999 25 0.096395964000000001 26 0.46521251799999996 
+		27 0.29595284199999999 31 0.000188369
+		5 0 0.14206344800000001 25 0.045725727000000001 26 0.28712184600000001 
+		27 0.51566342300000001 31 0.0094255559999999999
+		4 0 0.14297516199999999 25 0.112296615 26 0.44560006199999996 
+		27 0.299128161
+		4 0 0.21541423100000001 25 0.167017888 26 0.50060998900000009 
+		27 0.11695789199999999
+		4 0 0.217208494 25 0.17284165100000001 26 0.50162627100000001 
+		27 0.108323584
+		4 0 0.35895318999999998 25 0.21686093200000001 26 0.42402622400000017 
+		27 0.00015965400000000001
+		4 0 0.344975745 25 0.220692254 26 0.43351397600000002 27 
+		0.000818025
+		3 0 0.31647442599999998 25 0.220796098 26 0.46272947600000003
+		3 0 0.37106779899999998 25 0.18482211900000001 26 0.44411008200000007
+		3 0 0.42808082999999997 25 0.153921748 26 0.41799742200000001
+		4 0 0.45258351199999997 25 0.140048442 26 0.40204988200000003 
+		27 0.0053181640000000002
+		3 0 0.51937135099999998 25 0.078074319000000003 26 0.40255433000000002
+		3 0 0.44493065299999995 25 0.11154932200000001 26 0.44352002499999998
+		3 0 0.36385806399999998 25 0.15853874900000001 26 0.47760318700000004
+		4 0 0.211583313 25 0.147441343 26 0.52663545899999997 27 
+		0.114339885
+		4 0 0.35327468099999998 25 0.209199522 26 0.43737729499999994 
+		27 0.00014850200000000001
+		3 0 0.52648286799999999 25 0.25138588299999998 26 0.222131249
+		3 0 0.51421913299999999 25 0.26105432299999998 26 0.224726544
+		3 0 0.57765190700000002 25 0.22386714699999999 26 0.19848094599999999
+		3 0 0.61749077399999996 25 0.19798886600000001 26 0.18452035999999999
+		3 0 0.66245562499999999 25 0.18028882399999999 26 0.15725555099999999
+		3 0 0.65807206299999998 25 0.17420382000000001 26 0.16772411700000001
+		3 0 0.66513798300000004 25 0.130028698 26 0.20483331900000001
+		3 0 0.60287047299999996 25 0.15587011200000001 26 0.241259415
+		3 0 0.54304469700000002 25 0.20149320600000001 26 0.255462097
+		3 0 0.51308128200000003 25 0.23333863899999999 26 0.25358007900000001
+		4 0 0.344440199 25 0.18643641 26 0.46911412900000005 27 9.2620000000000004e-06
+		3 0 0.52438089700000001 25 0.24654804799999999 26 0.229071055
+		1 27 1
+		2 27 0.95492588300000003 31 0.045074116999999997
+		3 27 0.89906461900000001 28 2.4999999999999999e-08 31 0.100935356
+		2 27 0.88545401400000001 31 0.114545986
+		2 27 0.89545195099999997 31 0.104548049
+		2 27 0.88917863200000002 31 0.110821368
+		1 27 1
+		1 27 1
+		2 27 0.96982699699999997 31 0.030173003
+		2 27 0.92297631999999996 31 0.077023679999999997
+		1 27 1
+		2 27 0.97653500100000001 31 0.023464999
+		1 27 1
+		1 27 1
+		2 27 0.99655846400000003 31 0.0034415359999999998
+		5 0 0.0042325139999999997 25 0.00032749800000000001 26 0.0090568929999999999 
+		27 0.98616071399999994 31 0.00022238100000000001
+		4 0 0.043015888000000002 25 0.0021909299999999998 26 0.056663128 
+		27 0.89813005400000001
+		4 0 0.045543816000000001 25 0.003353474 26 0.098559511000000002 
+		27 0.85254319899999997
+		4 0 0.060192601999999998 25 0.025066425999999999 26 0.300900524 
+		27 0.61384044799999993
+		4 0 0.122469708 25 0.060349645 26 0.48154637300000003 27 
+		0.33563427400000001
+		4 0 0.23951350699999999 25 0.097997559999999997 26 0.55062975999999997 
+		27 0.11185917300000001
+		4 0 0.46208648799999996 25 0.12741756700000001 26 0.41049585799999999 
+		27 8.6999999999999998e-08
+		3 0 0.65814658399999992 25 0.16942877200000001 26 0.17242464399999999
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 32 1
+		1 0 0.94869871699999997;
+	setAttr ".wl[4108:4546].w"
+		2 25 0.048764137999999999 26 0.0025371450000000002
+		3 0 0.80030950099999998 25 0.148072431 26 0.051618068000000003
+		4 27 0.388171549 28 0.131940065 29 0.089070958000000006 30 
+		0.39081742800000008
+		4 27 0.15752965999999999 28 0.186468355 29 0.46855668899999992 
+		30 0.18744529600000001
+		4 27 0.24967814199999999 28 0.251208757 29 0.42152736700000004 
+		30 0.077585734000000003
+		4 27 0.37431568299999995 28 0.30943532299999998 29 0.31286909800000001 
+		30 0.0033798959999999999
+		4 27 0.55634671799999991 28 0.16071548699999999 29 0.096952919999999998 
+		30 0.18598487499999999
+		4 27 0.85902092100000005 28 0.14097790499999999 29 8.0400000000000005e-07 
+		30 3.7e-07
+		4 27 0.84948441100000005 28 0.11612423700000001 29 0.025547410999999999 
+		30 0.0088439409999999993
+		4 27 0.82563262400000004 28 0.120618871 29 0.048092461000000003 
+		30 0.0056560439999999998
+		4 27 0.77779528100000006 28 0.133957986 29 0.063583657000000002 
+		30 0.024663075999999999
+		4 27 0.691273625 28 0.15130299699999999 29 0.081807042999999996 
+		30 0.075616335000000007
+		2 27 0.92315188199999998 28 0.076848118000000007
+		2 27 0.96651489700000004 28 0.033485103000000002
+		3 27 0.71259444799999994 28 0.26524838499999998 29 0.022157166999999998
+		3 27 0.53196045200000008 28 0.34413882899999998 29 0.12390071900000001
+		4 0 0.114635815 25 0.013845035 26 0.27788545799999997 27 
+		0.59363369200000005
+		4 0 0.212872476 25 0.026486935999999999 26 0.46423974499999993 
+		27 0.29640084300000002
+		3 0 0.54420748899999993 25 0.073950099000000005 26 0.38184241200000002
+		3 0 0.69157688500000003 25 0.113063908 26 0.19535920700000001
+		4 0 0.34010565500000001 25 0.041572071000000002 26 0.50974111899999996 
+		27 0.108581155
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		4 27 0.79034758999999999 28 0.185528206 29 0.0030262209999999999 
+		31 0.021097983000000001
+		3 27 0.83101844800000002 28 0.167063501 29 0.001918051
+		3 27 0.85563007099999999 28 0.14290568000000001 29 0.0014642489999999999
+		3 27 0.86074454400000011 28 0.13772425999999999 29 0.0015311960000000001
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54276,7 +54737,7 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1;
-	setAttr ".wl[4397:4878].w"
+	setAttr ".wl[4547:5008].w"
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54382,171 +54843,21 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		2 0 0.95648801100000003 25 0.043511989000000001
-		2 0 0.97381482500000005 25 0.026185175000000002
-		2 0 0.936191459 25 0.063808540999999996
+		2 0 0.97525037700000006 25 0.024749622999999998
+		2 0 0.98075148999999995 25 0.01924851
+		2 0 0.98230017599999997 25 0.017699823999999999
 		2 0 0.99902520800000005 25 0.00097479200000000004
 		2 0 0.999682081 25 0.000317919
-		2 0 0.81860871400000002 25 0.18139128600000001
-		2 0 0.81857577400000003 25 0.18142422599999999
+		2 0 0.969873922 25 0.030126078000000001
+		2 0 0.96485604400000002 25 0.035143955999999997
 		1 0 1
 		2 0 0.99508611199999997 25 0.0049138879999999999
-		2 0 0.99312431000000001 25 0.0068756900000000003
-		2 0 0.94393838200000002 25 0.056061618000000001
-		2 0 0.83362895100000001 25 0.16637104899999999
-		2 0 0.952398034 25 0.047601966000000002
-		2 0 0.85807788699999998 25 0.14192211299999999
-		2 0 0.85997930499999997 25 0.140020695
+		2 0 0.99346809400000002 25 0.0065319059999999996
+		2 0 0.97884494700000002 25 0.021155053
+		2 0 0.97528418800000005 25 0.024715812
+		2 0 0.96675777200000002 25 0.033242227999999999
+		2 0 0.99197226599999999 25 0.0080277339999999999
+		2 0 0.99122460099999998 25 0.0087753989999999997
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54679,10 +54990,140 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.726172559 25 0.273827441
-		2 0 0.73393539800000007 25 0.26606460199999998
-		2 0 0.70038058400000003 25 0.29961941600000003
-		2 0 0.67256600799999999 25 0.32743399200000001
+		3 0 0.8742496139999999 25 0.115262268 26 0.010488117999999999
+		3 0 0.87553816699999998 25 0.116572314 26 0.0078895189999999994
+		3 0 0.89647276300000001 25 0.095802676000000003 26 0.0077245609999999996
+		3 0 0.88505137900000008 25 0.10712703599999999 26 0.0078215850000000007
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.97400787700000002 25 0.025992122999999999
+		2 0 0.98027508399999996 25 0.019724915999999999
+		2 0 0.99701708099999997 25 0.0029829190000000001
+		1 0 1
+		2 0 0.969572769 25 0.030427230999999999
+		2 0 0.97455680899999997 25 0.025443191
+		3 0 0.93799621700000002 25 0.061470849000000001 26 0.00053293399999999999
+		2 0 0.97017173400000001 25 0.029828265999999999
+		3 0 0.86071068100000003 25 0.13619836099999999 26 0.003090958
+		3 0 0.91183001100000005 25 0.086193212000000005 26 0.0019767769999999999
+		3 0 0.92372822700000001 25 0.073128282000000003 26 0.003143491
+		3 0 0.93926844999999992 25 0.058468923999999999 26 0.0022626259999999998
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54759,7 +55200,7 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1;
-	setAttr ".wl[4879:5332].w"
+	setAttr ".wl[5009:5419].w"
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54797,18 +55238,7 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		2 0 0.94389679500000001 25 0.056103205000000003
-		2 0 0.967055789 25 0.032944211000000001
-		2 0 0.99686008500000001 25 0.0031399150000000001
 		1 0 1
-		2 0 0.89030866799999997 25 0.109691332
-		2 0 0.932574668 25 0.067425332000000004
-		2 0 0.798323279 25 0.201676721
-		2 0 0.82766494700000004 25 0.17233505299999999
-		2 0 0.64011506600000001 25 0.35988493399999999
-		2 0 0.65188232000000002 25 0.34811767999999998
-		2 0 0.65566133300000007 25 0.34433866699999999
-		2 0 0.64970830400000001 25 0.35029169599999999
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54898,7 +55328,26 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
+		2 0 0.99986945299999996 25 0.00013054700000000001
 		1 0 1
+		2 0 0.99843392200000003 25 0.001566078
+		2 0 0.98211105099999996 25 0.017888949000000001
+		2 0 0.97904174899999996 25 0.020958251000000001
+		2 0 0.97744634600000002 25 0.022553653999999999
+		2 0 0.999983921 25 1.6079e-05
+		2 0 0.96977698599999995 25 0.030223013999999999
+		2 0 0.96156405899999997 25 0.038435941000000001
+		2 0 0.967682983 25 0.032317017000000003
+		2 0 0.96081167499999998 25 0.039188325000000003
+		2 0 0.97725404299999996 25 0.022745957000000001
+		2 0 0.94229247900000002 25 0.057707520999999998
+		3 0 0.91928537999999993 25 0.080605101999999998 26 0.000109518
+		3 0 0.89671453499999998 25 0.102693426 26 0.00059203900000000004
+		3 0 0.91059154900000006 25 0.089276131999999994 26 0.00013231899999999999
+		2 0 0.97017650600000005 25 0.029823493999999999
+		3 0 0.82479557800000003 25 0.171840347 26 0.0033640749999999998
+		3 0 0.83029436200000006 25 0.16639884799999999 26 0.00330679
+		3 0 0.81223753300000001 25 0.18467583100000001 26 0.0030866359999999998
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54921,6 +55370,11 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
+		3 0 0.84528157500000001 25 0.150962282 26 0.003756143
+		3 0 0.8748159350000001 25 0.12124956100000001 26 0.0039345040000000001
+		2 0 0.96236209500000003 25 0.037637904999999999
+		2 0 0.97684984100000005 25 0.023150159
+		2 0 0.97942844900000003 25 0.020571551
 		1 0 1
 		1 0 1
 		1 0 1
@@ -54941,6 +55395,17 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
+		3 0 0.74021329300000005 25 0.201731928 26 0.058054779000000001
+		3 0 0.70086806999999995 25 0.237833558 26 0.061298371999999997
+		3 0 0.64467753400000005 25 0.26671687799999999 26 0.088605587999999999
+		3 0 0.67115340600000006 25 0.24934134399999999 26 0.07950525
+		3 0 0.683011653 25 0.24723624499999999 26 0.069752101999999996
+		3 0 0.78792607300000006 25 0.154324399 26 0.057749528000000001
+		3 0 0.77515582599999999 25 0.17161828600000001 26 0.053225887999999999
+		3 0 0.71356271099999991 25 0.21678066100000001 26 0.069656627999999998
+		3 0 0.78366216199999994 25 0.15498226500000001 26 0.061355572999999997
+		3 0 0.81382705799999999 25 0.133831845 26 0.052341097000000003
+		3 0 0.80944102000000007 25 0.13659207700000001 26 0.053966902999999997
 		1 0 1
 		1 0 1
 		1 0 1
@@ -55001,3095 +55466,3231 @@ createNode skinCluster -n "skinCluster1";
 		1 0 1
 		1 0 1
 		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		2 0 0.99985534899999995 25 0.00014465100000000001
-		1 0 1
-		2 0 0.99826473299999996 25 0.001735267
-		2 0 0.97688111899999996 25 0.023118881000000001
-		2 0 0.95702414199999997 25 0.042975857999999999
-		2 0 0.94322044000000005 25 0.05677956
-		2 0 0.99998218400000005 25 1.7816e-05
-		2 0 0.90166800400000002 25 0.098331996000000005
-		2 0 0.88724904500000001 25 0.112750955
-		2 0 0.87207021200000001 25 0.12792978799999999
-		2 0 0.86679730700000002 25 0.13320269300000001
-		2 0 0.93972243300000002 25 0.060277566999999997
-		2 0 0.80461420800000005 25 0.195385792
-		2 0 0.77075075400000004 25 0.22924924599999999
-		2 0 0.75836168300000006 25 0.24163831699999999
-		2 0 0.75844874400000006 25 0.24155125599999999
-		2 0 0.86799998499999997 25 0.132000015
-		2 0 0.65056565399999999 25 0.34943434600000001
-		2 0 0.63196667100000004 25 0.36803332900000002
-		2 0 0.63276815500000005 25 0.367231845
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		2 0 0.657725381 25 0.342274619
-		2 0 0.67805736500000002 25 0.32194263499999998
-		2 0 0.81591859799999999 25 0.18408140200000001
-		2 0 0.84555260399999999 25 0.15444739599999999
-		2 0 0.92954683400000004 25 0.070453165999999998
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		2 0 0.44690475699999999 25 0.55309524300000001
-		2 0 0.44453587700000002 25 0.55546412300000003
-		2 0 0.41962432199999999 25 0.58037567800000001
-		2 0 0.42515571800000002 25 0.57484428200000004
-		2 0 0.45251729000000002 25 0.54748271000000004
-		2 0 0.441024888 25 0.55897511200000005
-		2 0 0.47123639699999997 25 0.52876360300000003
-		2 0 0.43082631300000002 25 0.56917368700000004
-		2 0 0.45812080900000002 25 0.54187919100000004
-		2 0 0.491089049 25 0.50891095100000006
-		2 0 0.62470696400000003 25 0.37529303600000002
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[5333:5832].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[5833:6332].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[6333:6832].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[6833:7332].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[7333:7832].w"
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1;
-	setAttr ".wl[7833:8202].w"
-		1 25 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.035375095000000002 25 0.96462490499999998
-		2 0 0.033833447000000003 25 0.96616655299999998
-		2 0 0.019390586000000001 25 0.98060941400000001
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.00034920699999999998 25 0.99965079300000004
-		2 0 4.0772999999999997e-05 25 0.99995922699999995
-		2 0 0.070872584000000002 25 0.92912741600000004
-		2 0 0.036203352000000001 25 0.96379664799999998
-		2 0 0.0013210699999999999 25 0.99867892999999996
-		1 25 1
-		1 25 1
-		1 25 1
-		2 0 0.13805056299999999 25 0.86194943700000004
-		2 0 0.13191976499999999 25 0.86808023499999998
-		2 0 0.112483218 25 0.88751678200000006
-		2 0 0.0059771870000000001 25 0.99402281299999995
-		2 0 0.074402573 25 0.92559742700000003
-		2 0 0.221656885 25 0.77834311499999997
-		2 0 0.22663330700000001 25 0.77336669300000005
-		2 0 0.219557012 25 0.780442988
-		2 0 0.211541698 25 0.788458302
-		2 0 0.16902769000000001 25 0.83097231000000005
-		2 0 0.087491181000000001 25 0.91250881900000003
-		2 0 0.26284128000000001 25 0.73715872000000005
-		2 0 0.26904213599999999 25 0.73095786400000007
-		2 0 0.24538347299999999 25 0.75461652700000004
-		2 0 0.228297476 25 0.77170252400000006
-		2 0 0.090928303000000002 25 0.90907169700000001
-		2 0 0.224870449 25 0.77512955100000003
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 25 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 0 1
-		1 25 1
-		1 25 1
-		1 25 1;
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 5.5483999999999999e-05 28 0.000108013 29 0.0012201860000000001 
+		30 0.99861631699999998
+		3 27 4.0000000000000002e-09 29 9.9999999999999995e-08 30 0.99999989600000005
+		4 27 0.00089696600000000002 28 0.0035501780000000002 29 0.019509571999999999 
+		30 0.97604328399999996
+		1 30 1
+		1 30 1
+		4 27 0.00019022099999999999 28 0.00028248100000000001 29 0.0011210689999999999 
+		30 0.99840622899999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00061626499999999996 28 0.00074434100000000003 29 0.0082477690000000003 
+		30 0.990391625
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.019300239 28 0.0067092860000000001 29 0.016418780000000001 
+		30 0.95757169500000006
+		4 27 0.016983887999999999 28 0.0052272200000000003 29 0.041833203999999999 
+		30 0.93595568799999995
+		4 27 0.028578998000000001 28 0.008163867 29 0.038996517000000001 
+		30 0.92426061800000003
+		4 27 0.020767888000000002 28 0.0081634289999999998 29 0.021800835000000001 
+		30 0.94926784799999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 8.9000000000000003e-08 28 1.08e-07 29 1.6060000000000002e-06 
+		30 0.99999819700000003
+		4 27 1.4e-08 28 1.4e-08 29 2.29e-07 30 0.99999974300000005
+		4 27 0.00049461800000000005 28 0.0011217169999999999 29 0.013490343 
+		30 0.98489332200000002;
+	setAttr ".wl[5420:5732].w"
+		4 27 9.3885e-05 28 0.00014325199999999999 29 0.0019321119999999999 
+		30 0.99783075099999996
+		4 27 0.00088708999999999999 28 0.00071147799999999998 29 0.008400724 
+		30 0.99000070799999995
+		4 27 8.3380999999999993e-05 28 0.00011776400000000001 29 0.0015851039999999999 
+		30 0.99821375099999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 8.7660000000000004e-06 28 5.7100000000000004e-06 29 7.6977999999999994e-05 
+		30 0.99990854600000001
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0031473310000000002 28 0.0022998990000000002 29 0.010968344 
+		30 0.98358442599999996
+		1 30 1
+		1 30 1
+		4 27 1.5710000000000001e-06 28 2.058e-06 29 2.6522000000000001e-05 
+		30 0.99996984899999997
+		4 27 0.00037416400000000002 28 0.00050030099999999998 29 0.0064063940000000002 
+		30 0.99271914100000003
+		4 27 0.0091247010000000007 28 0.0029605819999999998 29 0.027668295999999998 
+		30 0.96024642100000002
+		4 27 0.00010203400000000001 28 0.000136995 29 0.001842755 30 
+		0.99791821599999997
+		4 27 1.0844e-05 28 1.2626000000000001e-05 29 0.00017693599999999999 
+		30 0.99979959399999996
+		4 27 0.0044514730000000001 28 0.0028276159999999998 29 0.0037990250000000001 
+		30 0.98892188599999997
+		4 27 0.060469984999999997 28 0.02250574 29 0.036024246000000003 
+		30 0.88100002899999996
+		4 27 0.062447213000000001 28 0.024732961000000001 29 0.048347582 
+		30 0.864472244
+		4 27 0.066994663999999995 28 0.015638868 29 0.059949301000000003 
+		30 0.85741716700000004
+		4 27 0.058160156999999997 28 0.008476094 29 0.052384791 30 
+		0.88097895800000003
+		4 27 0.021151953000000001 28 0.005476313 29 0.043389367999999998 
+		30 0.92998236599999995
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 1.5800000000000001e-07 28 1.66e-07 29 2.3949999999999999e-06 
+		30 0.99999728099999996
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		2 29 2.0000000000000001e-09 30 0.99999999799999995
+		4 27 8.2399999999999997e-07 28 8.1399999999999996e-07 29 1.2675000000000001e-05 
+		30 0.99998568700000001
+		4 27 1.1199000000000001e-05 28 1.3208e-05 29 0.00019639000000000001 
+		30 0.99977920300000001
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 2.0000000000000001e-09 28 2.0000000000000001e-09 29 3.1e-08 
+		30 0.99999996499999999
+		2 29 1.0000000000000001e-09 30 0.99999999900000003
+		4 27 4.6999999999999997e-08 28 4.1999999999999999e-08 29 6.7299999999999995e-07 
+		30 0.99999923800000001
+		2 29 6.9999999999999998e-09 30 0.99999999299999998
+		4 27 1.0443e-05 28 1.1251e-05 29 0.00016896000000000001 30 
+		0.99980934600000004
+		4 27 5.82e-07 28 5.2900000000000004e-07 29 8.3450000000000006e-06 
+		30 0.99999054399999998
+		4 27 4.9509999999999997e-06 28 5.5269999999999998e-06 29 7.8793000000000003e-05 
+		30 0.999910729
+		4 27 1.0300000000000001e-07 28 8.3999999999999998e-08 29 1.2869999999999999e-06 
+		30 0.99999852600000005
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		2 29 2.0000000000000001e-09 30 0.99999999799999995
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 1.4999999999999999e-08 28 1.2e-08 29 1.86e-07 30 0.99999978700000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 5.8100000000000003e-07 28 2.7799999999999997e-07 29 4.087e-06 
+		30 0.99999505399999999
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00021600300000000001 28 0.000104443 29 0.0015316939999999999 
+		30 0.99814786
+		4 27 2.3815000000000002e-05 28 6.5681999999999999e-05 29 0.00057127999999999996 
+		30 0.999339223
+		4 27 1.15e-07 28 2.0699999999999999e-07 29 1.6199999999999999e-06 
+		30 0.99999805799999997
+		4 27 2.5299999999999999e-06 28 1.9180000000000001e-06 29 1.9038e-05 
+		30 0.99997651399999998
+		4 27 0.00087277700000000004 28 0.00151537 29 0.016328700000000002 
+		30 0.98128315300000002
+		4 27 0.00077320799999999995 28 0.0020599540000000001 29 0.017011117999999999 
+		30 0.98015571999999995
+		4 27 0.002242385 28 0.0044347329999999997 29 0.035138964000000002 
+		30 0.95818391800000002
+		4 27 0.003336173 28 0.0054507069999999999 29 0.047979123999999998 
+		30 0.94323399600000002
+		4 27 0.001241224 28 0.002752544 29 0.02322364 30 0.97278259199999995
+		4 27 0.0024470339999999998 28 0.0076644959999999998 29 0.056386907 
+		30 0.93350156299999998
+		4 27 0.0052892310000000001 28 0.017771987999999999 29 0.11362707800000001 
+		30 0.86331170299999993
+		4 27 0.0063223649999999999 28 0.022533773999999999 29 0.141548286 
+		30 0.82959557500000003
+		4 27 0.0044972889999999998 28 0.033688492 29 0.204055456 30 
+		0.757758763
+		4 27 0.0076234739999999999 28 0.047536107000000001 29 0.25758503700000002 
+		30 0.68725538199999991
+		4 27 0.011878733000000001 28 0.067893629999999996 29 0.30328585600000002 
+		30 0.61694178099999997
+		4 27 0.028667862999999998 28 0.071152240000000005 29 0.31650803999999999 
+		30 0.58367185700000002
+		4 27 0.063949997999999994 28 0.037038158000000002 29 0.028205072000000001 
+		30 0.87080677200000001
+		4 27 0.095270288999999994 28 0.083971680000000007 29 0.078144612000000002 
+		30 0.742613419
+		4 27 0.103033732 28 0.107247231 29 0.13480811600000001 30 
+		0.65491092100000003
+		4 27 0.10987056100000001 28 0.096566242999999996 29 0.15203955999999999 
+		30 0.64152363599999995
+		4 27 0.101133661 28 0.051186923000000002 29 0.14858709 30 
+		0.69909232600000004
+		4 27 0.087254735 28 0.029003752000000001 29 0.13140607900000001 
+		30 0.75233543400000003
+		4 27 0.017722620000000001 28 0.088124834999999999 29 0.34271165799999997 
+		30 0.55144088700000005
+		4 27 0.101651966 28 0.203948149 29 0.37072516599999994 30 
+		0.323674719
+		4 27 0.017018307999999999 28 0.013467016 29 0.091385884000000001 
+		30 0.87812879200000005
+		4 27 0.00093923200000000002 28 0.0031882439999999998 29 0.033000046999999998 
+		30 0.962872477
+		4 27 0.00020690300000000001 28 0.000306247 29 0.0041725770000000002 
+		30 0.99531427299999997
+		4 27 9.4600000000000003e-07 28 1.401e-06 29 1.9089999999999998e-05 
+		30 0.99997856299999999
+		2 29 6.9999999999999998e-09 30 0.99999999299999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0089525479999999994 28 0.099846168999999999 29 0.43484811400000001 
+		30 0.45635316899999995
+		4 27 0.063898125 28 0.13582029800000001 29 0.42777916300000002 
+		30 0.372502414
+		4 27 0.083994385000000005 28 0.13831263499999999 29 0.4332830290000001 
+		30 0.34440995099999999
+		4 27 0.12709489199999999 28 0.20064205199999999 29 0.51002386700000002 
+		30 0.16223918900000001
+		4 27 0.17368453 28 0.275389675 29 0.43293861299999992 30 0.117987182
+		3 27 0.21161279499999999 28 0.27393077199999999 29 0.40977245999999995;
+	setAttr ".wl[5732:6121].w"
+		1 30 0.104683973
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 1.4387000000000001e-05 28 2.3961e-05 29 0.00032694400000000002 
+		30 0.99963470799999998
+		4 27 0.051627961999999999 28 0.060997312999999997 29 0.257370247 
+		30 0.63000447800000003
+		4 27 0.058577495 28 0.13732828 29 0.280353723 30 0.523740502
+		4 27 0.080330249000000006 28 0.233730773 29 0.26022469999999998 
+		30 0.425714278
+		4 27 0.14598081700000001 28 0.22581263700000001 29 0.22285849299999999 
+		30 0.40534805300000004
+		4 27 0.31056678399999998 28 0.178423465 29 0.13732683600000001 
+		30 0.37368291500000006
+		4 27 0.41978624600000003 28 0.134118459 29 0.087920140999999993 
+		30 0.358175154
+		4 27 0.002348653 28 0.025045601000000001 29 0.16046269399999999 
+		30 0.81214305200000003
+		4 27 1.2801e-05 28 9.1726999999999998e-05 29 0.00078590799999999998 
+		30 0.99910956399999995
+		4 27 0.00056712899999999998 28 0.00088825099999999995 29 0.012008216 
+		30 0.98653640399999998
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 7.0200000000000001e-07 28 1.5900000000000001e-07 29 1.6583999999999999e-05 
+		30 0.999982555
+		4 27 0.0034229320000000001 28 0.0019812779999999999 29 0.0097597559999999996 
+		30 0.98483603399999997
+		4 27 5.6885999999999997e-05 28 0.00024418200000000001 29 0.0014455869999999999 
+		30 0.99825334499999996
+		1 30 1
+		4 27 3.3639999999999999e-06 28 6.1026000000000002e-05 29 0.001721251 
+		30 0.998214359
+		4 27 0.001166147 28 0.00302045 29 0.015033247 30 0.98078015600000001
+		1 30 1
+		1 30 1
+		4 27 4.316e-05 28 5.6901999999999998e-05 29 0.00019803400000000001 
+		30 0.99970190400000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.00029059799999999998 28 0.00057306399999999997 29 0.0053038629999999998 
+		30 0.99383247500000005
+		1 30 1
+		1 30 1
+		4 27 0.0012203750000000001 28 0.001596641 29 0.0055002890000000002 
+		30 0.99168269499999995
+		4 27 1.7810000000000001e-05 28 0.001250424 29 0.0057594630000000003 
+		30 0.99297230299999995
+		4 27 0.026982010000000001 28 0.0098695680000000004 29 0.034204024 
+		30 0.92894439800000006
+		4 27 0.024905890999999999 28 0.0061134980000000002 29 0.039977259000000001 
+		30 0.92900335200000006
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 7.2699999999999999e-07 28 1.2230000000000002e-06 29 1.1995e-05 
+		30 0.99998605500000004
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 4.0000000000000002e-09 28 1.4e-08 29 7.1099999999999995e-07 
+		30 0.99999927099999997
+		1 30 1
+		4 27 3.7580000000000003e-05 28 0.000121193 29 0.00086168599999999996 
+		30 0.99897954099999997
+		1 30 1
+		4 27 4.5399999999999997e-06 28 5.1630000000000004e-06 29 6.4500999999999998e-05 
+		30 0.99992579599999998
+		4 27 0.00048483400000000001 28 0.00060410499999999996 29 0.0073563969999999998 
+		30 0.99155466400000003
+		4 27 0.010588159 28 0.0039526279999999997 29 0.037665425000000002 
+		30 0.94779378800000003
+		4 27 1.4e-08 28 2e-08 29 2.6199999999999999e-07 30 0.99999970400000004
+		4 27 0.00026074799999999999 28 0.00035408400000000001 29 0.0046088279999999997 
+		30 0.99477634000000004
+		4 27 0.0047276159999999996 28 0.001934568 29 0.019232956999999998 
+		30 0.97410485899999999
+		1 30 1
+		4 27 0.044601343000000002 28 0.012753244 29 0.018909820000000001 
+		30 0.92373559299999997
+		4 27 0.064060495999999995 28 0.02275286 29 0.060340193 30 
+		0.85284645100000001
+		4 27 0.039425485000000003 28 0.0074146749999999999 29 0.051059818 
+		30 0.90210002199999995
+		4 27 0.069143857000000003 28 0.010141226 29 0.050202709999999998 
+		30 0.87051220699999998
+		4 27 0.0080314889999999993 28 0.0036345370000000002 29 0.034336186999999997 
+		30 0.95399778700000004
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 6e-09 28 5.0000000000000001e-09 29 8.2000000000000006e-08 
+		30 0.99999990699999997
+		3 27 1.0000000000000001e-09 29 1.0999999999999999e-08 30 0.99999998800000001
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1;
+	setAttr ".wl[6122:6381].w"
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 2.7999999999999999e-08 28 5.2999999999999998e-08 29 7.3900000000000004e-07 
+		30 0.99999917999999999
+		1 30 1
+		1 30 1
+		4 27 4.1423e-05 28 6.4004000000000006e-05 29 0.00088624000000000005 
+		30 0.99900833300000003
+		4 27 5.9039999999999997e-06 28 2.3946000000000001e-05 29 0.00032725199999999999 
+		30 0.99964289799999995
+		4 27 1.7056999999999999e-05 28 4.0608999999999997e-05 29 0.00032156099999999999 
+		30 0.99962077299999996
+		4 27 4.9361999999999999e-05 28 7.0085000000000004e-05 29 0.00099007600000000011 
+		30 0.998890477
+		4 27 0.00074042699999999999 28 0.0017975039999999999 29 0.016911028000000002 
+		30 0.98055104100000001
+		4 27 0.0013909739999999999 28 0.0031468889999999999 29 0.024609795 
+		30 0.97085234200000003
+		4 27 0.0043452289999999999 28 0.0058356800000000002 29 0.060660145999999998 
+		30 0.92915894499999996
+		4 27 0.00087034199999999997 28 0.0024057319999999998 29 0.026841324 
+		30 0.96988260199999998
+		4 27 0.001582504 28 0.0051802259999999996 29 0.040627943 30 
+		0.95260932700000001
+		4 27 0.003916681 28 0.011444914 29 0.080204211999999997 30 
+		0.90443419299999994
+		4 27 0.0074164549999999997 28 0.023654228999999999 29 0.160211574 
+		30 0.80871774200000002
+		4 27 0.022340509000000001 28 0.0085577359999999998 29 0.061991286 
+		30 0.90711046900000003
+		4 27 0.0033896210000000002 28 0.014728541 29 0.107336931 30 
+		0.87454490699999998
+		4 27 0.0091900720000000005 28 0.057765217000000001 29 0.28266808399999999 
+		30 0.65037662699999998
+		4 27 0.0060257740000000002 28 0.039166769999999997 29 0.230493114 
+		30 0.724314342
+		4 27 0.0058478840000000002 28 0.023727501000000002 29 0.15446153200000001 
+		30 0.81596308299999998
+		4 27 0.0080953789999999998 28 0.041946557000000002 29 0.21410438400000001 
+		30 0.73585367999999995
+		4 27 0.033248303999999999 28 0.069041258999999994 29 0.33039045700000003 
+		30 0.56731997999999995
+		4 27 0.011902464999999999 28 0.046917568 29 0.23804758000000001 
+		30 0.70313238699999991
+		4 27 0.069311901999999995 28 0.034551353999999999 29 0.024720223999999999 
+		30 0.87141652000000003
+		1 30 1
+		4 27 0.085181795000000005 28 0.058137815000000002 29 0.047674917999999997 
+		30 0.80900547199999995
+		4 27 0.049988139000000001 28 0.029073272000000001 29 0.032712845999999997 
+		30 0.88822574300000001
+		4 27 0.10016813500000001 28 0.10382825599999999 29 0.10932270199999999 
+		30 0.68668090699999995
+		4 27 0.085529938999999999 28 0.059820955000000002 29 0.082797493999999999 
+		30 0.77185161199999996
+		4 27 0.093967102999999996 28 0.054907958 29 0.094142516999999995 
+		30 0.75698242199999999
+		4 27 0.10214527499999999 28 0.037212255 29 0.137893247 30 
+		0.722749223
+		4 27 0.098718016000000006 28 0.074936991999999994 29 0.15878072700000001 
+		30 0.66756426499999999
+		4 27 0.097427416000000003 28 0.027984999 29 0.088302338999999994 
+		30 0.78628524599999994
+		4 27 0.074473443 28 0.017864983000000001 29 0.086581544999999996 
+		30 0.82108002899999999
+		4 27 0.075192564000000003 28 0.044761904999999998 29 0.19240500699999999 
+		30 0.68764052399999998
+		4 27 0.027115667999999999 28 0.137678309 29 0.379745789 30 
+		0.45546023399999996
+		4 27 0.063262529999999997 28 0.17801382599999999 29 0.32977648799999998 
+		30 0.428947156
+		4 27 0.091607735999999995 28 0.15700725300000001 29 0.218710024 
+		30 0.53267498699999993
+		4 27 0.22398410199999999 28 0.28943692999999998 29 0.31850941799999993 
+		30 0.16806955000000001
+		4 27 0.25926043999999998 28 0.26564413500000017 29 0.215614853 
+		30 0.25948057200000002
+		4 27 0.19253812300000001 28 0.136885693 29 0.116048821 30 
+		0.55452736299999994
+		4 27 0.20041102899999999 28 0.100478897 29 0.070613369999999995 
+		30 0.62849670400000002
+		4 27 0.0096866720000000003 28 0.019972152 29 0.12941913799999999 
+		30 0.84092203799999998
+		4 27 0.00026297099999999997 28 0.0012903979999999999 29 0.012437391000000001 
+		30 0.98600924000000001
+		4 27 0.0037000560000000002 28 0.0081137870000000008 29 0.069763285999999994 
+		30 0.91842287099999997
+		4 27 0.000479307 28 0.00066918399999999997 29 0.0094325350000000006 
+		30 0.98941897400000001
+		4 27 6.06e-07 28 8.6000000000000002e-07 29 1.2153e-05 30 0.99998638100000004
+		4 27 1.0000000000000001e-09 28 2.0000000000000001e-09 29 2.7999999999999999e-08 
+		30 0.99999996899999999
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.056864244000000001 28 0.020694010999999998 29 0.114796287 
+		30 0.80764545799999998
+		4 27 0.0055102900000000002 28 0.055421757000000002 29 0.28519520300000001 
+		30 0.65387275
+		4 27 0.039700149999999997 28 0.119416523 29 0.4349429170000001 
+		30 0.40594040999999997
+		4 27 0.011262961 28 0.095171685000000006 29 0.38992126700000002 
+		30 0.50364408699999996
+		4 27 0.0082582909999999992 28 0.071814166999999998 29 0.35003803300000003 
+		30 0.56988950899999991
+		4 27 0.034108910999999999 28 0.096584 29 0.37393686300000001 30 
+		0.49537022599999997
+		4 27 0.095371876999999994 28 0.13127398500000001 29 0.45267844100000004 
+		30 0.32067569699999998
+		4 27 0.055818744000000003 28 0.099118297999999994 29 0.38153414800000002 
+		30 0.46352881000000001
+		4 27 0.120982988 28 0.21376682399999999 29 0.42335988799999996 
+		30 0.2418903
+		4 27 0.245337255 28 0.30513220200000002 29 0.39496761299999994 
+		30 0.054562930000000003
+		4 27 0.042654821000000002 28 0.135074583 29 0.50994112899999988 
+		30 0.31232946700000003
+		4 27 0.098569183000000005 28 0.19550453700000001 29 0.45876264200000005 
+		30 0.24716363799999999
+		4 27 0.14972013200000001 28 0.23716248400000001 29 0.49729557300000005 
+		30 0.115821811
+		4 27 0.12661826500000001 28 0.19716753200000001 29 0.45399528099999997 
+		30 0.22221892200000001
+		4 27 0.29918066799999998 28 0.36274026000000004 29 0.329053235 
+		30 0.0090258370000000001
+		4 27 0.33193998899999999 28 0.35599592300000005 29 0.30280508699999997 
+		30 0.0092590009999999993
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 9.0296000000000004e-05 28 3.2969999999999998e-05 29 0.00043975999999999998 
+		30 0.99943697399999998
+		1 30 1
+		4 27 0.238235902 28 0.25944993399999999 29 0.41459769299999993 
+		30 0.087716471000000004
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 3.2399999999999999e-07 28 4.4700000000000002e-07 29 6.3300000000000004e-06 
+		30 0.99999289899999999
+		4 27 0.029372861 28 0.075274542999999999 29 0.30168994799999999 
+		30 0.59366264800000002
+		4 27 0.077799027000000007 28 0.092144821000000002 29 0.222298629 
+		30 0.60775752299999997
+		4 27 0.19774524900000001 28 0.28372797600000005 29 0.24854500400000001 
+		30 0.26998177099999998
+		4 27 0.107732516 28 0.166795203 29 0.18878092099999999 30 
+		0.53669135999999995
+		4 27 0.47452658700000006 28 0.18862121800000001 29 0.12606360999999999 
+		30 0.210788585
+		4 27 0.54634590599999999 28 0.15968291800000001 29 0.095116319000000005 
+		30 0.198854857
+		4 27 0.0032268309999999999 28 0.029107345999999999 29 0.180436507 
+		30 0.78722931600000001
+		4 27 7.8825999999999994e-05 28 0.00033665300000000002 29 0.0029440809999999999 
+		30 0.99664043999999996
+		4 27 0.00071650100000000003 28 0.001095096 29 0.013799478 30 
+		0.98438892499999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.028829611000000002 28 0.040832657000000001 29 0.21036922499999999 
+		30 0.71996850700000004
+		4 27 0.38498738700000001 28 0.138321623 29 0.089651770000000006 
+		30 0.38703921999999996
+		4 27 0.40278844999999996 28 0.14540819999999999 29 0.101098626 
+		30 0.35070472400000002
+		4 27 0.21780527799999999 28 0.20792432999999999 29 0.179828563 
+		30 0.39444182899999997
+		4 27 0.068296133999999994 28 0.201560393 29 0.27381575000000002 
+		30 0.45632772300000007
+		4 27 0.058481877000000002 28 0.089886859999999999 29 0.27487062000000001 
+		30 0.57676064299999996
+		4 27 0.00082774499999999996 28 0.0095417279999999993 29 0.076823090999999996 
+		30 0.91280743600000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 5.8838999999999997e-05 28 0.00015772599999999999 29 0.00085171200000000002 
+		30 0.99893172299999999
+		1 30 1
+		1 30 1;
+	setAttr ".wl[6382:6726].w"
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 2.23e-07 28 3.77e-07 29 1.8686999999999999e-05 30 0.99998071300000002
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.001979321 28 0.011935388999999999 29 0.089227907999999995 
+		30 0.89685738199999998
+		4 27 0.00457413 28 0.017788602000000001 29 0.126785227 30 
+		0.850852041
+		4 27 0.0069552320000000004 28 0.033188282 29 0.18500957300000001 
+		30 0.77484691299999997
+		4 27 0.00080892599999999996 28 0.00037523199999999997 29 0.00028379399999999997 
+		30 0.99853204799999995
+		4 27 0.0032436330000000001 28 0.002064696 29 0.002080396 30 
+		0.99261127500000002
+		4 27 0.072471358999999999 28 0.052847170999999998 29 0.062177367999999997 
+		30 0.81250410200000001
+		4 27 0.097326649000000001 28 0.041135347000000003 29 0.096005209999999994 
+		30 0.76553279399999996
+		4 27 0.090008650999999995 28 0.021546664 29 0.085640118000000001 
+		30 0.80280456700000002
+		4 27 0.039589759000000002 28 0.115526593 29 0.32638358499999998 
+		30 0.51850006299999996
+		4 27 0.15422881199999999 28 0.27333468399999999 29 0.287470948 
+		30 0.28496555600000001
+		4 27 0.34907239799999995 28 0.23286389699999999 29 0.17493563400000001 
+		30 0.243128071
+		4 27 0.53905405000000006 28 0.163137535 29 0.10070090600000001 
+		30 0.19710750899999999
+		4 27 0.18926795199999999 28 0.093483337999999999 29 0.063571207000000005 
+		30 0.65367750300000005
+		4 27 0.0045539650000000001 28 0.005569119 29 0.052403717000000002 
+		30 0.93747319900000003
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.051753820999999998 28 0.013152594 29 0.077157558000000001 
+		30 0.85793602699999993
+		4 27 0.046550332 28 0.030772982000000001 29 0.16257402500000001 
+		30 0.76010266100000001
+		4 27 0.0060869840000000001 28 0.062059153999999998 29 0.31939530300000002 
+		30 0.61245855900000001
+		4 27 0.012210692 28 0.086229940000000005 29 0.36859223200000002 
+		30 0.53296713600000001
+		4 27 0.23347178699999999 28 0.30373896900000003 29 0.35255939199999992 
+		30 0.110229852
+		4 27 0.030035389999999999 28 0.14476423799999999 29 0.43967744999999997 
+		30 0.38552292199999999
+		4 27 0.067976540000000002 28 0.16784802300000001 29 0.48973943500000006 
+		30 0.27443600200000001
+		4 27 0.25936762899999999 28 0.32960590899999997 29 0.40250229700000012 
+		30 0.0085241650000000002
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.36200459399999996 28 0.33079979399999998 29 0.30404737700000001 
+		30 0.0031482350000000001
+		4 27 0.15052780299999999 28 0.18682707600000001 29 0.46628178800000003 
+		30 0.196363333
+		4 27 0.059055541000000003 28 0.094701623999999998 29 0.40067570400000002 
+		30 0.44556713100000006
+		1 30 1
+		4 27 0.017156360999999998 28 0.046940949000000003 29 0.25285565199999999 
+		30 0.683047038
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		4 27 0.0065521850000000003 28 0.048764960000000003 29 0.25391782600000001 
+		30 0.69076502899999992
+		4 27 0.55765328800000002 28 0.15947450599999999 29 0.096449491999999998 
+		30 0.18642271399999999
+		4 27 0.24670726000000001 28 0.109417309 29 0.082640095999999996 
+		30 0.561235335
+		4 27 0.122319579 28 0.163678394 29 0.15676643500000001 30 
+		0.55723559199999995
+		4 27 0.076958548000000002 28 0.12910523500000001 29 0.22919458100000001 
+		30 0.56474163599999994
+		4 27 0.086655217000000007 28 0.061389831999999998 29 0.211840679 
+		30 0.64011427199999993
+		4 27 0.001765682 28 0.0098787170000000004 29 0.081521705 30 
+		0.90683389599999997
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		1 30 1
+		3 27 0.52020261899999998 28 0.35443960299999999 29 0.125357778
+		4 27 0.39593132400000003 28 0.38057917699999999 29 0.22193950800000001 
+		30 0.0015499909999999999
+		3 27 0.40310412099999998 28 0.40139359000000002 29 0.195502289
+		3 27 0.42820755799999999 28 0.39818613000000003 29 0.17360631200000001
+		4 27 0.40715166300000005 28 0.33906028399999999 29 0.23004986199999999 
+		30 0.023738190999999999
+		4 27 0.41062816999999996 28 0.31362553100000001 29 0.22383177200000001 
+		30 0.051914527000000002
+		4 27 0.39001955999999993 28 0.30718241000000002 29 0.208285523 
+		30 0.094512506999999996
+		4 27 0.38839912200000015 28 0.30011036200000002 29 0.19666429499999999 
+		30 0.11482622100000001
+		4 27 0.69583050999999996 28 0.14854094000000001 29 0.079499558999999997 
+		30 0.076128990999999993
+		4 27 0.42813356899999999 28 0.27615078999999998 29 0.17553558899999999 
+		30 0.120180052
+		4 27 0.52462986 28 0.22568366100000001 29 0.14001023800000001 
+		30 0.10967624099999999
+		4 27 0.625895698 28 0.17700290599999999 29 0.101164579 30 
+		0.095936816999999994
+		4 27 0.67818104300000004 28 0.15286829399999999 29 0.080726215000000004 
+		30 0.088224447999999997
+		4 27 0.6849611550000001 28 0.150539704 29 0.079460243 30 0.085038898000000002
+		3 27 0.47830032799999994 28 0.37934433899999997 29 0.142355333
+		2 27 0.87309745299999997 28 0.126902547
+		2 27 0.93716983500000006 28 0.062830164999999993
+		1 27 1
+		1 27 1
+		2 27 0.89477550400000005 28 0.105224496
+		2 27 0.95452620099999996 28 0.045473799000000002
+		1 27 1
+		1 27 1
+		3 27 0.93150770900000002 28 0.068476227000000001 29 1.6064000000000001e-05
+		2 27 0.89090163499999997 28 0.109098365
+		2 27 0.93989509800000004 28 0.060104902000000002
+		1 27 1
+		2 27 0.96955505799999997 28 0.030444941999999999
+		1 27 1
+		1 27 1
+		2 27 0.89273279800000005 28 0.10726720200000001
+		3 27 0.86289437700000005 28 0.137030016 29 7.5606999999999996e-05
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1;
+	setAttr ".wl[6727:7162].w"
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		2 27 0.95732046500000001 28 0.042679534999999998
+		3 27 0.80166894499999997 28 0.194158994 29 0.0041720610000000003
+		3 27 0.81462276700000003 28 0.16838119600000001 29 0.016996036999999999
+		3 27 0.820392813 28 0.155900385 29 0.023706801999999999
+		3 27 0.82060147300000008 28 0.14453007400000001 29 0.034868453000000001
+		3 27 0.81230552199999995 28 0.15288464399999999 29 0.034809833999999998
+		3 27 0.78259008500000005 28 0.17962323199999999 29 0.037786683000000001
+		4 27 0.74800344099999994 28 0.21186632599999999 29 0.040012988999999999 
+		30 0.000117244
+		4 27 0.72293881500000012 28 0.234072266 29 0.041998527000000001 
+		30 0.0009903920000000001
+		4 27 0.82210775800000002 28 0.146224199 29 0.026695091000000001 
+		30 0.0049729520000000001
+		4 27 0.84765927399999996 28 0.127689096 29 0.020061572 30 
+		0.0045900580000000002
+		4 27 0.84785371899999995 28 0.11930323900000001 29 0.025247410000000001 
+		30 0.0075956319999999997
+		3 27 0.69177662699999998 28 0.28854990800000002 29 0.019673465000000001
+		3 27 0.64501643899999994 28 0.31630657200000001 29 0.038676989000000002
+		3 27 0.67127646299999999 28 0.29994676300000001 29 0.028776774000000001
+		3 27 0.61138126899999989 28 0.32245415199999999 29 0.066164579000000001
+		3 27 0.603595361 28 0.30430140300000003 29 0.092103236000000005
+		3 27 0.61242412700000004 28 0.27810312500000001 29 0.10947274799999999
+		4 27 0.80759629399999999 28 0.12477788200000001 29 0.051547027000000002 
+		30 0.016078796999999999
+		4 27 0.61344442099999996 28 0.25385300599999999 29 0.13240434600000001 
+		30 0.00029822699999999998
+		4 27 0.60764361600000005 28 0.25439983599999999 29 0.123553972 
+		30 0.014402576
+		4 27 0.59551382900000005 28 0.25976363600000002 29 0.124646015 
+		30 0.02007652
+		4 27 0.60291596299999994 28 0.25503119800000001 29 0.117350196 
+		30 0.024702643
+		4 27 0.74839448600000003 28 0.15977994200000001 29 0.073704858999999998 
+		30 0.018120713
+		4 27 0.67100539800000014 28 0.20702216800000001 29 0.102856691 
+		30 0.019115743000000001
+		4 27 0.80309401299999994 28 0.12875932700000001 29 0.051410393999999998 
+		30 0.016736266
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1;
+	setAttr ".wl[7163:7662].w"
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1;
+	setAttr ".wl[7663:8071].w"
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		4 27 0.83498787099999994 28 0.11552942300000001 29 0.044127947000000001 
+		30 0.0053547589999999997
+		4 27 0.79051506500000002 28 0.12856055799999999 29 0.058700803000000003 
+		30 0.022223573999999999
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		2 27 0.97196281799999995 28 0.028037182000000001
+		1 27 1
+		2 27 0.99999993300000001 28 6.7000000000000004e-08
+		1 27 1
+		1 27 1
+		1 27 1
+		2 27 0.99995221599999995 28 4.7784000000000002e-05
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		4 0 0.0088784199999999997 25 0.00083649600000000005 26 0.017878782999999999 
+		27 0.97240630100000003
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		4 0 0.054686395999999998 25 0.011545033 26 0.11876948 27 
+		0.81499909100000001
+		4 0 0.047966618000000003 25 0.0079597179999999993 26 0.10081037900000001 
+		27 0.84326328500000003
+		4 0 0.021844333 25 0.0055563899999999996 26 0.085124504000000004 
+		27 0.88747477299999999
+		4 0 0.028886814 25 0.0034526650000000002 26 0.059130635000000001 
+		27 0.90852988600000006
+		4 0 0.054655950000000002 25 0.0048977689999999997 26 0.107702425 
+		27 0.832743856
+		4 0 0.010114098 25 0.001382442 26 0.020298916 27 0.968204544
+		1 27 1
+		1 27 1
+		1 27 1
+		4 0 0.032484339000000001 25 0.00021870799999999999 26 0.0020189219999999998 
+		27 0.96527803099999998
+		4 0 0.026486671 25 0.019035462999999999 26 0.133653936 27 
+		0.82082392999999998
+		4 0 0.044458425000000003 25 0.047738677 26 0.327912596 27 
+		0.57989030200000002
+		4 0 0.037087857000000002 25 0.031748615000000001 26 0.33750108600000001 
+		27 0.59366244199999996
+		4 0 0.011101023999999999 25 0.021140018 26 0.351087863 27 
+		0.61667109499999995
+		4 0 0.043266619999999999 25 0.020314479999999999 26 0.32661831099999999 
+		27 0.609800589
+		4 0 0.135117089 25 0.013544029000000001 26 0.26877481199999997 
+		27 0.58256406999999999
+		4 0 0.11671477 25 0.023122348000000001 26 0.28220624900000002 
+		27 0.577956633
+		4 0 0.056850724999999998 25 0.0071719440000000004 26 0.106305275 
+		27 0.82967205600000005
+		4 0 0.098142373000000005 25 0.01080245 26 0.111791222 27 
+		0.77926395500000001
+		4 0 0.032470152000000002 25 0.0027205599999999999 26 0.028768634000000001 
+		27 0.93604065400000003
+		4 0 0.051217035000000001 25 0.001302643 26 0.010888339 27 
+		0.93659198300000002
+		4 0 0.040538332000000003 25 0.0023721699999999998 26 0.018886353000000002 
+		27 0.93820314500000002
+		4 0 0.10529506800000001 25 0.015682290000000002 26 0.12043844099999999 
+		27 0.75858420100000001
+		4 0 0.084989839999999997 25 0.020721003000000002 26 0.133670343 
+		27 0.76061881399999998
+		4 0 0.095886672000000006 25 0.063408066999999999 26 0.30993560999999997 
+		27 0.53076965100000006
+		4 0 0.062698906999999998 25 0.059781763000000002 26 0.31723117000000001 
+		27 0.56028816000000004
+		4 0 0.10770680000000001 25 0.11352029900000001 26 0.47054768799999996 
+		27 0.308225213
+		4 0 0.09910447 25 0.100239509 26 0.50182510899999999 27 0.298830912
+		4 0 0.10925718199999999 25 0.080848212000000003 26 0.54144731900000009 
+		27 0.26844728699999998
+		2 0 0.088735112000000005 25 0.060975538000000003;
+	setAttr ".wl[8071:8202].w"
+		2 26 0.54797225299999996 27 0.30231709699999998
+		4 0 0.120111649 25 0.062111377000000002 26 0.49008277899999997 
+		27 0.32769419500000002
+		4 0 0.20619591400000001 25 0.034763001000000002 26 0.46489510800000006 
+		27 0.294145977
+		4 0 0.16979148799999999 25 0.051920830000000001 26 0.48008882300000005 
+		27 0.29819885899999998
+		4 0 0.113295426 25 0.031266779000000001 26 0.28861219900000001 
+		27 0.56682559600000004
+		4 0 0.156349081 25 0.014249506 26 0.11173113899999999 27 
+		0.71767027400000005
+		4 0 0.12007909999999999 25 0.058737903000000001 26 0.29972573200000002 
+		27 0.521457265
+		4 0 0.12850418 25 0.117497114 26 0.45551685800000008 27 0.29848184799999999
+		4 0 0.20322393699999999 25 0.17006876000000001 26 0.52331187099999998 
+		27 0.103395432
+		4 0 0.149478632 25 0.16342960200000001 26 0.59246851099999998 
+		27 0.094623255000000003
+		4 0 0.22514488699999999 25 0.12997597699999999 26 0.58117843200000008 
+		27 0.063700703999999997
+		4 0 0.20883427099999999 25 0.12109879 26 0.56481374800000006 
+		27 0.105253191
+		4 0 0.221300723 25 0.114035622 26 0.534799786 27 0.12986386899999999
+		4 0 0.34483529400000001 25 0.060585253999999998 26 0.48632757000000004 
+		27 0.10825188199999999
+		4 0 0.29802845 25 0.084659297999999994 26 0.51804218699999993 
+		27 0.099270065000000005
+		4 0 0.222872775 25 0.119373855 26 0.55351198599999996 27 
+		0.10424138400000001
+		4 0 0.13117020300000001 25 0.073620221 26 0.49847155599999993 
+		27 0.29673801999999999
+		4 0 0.14227710700000001 25 0.096414125000000003 26 0.46530016700000004 
+		27 0.29600860099999998
+		4 0 0.14341521600000001 25 0.046160818999999999 26 0.28985388000000001 
+		27 0.52057008500000002
+		4 0 0.14297516199999999 25 0.112296615 26 0.44560006199999996 
+		27 0.299128161
+		4 0 0.21541423100000001 25 0.167017888 26 0.50060998900000009 
+		27 0.11695789199999999
+		4 0 0.217208494 25 0.17284165100000001 26 0.50162627100000001 
+		27 0.108323584
+		4 0 0.35895318999999998 25 0.21686093200000001 26 0.42402622400000017 
+		27 0.00015965400000000001
+		4 0 0.344975745 25 0.220692254 26 0.43351397600000002 27 
+		0.000818025
+		3 0 0.31647442599999998 25 0.220796098 26 0.46272947600000003
+		3 0 0.37106779899999998 25 0.18482211900000001 26 0.44411008200000007
+		3 0 0.42808082999999997 25 0.153921748 26 0.41799742200000001
+		4 0 0.45258351199999997 25 0.140048442 26 0.40204988200000003 
+		27 0.0053181640000000002
+		3 0 0.51937135099999998 25 0.078074319000000003 26 0.40255433000000002
+		3 0 0.44493065299999995 25 0.11154932200000001 26 0.44352002499999998
+		3 0 0.36385806399999998 25 0.15853874900000001 26 0.47760318700000004
+		4 0 0.211583313 25 0.147441343 26 0.52663545899999997 27 
+		0.114339885
+		4 0 0.35327468099999998 25 0.209199522 26 0.43737729499999994 
+		27 0.00014850200000000001
+		3 0 0.52648286799999999 25 0.25138588299999998 26 0.222131249
+		3 0 0.51421913299999999 25 0.26105432299999998 26 0.224726544
+		3 0 0.57765190700000002 25 0.22386714699999999 26 0.19848094599999999
+		3 0 0.61749077399999996 25 0.19798886600000001 26 0.18452035999999999
+		3 0 0.66245562499999999 25 0.18028882399999999 26 0.15725555099999999
+		3 0 0.65807206299999998 25 0.17420382000000001 26 0.16772411700000001
+		3 0 0.66513798300000004 25 0.130028698 26 0.20483331900000001
+		3 0 0.60287047299999996 25 0.15587011200000001 26 0.241259415
+		3 0 0.54304469700000002 25 0.20149320600000001 26 0.255462097
+		3 0 0.51308128200000003 25 0.23333863899999999 26 0.25358007900000001
+		4 0 0.344440199 25 0.18643641 26 0.46911412900000005 27 9.2620000000000004e-06
+		3 0 0.52438089700000001 25 0.24654804799999999 26 0.229071055
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 27 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		3 27 0.81144557299999998 28 0.185528206 29 0.0030262209999999999
+		3 27 0.83101844800000002 28 0.167063501 29 0.001918051
+		3 27 0.85563007099999999 28 0.14290568000000001 29 0.0014642489999999999;
 	setAttr -s 95 ".pm";
 	setAttr ".pm[0]" -type "matrix" 0 0 1 0 1 0 0 0 0 1 0 0 -442.88311767578136 -2.6273384094238272 0 1;
 	setAttr ".pm[1]" -type "matrix" 0.014737950118626308 3.8797704641768657e-06 0.99989139050761355 0
@@ -58748,19 +59349,74 @@ createNode dagPose -n "bindPose1";
 	setAttr ".bp" yes;
 createNode ngst2SkinLayerData -n "ngSkinToolsData_skinCluster1";
 	rename -uid "B0FE9929-49D9-39E9-2414-1F98EC78E147";
-	setAttr ".ld" -type "ngst2SkinLayerDataStorage" 16 10895 {
-"uIkMZAsgAAACAAAADAAAAEJhc2Ugd2VpZ2h0cwEAEQEE8D8RCgEsGRgBAREc/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/g==",
+	setAttr ".ld" -type "ngst2SkinLayerDataStorage" 16 56038 {
+"8pE0ZAsgAAAFAAAADAAAAEJhc2Ugd2VpZ2h0cwEAEQEE8D8RCgEsGRgBAREc/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/g==",
 "CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CA==",
 "AP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4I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",
-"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AQCWAQB+OCL+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IA==",
-"AP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAH4gAP4BAP4BAP4BAP4BAP4BAP4BAP4BABEB/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR7qhRFqhR/gh//gh//gh//gh//gh//gh/ngh/FnIJ/rAHnrAH/gEA/gEAGQEAAP4BAP4BAP4BAP4BAAUBBPA/KQc2CAAgCyAAAAEAAAAZCR0EAAA6IAD+EA==",
-"AP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAP4QAA==",
-"/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/hAA/g==",
-"EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAABEAAABQEE8D8FB/4IAP4IAA==",
-"/ggA/ggA/ggA1ggAAAEpfFIBAASamQEBBLk/ASREeAwAAABjbG9zZXN0UG9pbnRfHTMBIfBbDQAAAAIAAAAOAAAAAwAAAA8AAAAEAAAAEAAAAAUAAAARAAAABgAAABIAAAAHAAAAEwAAAAgAAAAVAAAACQAAABQAAAAKAAAAFgAAAAsAAAAXAAAADAAAABgAAAABXAFkAVwBZAFcAWQBXAFkAVwBZAASDWQAEw1kABQNXAAVDWwAFg1kAVwECwAJXAHYCBkAAAUECBoAAAUECBsAAAUECBwAAAUECB0AAAUECB4AAAUEDB8AAABBtfD1IAAAAEAAAAAhAAAAQQAAACIAAABCAAAAIwAAAEMAAAAkAAAARAAAACUAAABFAAAAJgAAAEYAAAAnAAAARwAAACgAAABIAAAAKQAAAEsAAAAqAAAASQAAACsAAABKAAAALAAAAEwAAAAtAAAATQAAAC4AAABOAAAALwAAAE8AAAAwAAAAUAAAADEAAABRAAAAMgAAAFIAAAAzAAAAUwAAADQAAABUAAAANQAAAFUAAAA2AAAAVgAAADcAAABXAAAAOAAAAFgAAAA5AAAAWQAAADoAAABaAAAAOwAAAFsAAAA8AAAAXQAAAD0AAABeAAAAPgAAAFwACfwhBAH8IQQB/CEEAfwhBAH8IQQARC0EAEUtBABGLQQARy0EAfwIKAAABfQB/AH0BCsAKQwEKQAJ/AQsAAn8BC0ACfwELgAJ/AQvAAn8DDAAAAAB/AAxDfwIMgAABfwcMwAAAFQAAAAhBABVLQQoVgAAADYAAABXAAAlBABYLQQQWQAAADkN/Bw6AAAAWwAAACEEBFwACfQ8XQAAADwAAABeAAAAPQAAAA=="};
+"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/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/g==",
+"uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uII+uIL+AQD+AQCWAQB+OCL+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IAD+IA==",
+"AP4gAH4gAP4BAP4BAP4BAP4BAP4BAP4BAP4BABEB/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhR/qhRJqhR/gh//gh//gh//gh//gh//gh//gh//gh//gh//gh/Hgh/FloJ/pgH/pgH/gEA/gEAGQEAAP4BAP4BAP4BAP4BAAUBBPA/KQc2CAAgCyAAAAMAAAAZCR0EAAA6IAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EAD+EACuEAB4DgHPj8nI7D/F0f1Sp6jtP2hjnYLDnO0/dJijjFa37VKAE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE/5gE45gExiiWejto37vdcB4e3AGN1lM6j9t5qaK5sDrP20JPU3ZtOs/QMACRllB7BUoAAAFATZwF/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA/7wA47wA2W3/rgD/rgD/rgD/rgD/rgD/rgD/rgD/rgD/rgD/rgD/rgD/rgDirgDVCAJgfZf6u8/K3VoZwWl7z+2f2d9auj5KFgSi+YDfrzqP3MBEB/i5Oo/hea5/9756v5gA/5gA8JgAzSe22rl5aPrPyAA0o/Xr/7gB/7gB+bgB/BYp3z3Z5Bn5D/tTryEeObjP9Fm0mWsmeI/vm2kYTwQ4z/9s94ZsEvjP/y42ZaKoOE/sGnMQMli4z93JSMA2lbiP0lXMpG8m+Q/xWJ0tqeI4z/hpKZfA0HkPwClMf7oCP7oCP7oCP7oCOboCBiMZlQjKsXi5hgDELH4SbFh/mAO/mAO/mAOXmAO/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQDeAQD+kFX+kFX+kFX+kFXmkFUWclT+QAH+QAExQP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAKYBABiciImfCmlLjcD+AQDmAQC4xJcwJOykhz8tPABaL02AP41/6VJMwnY/OW/f1cNIbD83r3Horg90P2DpaF5iplZisAD0EwI1jebAoKosPzq2M1QIfpM/RThvSHN0qD/x60/EWkGgP4mu1KW6pZU/SsEVrVHNlD+g6w==",
+"4Of4vIs/Si1NgmKtlz9UgPgPVGB9P/Goq2CYH4Y/6r2c6m1JZj9NM3U1r1dVP4fuYpjNbmM/bW+MsAQPkD/MqRoJ4zeVP0u/LtiCO7A/QxpGHLebrj/rxY0aOGi9P30eAurd0bk/NEgNhUDCtD+MCd3FK9yvP6Efzo5GfrA/lRmOddaeoj/fZTaqrkqrP4avkwkzAqA/FdtpadgujT/0rzoB5RKuP2I1Z6v3fb4/LQh5iaGpxz/qzoFoGIjFP2SjVlxbGsI/gUw713yTwD8vvtOPaMm/P3G8WpV4Q7M/3ab3OFCsuT+FXkqt68HAP1oqvF3G2LI/C8hr8qG9uD95Hq0SZKKnP+sHKVr9Gb0/oftWxYQdxz8pQ2u9tjHIPzqyvmNmw9E/gvEYwyy00T9tieGEehzRP8plHDsKgM8/c5bxM1b6yz+tZCKmHkHJP6uRppZHg78/ImcPovLkxD8rsli3KcrKPz0v57g4S8Q/OpCTbRX10D/279u5vnXaP4ty0x3zrto/X0bcxcm72j8ZWRYGhsTaPzvf++ZcHdk/fiJnPNnS1z8Pt09YTifSP3tqb5xnH9Q/xtmaTSji1j+nLOEF+ODXP2gQhBVK+c0/4f4ZF5qy2T8AAAAAAAAAAAAAAAD+1gKu1gLwPvncHEa+dzU/U60+mbbyYT/u8RPFvnhrP1zUKGQDq5k/502/ve2Mrz/WSCsy5jC7P37d2ffWT8Y/+l9pFh5+1mLYAv4BAP4BAP4BAN4BADjpQ9KCRJHrPypL1Un07+D+IAHCIAGYGwJnQ8lajD+wgoJFDHycP7CeldShXb4/9rtfZMbnzz+AaPeMj+WqDZj+AAr+AAoeAAr+iAD+iAD+iAD+iAARiH4BAP4oAf4oAf4oAf4oATEo/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggB/ggBxggB/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/riC/g==",
+"uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uIL+uILeuIIWkiH+cCD+cCB+cCD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+oFD+oFB+oFD+oAD+oA==",
+"AP6gAP6gAJ6gAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAKYBAP4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4Ifz4If/4BAP4BAHYBAIZACQAABQEE8D8FB/4IAP4IAP4IAP4IAP4IAIIIAEYBAAAaRhMA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAwgEAeAw5xkMY9LQ/RYQxueoOsD/C5BTr4xmzP/ESizluW7Ea3BT+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQDGAQAY//wglaZ5gXXAeOdLqykzGZM/AQ6mdEJelD98rWUGSg6jPxLqP4GmfqEVKP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAH4BAFhV3CX6wjNWP5UaaoQFWnc/y2p6tp02WPUAWHI+OQTGv5A/eSyGQEYakT8JVmVcGduMFSD+AQD+AQCeAQA4yJ7VuNkBlj+6wDbSwsmd/sAA/sAAwsAAEQHwWJ1uCaT8fMc/ksIScx+ExD+IqAvEeLfIPw+fXxh4UMg/v1zP3nvGxT8Zu1ZGh2LKP0O+aAWoDMg/Pb+5q0GSxz944fnTMlHQP/o4DtLxjs4//W0xXCYB0D8AEWH+AQD+AQD+AQD+AQDaAQAYLlXm4St9z+JYAhgM8hSIYjWw4kAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQARARi3Y9ba0E6S/gha7ghaEghauCVHUjqtZ74/OxBThLXOuT8MaN4wuMq1P4bXY+NeRq4/eAdW3WKSuz+uTQY0PcmUYrAA9BMC5zfSnvyJYD+mRTh7khvBP72A0K5O/9Q/UmeLKJ6Z1T+x45w6OXjWPyNTJX1Q59Q/laYfRZsz0T9gSxvNqg/SP3epvpHSNrs/IPO7elmevD9+n8JchnWdP5va3w==",
+"PaBMhj8uF8m78VaTP5qmAL4N1b4/U26MHBwcwT+fsYkr/NXTP91GrfeDTdQ/tEEjoDd53j/uwNDqVijgP+V8Ztq/YOE/HA/7OBjl4T9Ns6RhbETgP27yjBiHIN8/8F86wVeL3z82Wg1On3jSP5G+1Hdpmrw/cbq41rQu0z8CVYlenI3dP25GfqDsM+I/0bW5QqSD4z9lQ9bUjDzkP/5DvUD8U+M/MHnv8k+i4j9+IDS1NlTjPwpHmDIdo+M/Fej5nN5s4z+5xco79ebfP7VnCp+e2d0/uKKzSveM0j9ETwzfgd7cP2wfg4M1UuE/hUiYWuWN4T+hdti6vl3hP7UiBQhcY+E/8qLmoifu4T9HAUoMSOziP49dcRCZ/uI/WiaCsgAg4j+NTC77Zk/kP5X1WmbaxOQ/boWHNxwt5D/rfx/IHB/iP3RS8+b9ueE/sOQREHZh1z9PBtNtXvjWP58JsXm2s9c/cLXDqV7y2D+Nhz509ufVPxiQUcX+79Y/6tV+kt6Y3D8J6AgNdyXfPzg8geQ7A90/nlLVOUDz2T+vTnlt6driPzwkqiFE4Nc/AAAAAAAAAAAAAAAA/qxcrqxc8D6u6fAceo2CP+rRUxrzAq0/0HeMNjI7uT+C9XRG9EHTP5IG2u0AeN8/LQDAPf8Y4z/UhL4eZvjhP94hOwPv49Zi2AL+AQD+AQD+AQDeAQA4bjeAYunypj96hGeIDp7H/iABwiABmN7sYxfgyNE/IteVvwk03z+TpTVlaJnjP+wdT1dokNs/4C/6hsKc5P6YAMKYAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gv64gt64gv4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/g==",
+"AQBeAQD+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH8+CH/+AQCOAQAAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAGoBAAAb/twB/twB/twB/twB/twB/twB/twBatwB/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA9gEABPA/FsAg/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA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AP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAP4gAA==",
+"/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAA/iAAfiAA/gEA/gEA/gEA/gEA/gEA/gEA/gEAEQH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFH+qFGmqFH+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH8+CH8cAAAAAAAA8D8AAAUBBPA/BQf+CAD+CAAVCP4BAP4BAP4BAP4BAP4BAP4BAD4BAFIgAgABPaY8DAAAAEwgQ2xhdiBMYXllchkcDPA/CyAdKf4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4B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AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAMoBAAAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA7gEACQEgCyAAAAEAAAAfVcsE8D8JC/4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAA==",
+"/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/g==",
+"CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CA==",
+"AP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4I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AP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAP5oAMZoAP4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogv4ogg==",
+"/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiCfiiC/lgb/lgb/lgb/lgb/lgb/lgb/lgb/lgb/lgb/lgb/lgbHlgb/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC3hCC/hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB/PhB/BF6A/gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh//gh/Jgh/AAD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQBKAQBcLIoa4J2AyD+dFLCcAQnGP9Yxl85G38I/YasgCyAAAAMAAAAcAQ0FAQDwBRgAAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAA==",
+"/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggAFQj+AQD+AQD+AQDuAQAJAVgf4AshqlAcP/f3YKTBuBA+c32uaUMVbRqoIxkBGFu2yRdAgzJCGAD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQC+AQAYUPEB1fxjSGLIAnibOFNlMnt7P2WdBWsjaXU/OBeosze4gD8dhQrp/LeAYjgAngEAuH/qnGs8I30+KjZOYSoHUD5ubKym0mBSP3F158vCxiI/A1dvllBQRz/80cj/Dt8e7nAABXD+AQDeAQAcVjQUKCjz1z7+gADegAB+AQAYLhdNXj3XYkJgAfBYVMjMXmBEwT6DfY+01WRAP6yzW27KQGg/q1PVcNL0IT+e1TPCr3rqPnu5qNnwKWc/Z1RisL4Llz8Qw8D5mFOZP3TVFa6iA5A/MzDIMupbgT+hRgLDVG52PwBakQAYVgD6njBShoIoAXhn4o7PxGvRPeSp3CXBiOg9N9gtJ3FSqz7dz8POTrPrgkAAvgEA8E+UMPiXfvizPWWks/MFjUE9TZiKqyttIT7UdnfEU23TPcB/WllF2mY+9fcilSa3AD5H8TxUl5jnPg6gLNi/xKE+usOOM1ov1z7q462ut6d2Pp6AADwgqOoZz82BPZInm3uUIuM9XjgAoKCJb16P90k+sf/Ktbt2Rz3YOLDfUinMPB4Kk7JHoPk8+qaCb9ed+zsAXkEA+gEAWNKTrWL300g80zoihs1afDwojoSzRXSk/nAAYnAAXgEAODnMsm9VZeA7PyMR8osvrf6AAIKAABy+s6Yjcd+rOl6QAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAJ4BABiPlxjYsa2SYjgG8O2qpsHdGmEbPyNJw1PnNxE/Tu2AK4HSiz5SxI/VRhfAPkTp/ITs01g/OB1D2wngYA==",
+"P9K3XrAnKnI/ZspSJ3tTdj/YKhIOgYxmPy1SDKrOZH8/WObS9dEykj/7v5PTLhOXP0z0OD6eP6E/KfjiFqdWqD/59uHcPGixP9R7BUOpiLI/3xfgF3T7oj+XCHKl3IS1P0LxcvaNdLs/EqhAuZC4uD+D1TgnLDWqP54DYeIos50/zYywZFmPtj8pB03IuSzMP7NlmmyYlIs/t1uX6zseaj9eYqSz+xE0P1At8P5Ygbc+DkRqVdldAj4AAAAAAADGtgS4byI7jC+auT8pi63nc1bCP/bnbsayCMM/oe85jfLTzD+znUs1SCDVP7pKfYUu8dVCaAh+AQDwTwru6oENIPk+9mHHNAo7rz99RuVTDZTBPzL+bhvCWs4/Se4efRPPzj+1mjgYJr3KP/MAyVznf8U/1Qvy242lmT9RUF2+uwsYP2vOk78wG00/fnAA/gEA/gEA/gEA/gEA/gEA/gEAXgEAWG4OSKvOWoU+ALhkygo7YD/mH625tAAwVVA4HvdA1dn+Dz85iVIWWL5oFRgRARjphBXNQ9UNQhgA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA3gEAGNQe2Pk1x0JCEAN4tGqy2MwoWj8dtfkrqXxUP3z9txx/NoQ/asHJzHcKeUIwAP4BAP4BAP4BAP4BAP4BAP4BAP4BAN4BABiain8V8IS0YjgJvgEAGKVLmLUHjk8VUBgKQxAqLsUfVXC4z6C3rjCo1T75PEk2mstDPwk0ALChMHA/38699vWOVT4pKmtNizQ3PzZ/8xMrsl8VOJhjSPJyXx6KPyLRaJaGTJc/qo3wz9lefj+GkTBd7MSEP73QyHwtxm0VMP4BAJi/uqSHH7xmPACDIUgEg2w9H0I4muWeUz04asunoSU2PoaKIbVtPAkV6J4BABhDNXN6BeyIYggQngEAGGbCTaKa0o/+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7+uA7uuA4SuA7+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQBeAQAYLgRTGnR1bELgBvCfGXNYMUXHED+Q5oOoJhz5PnCi40N4SgU/C3/PJ1lfEj/EMOM6R3NdP0O6hLCBx2k/64URkSfndz/gIAOLL7VjP++Ht5HcN3U/O+TVbG5whz91zPFx6DuYP44Vvem3hoE/P1/XV/8pjj8C+RsUZ5OtP1G877iqDaQ/Kuw0pAVMmD9aVhMcBnqlP0nVxzEODLI/s1q8d2IWqD/zPhB+7LehP3FQ8Laz8hV5sQGuP2cQTUZixZ0/FVHmHTCZuj/GSUgv2qCuPx2xj17lHKw/WS+tGnwNoz+hCIYdEg==",
+"L7M/rOwZihmonD9VZ2bHMkuSP01Oa00I66Y/kheDXnGfwT++Z+uWmErHP4Y+l0zQGMQ/6kk30fzz1j8wZt28ov/UPyE36NqEisI/OmBSR4mnuj/5FZl8lHOUP0QyHWZSJFU/o3dKFfadgD/j1wy4hu1FP6Rq3P+54aw+7nMaOKlVIUJwAf4BAD4BAPCBvl8Noc8wlT8bhU+aPWCsP+xdLs3hf78/vP2wjCxduD8xSVDmaWKyPzjeAyqJSrk/146ERSs5wj/1/jV88IC6P2ceGw/3Z84/m/96UPqE2T/CM5yokazBPwRdiMvfbss/n7pGCfF30T8BWBCrYHbMPz9/k9Ejc+A/i+zoGT3J4D8AAP7SAD7SAAkBGPZGJ4NASQEiAAoYF8U/Y3lf1RUQngEA8E+WKRUOpgaePokIT0UxRbM/V6WZks2Wtz8A63qp1lzVPyCXIZWLWcU/amNkz/ip0T8tHTxSFhfNP8UDQO5Qzp0/8aUurxwQNj+1hxhYK/FRP554ANgs+fWhBOikP3d2tgcEPsQ/X6wA/HK+xz+tgP1fDmHNP76OjgzyBso/pChHRdMCtz95lsAPnYqDwuAA/gEA/gEAPgEAGHRhsTNsrCT+yAD+yADuyAAFyP4BAP4BAP4BAF4BADi7mOfv4XCZPdHgd0viW5n+oASCoAT+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQB+AQDwbbPthNSUcYg/eQSQ4yw3kj99WND2Df6gPw/hsshZlzg/PD+xsfvpYD9ZCMTQyA6rP9sNITexD6U//c2qMlQQlj/JnZSbJpO9P7AXq5W4zNM/OF7wfVZd0z8EkxLNxrvPP1VFY3cXPbg/eH+NBKXPZighPgEA8D5izlFbv++KP2gu8Onzgp8/kJotqjfGrz/8wvP8rx22Px3kXyR7ptg/oMb4nK62wj+cW3uftNXGPy0Ca5YhYtyiQAVYv6mhI3E74D+RKkSBFY3LPyjWvnvQWrkVQBibC4ZsbDWoFRDeAQDYtLzejLj3qD/JdSH1odjLP13cY2iwQL8/8Tor42nzxD9m22U2hYbAP86rcvR8bq8/8C49CEs7hO54AAV4/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAEQEYc+9K5QJpl/5QAv5QAuJQAhj0EJF8XTQIYsAAGBcIpzwvM7diIABeAQAYPoskJuHYMcI4AHTMjlOu6pd1P0wOMKVgwJk/1MArKTO2sT/U+Kix6pAWIE/uAQAYjG61if2KpxWYFPy9t5CNfpmYPgEA8HkMoi5ZfJ7mP46RnVMnCuQ/4zQzVoBl5T8AmtiCw0jmP0rX8nAi7uE/XmSAxfuG4D/o5oTfWFXfPzQegA==",
+"Tlz73T/dRfypYafRP2nMNSm0H9w/9Yp83gUM2T8d5/hagCfWP1CGLBBcvdM/REFOFars0T+eLiZa9K/mPwAAAYrm+E8Y7FVNut797w3oxkgAFBa2V4V7++ZAAAG+/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ/rBQ7rBQ8FU/UO1EHxTvPxyFnkNVCO0/swxHcvjD6z+8mBBddMPpPyWUNzp/COo/Dkr5IjFw6j/ShD7WOOTqPzglXY8kreo/SOODA/M35j9QKrbLoS/jPxVmJJICFx5YFvBx8D9cBDbo7oDrP1MRPccsfus/d9J0L/fr6z8mWhqXiVnqP7Gt3XKUhOg/I2/mFf3f5j/e132tq/LVP6XBhSiE5uQ/EASPRQKC5D/E/TSsTBXkP/G+YWL4AeM/hop3ilXW2z+ee3V1Zl7gP9LU88j6mNg//lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/lAJ/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAI/oAIHoAINOqaEa4HHdo/0AtSdT6vHvgzxmAn/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAV/lAVXlAV8E+CTK+5Lv3CP7KawtSUm8s/fhnn4Xzp1D+vebUnBOzeP15JHNKkxcs/kKNQhe7/7z/euch3z1fhP5DNKODdT9s/Lj/2+YP21T9Wlx5PZtbRPz7oCDQUDLOzkLLrP+8bTFrLg+7oMBboMD5gAP4QAP4QAP4QAP4QAP4QAJ4QAHSyR+8TpQPvP6qXaw==",
+"bfUN7z+WEAicIATvP5XNElACIf44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44Mv44MuY4Mv5ACv5ACv5ACv5ACv5ACp5ACv5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAf5oAfZoAf4BAP4BAP4BAO4BAAkB/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCCfkCC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC3iiC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCC/hCCfhCC/hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//hB//g==",
+"EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH8+EH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH+OCH8QAADwPwAFAf4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAMYIAGCyR+8TpQPvP6qXa231De8/lhAInCAE7z8dhRD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQBWAQBY8lKiCtX9Uz+O25tYLeV6PvtdHkBR+pMaxCcZARjevBJMG15SQhgA/gEA/gEA/g==",
+"AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQC+AQAYU0G+6zTkgGLIAnjGEd2xFdCQPxw8yGgpa6U/qQr9/Fn3oz9DuuxF9VKWYjgAngEAuNxBdOdU8ro+R1lUx07Qjj6W8MFR06CLP+xhk0Dep18/UUn8GWY0gT+jI/UrafhZ7nAABXD+AQDeAQAYbkwKGe8tFP7AAP7AAGLAABg+3TpKknaGQqAA8FhwGjsqiM/7Po7RRliXPXo/UW3B9xNVnD9EJv/oEzFeP+2YJBz9MCc/A0ZHbyIfbz8J/cAgxXGiPyDpx60Dwag/twk2wKyxrj859s/tLdKqP9SXqZ8hN6Y/AFqJARy4n9lB6hfEPlofABUBeNanJjy30RA+rpMG+vWzJj5Gtmc3MZXqPlDC8R/HvSlCyAD+AQDwT6Nre1EIsfM9gCM5tF1fgT3xKnLp+CJhPibQiiBPMxM+sXnGK26cpj7eRW7uD6BAPuh3xGxeJSY/DnRKc1eA4T5vWauOw6cUP3Pqdp3Bm7U+npAAOE7cqTmd08E9qd2D2DUjI2IYAaDAyfahTvqIPncszcZpjYc9yGzJEpEmDD2F+Fnrdmw5PezCbr8zbzs8AJ55ALoBAFyisVujqNmIPKDLFTLnKrw8vXvSDltY5Du6RwDuAQAFATiXze4g9k4gPAqNEWWUPu3+gACCgAAcNGQpNWL66zruuQAFuf4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAPoBABhxvG4MDiXRYmAF8O1As9T5YxhZPzlGC3E/uEI/w+8zJbQuuz6oS4ybgfbzPkUH/IR4uJA/x7Vd3FxrkT9eg3ECvP2hPzpTWEG4kKg/OWtdKPDHlz/e7s6qvt6sPxUp+QiqFr0/MVIRBlMewj9cg7g8fR7KP/9mD/RFfNA/EJko75Vw0z9+/2HQcZzUPx6MrTEV6Zw/W4lZg5UGtD9G2JRxZEHBPxqmXkUIdsM/Q6ca3OYEwz+tfj4X6tHAP80+yeD87tU/UmHUJXCb2T9mzky6EGW3P+LEcNph5aA/O3Sxy0MXcT+7Ka7/kgT0PgxKTHONSD8+AAAAAAAAxo0EuGE0YXUq4Ns/IvJd/dDg3D+lxlByMdDdP8NEG4PhUeI/iBSxWCqb4D8X+Ld1XWngwqAH8E8Fq1YGOW01PxzjpA7BeNA/04LpYGXx0T/2Ppy+y+XQP3Mk4yrlZ84/H26E/32UxD/wB16KETC8PybYZ6QKisQ/85uZSK7AST/WY0F7w5eIP8biAP4BAP4BAP4BAP4BAP4BAP4BAAkBWEDAoZjZY/E+j9a5WOz8gz/sT88XPK9XVVA4Zk+RInQzXD/YfZ5KwMmOFQ==",
+"GBEBFHaTbQ7v9P4gCkYgCv4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAN4BABjkXEUZgbl1QigDeMe6f8h4h3Y/QKPkGDyXdz8H3zGfMIOhP0KUZj/md6RCMAD+AQD+AQD+AQD+AQD+AQD+AQD+AQDeAQAYt6B4gjEo6WI4Cb4BABi1wFaJwtunFVAYjZ6ZyVg8TFVwuBT5f4mn6BA/U/HT3r0hfj+3Oq734UijP1gSRlpym5E+67Py8LTgcj8D2/7yzbGTFTiYP9SIlxhdkz+ocUXo6OSuPwFIiDODJKo/NL5Tbiu0qT8CHZ1Hg5ShFTD+AQCYJuyn/yuNpjxhKH2aFz6sPZDkG2K8i5M9nED/0+ERdj72xIAF/jJJFeieAQAcnFdyVXX3yD2eMABeAQAYA5apFV3xz/64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Dv64Du64DhK4Dv4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAF4BABikAfp7d9OoQuAG8J+uDvmSUgpNP70kR1RicjU/Me9wseYSNT8SAIP+rjhQP4d0bOofUZE/HfkxaE8zmT8SZei/2A6vP9HCkc1KfJs/sFoWkC/NpD+yay5kQ4i0PzEFD5tuhMQ/YpaQZFK9rz8VflDibnq7P7T3QOA7F9I/9rYLYsyAzT8FGmc+ZcXDPy9Qbk3HZ8s/xDiT0zWX1T+y7eLJqI3OP/ToNNaSWpk/cVDwtgve1qU9m6g/vSDd/by/oD+mjuBLhQG8P1Ue5nE3MrU/xITtWbkZuD9QWvBmfKbBP1e0CEjtUsQ/sjxma/uatj+8RUJMNSq2P7zh6S66oMg/xwSCSMFN2D8hGTL385LVPwG28Kmw/ss/dK5fdjNC2T+LoURQOwvRPzfMpJ//b78/5Q1PM127sj+a7rtszpDAP+zdM13GeIk/cXd5uAHcsT9XG9mJXVGDPzdg3Le3fOk+r7l5Xy+aXkJwAf4BAD4BAPCBqO5JHUpjvT/dWSNio0DSP3s5euCirtw/Y76c+Hj02D8YiG4LBmfWP1r1kqi9etg/VnhPapBr3z+3hY60SIHZP0goR4v5G94/xZN89zCE4D8LIbT9Wa7gP8rLkwDlF+A/bv8oN4JQ4j+1dQbmYGLgP7h4+z8e2N0/CodiNleO3D8AAP7SAD7SAAkBGMnJPZvz0TwiAAoYexnNSqwT4RUQngEA8E+cwi/b94zaPkQMUVvjTtM/Bbp7D0h0zD/60nRksLbSPwRdGiX5Kcg/zslwIXScxz8fKEe36VPBPyW18yCLGMc/Wjm0ei8eaD+7zKqm5kKMP554ANheyKj4YO3KPw==",
+"ICAJxlc9uj+SmtfzMILAP/tQTRLGaMk/1ighKL2t0T9OndrxepfRPwnyg5itqrPC4AD+AQD+AQA+AQAYnS0GDa7oS/7IAP7IAO7IAAXI/gEA/gEA/gEAXgEAOEzOLUb4vPI9ujGiy2KY8/6gBIKgBP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAH4BAPBx75qh5qPXtj9SYFGTfzrAP6iCMclkrsc/5zY6ckaZMj9EMrs66AphPxRBB0e21a8/45oIKcyTuD8hTcjCguy1P4lcyvp349Q/pIT0Lt3S1D9GyTa4QRjNP2YQxgWdlsM/gfaMeKF7sD+TNaL8qNSqPwAAltIC8D6lGHwEmcCzP+yLccQ5z8Q/mh3Y//hw1D8+AixnQqLXPzyjxizGnNw/ja0gIR9r3D/OsmeZFajgP7DcmgSQVOGiQAVYOn+ERsTW3T9rWi2ZwjDhP2uWMI6K0doVQBj+DTRB8EzQFRDeAQDYeAq6jTBA0D+LhErCXdfAP4Jn0Ua3mrc/iOs6LewQxD+9FMl/P1bNP/7raGuYHcs/Td8CRJvetO54AAV4/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAEQEYCu8jZEzmkP5QAv5QAuJQAhhx4UAhgdkBYsAAGAYNIZV2pq9iIABeAQAYO983gL0VbMI4AHjMQyisTB2wPwzSIqRTjMU/Hb/rq2fu1T8PEPQ+GILfwlAAPgEAFEVfwe78o5l4GAlgzPjAE9tiWADweeEYuHTj/88/Q/dmMG1f1z+6RAMOu9fUPwDMTvp4btM/WceSab5U2D+I5n8qO5fXP703xyHjPtU/+qdS27al0z/kY7/AkuXCP4vhiSOA4NE/yv8s7tATzz/tIeZfAFPJP/h8g/0f2cQ/spBAXx/swj+vBIGeEAfRPwAAProAtgEAGJfeCa//vS5i2AB+AQAYT09fcOoRQuJAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAPBYPuWmjbhelT8wm6BfoXG3P0gyd6t148A/EMje4rfcyD9RgGDhrLXHPyAa3wUzP8Y/9dbHC5tQxD8CrAjtSSXDP9SB1muhOcA/RqiSpm8duD/sMTMqcj27PwAa2QjwcWiUyXPdAK4/OSWwoNnkuj86DqQfL261P0AIiS58oMU/Nh2yAPWuzT+1ELYFUALSPxETz+ZCIsI/C7wzg27N1T+tLav8huvTP+RhvQsLRtM/Qma9fA9+0T966XdUnK7JP+F9HZ/oQ9A/SQ==",
+"jSxYdKTDPwAADXn+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD6AQA0hNCVvN3ywz/+xGSMZs3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB3+mB1GmB3wT1SKCP5vo7k/FvBLXdhX4T+uXXP+kIvhPy4CFQvcQ98/MmH9RPPAwD/e9TnxGPHXPt7QoTYXhr4/lGJ3e4PHxT+6uWX0ftnEP5asilb0ScM/Pq8mNPLTJR9ogrI/VKiKrUo2Jogx/gEA/gEA/gEA/gEA/gEA/gEAvgEAdOmvKwE2MJA/OwdE53zRhj+mIYma01aEPw+qAN9IJkYgWv4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAPgEA/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCC/kCCfkCC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC/iiC3iiCAKT+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIL+EIJ6EIL+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH8+EH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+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EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/+EH/mEH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CH/+CA==",
+"f/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If/4If+4IfwAA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEANgEAAAGdzzgLAAAATCBBcm0gTGF5ZXIZGwzwPwsgHSj+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQD+AQ==",
+"AP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAAUBBPA/FodQ/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggAfggA/gEA/gEA/gEAXgEA/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJ/ngJfngJ/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAI/qAIfqAI/gEA/gEA/gEA/gEA/gEA/gEA/gEARgEAODCqflVtpLI/0/MmpXGnsRogJxkBuDQsu/vOH7k/STVOEYlV2T+GhEvWcDfcP4sBillQJ7Y/IRToEwia1D+Y6f/k0GzUQkAA/gEAXgEA8IYsujSzW454PvigxId/hbk/lJnSaa6jtT+ytXmOUUi6P7mRe+31bbk/3bqYQtmo2D9mlefcUo7UP7HkKi3k2g==",
+"0T/SKiTZMRjWPyc/pMYfLb0/m0KGHgwW5j8LOKrAdn/nP5lmkh91xOg/SMZkdu8Z6D9mZmZmZmbuP5iLXwNtCu8/25UoexdL7g3w5jgWGLSPUqqx2u8VSBTb+X5qvHQZEClApmAA2GSz/bOc7e4/AAG4ZnWi6T8nmROE1YbpP9NTDyAvBuM/lDkxlcA60D9dvRyrJm25P3GYtQNrS1ANaBkBXEyfG8SVpmc/1whW+fy/Ij8ib0CCQd79Phki/gEANgEA8D7IJESNjguxP/+9jf6iS7Y/RR9qv64b1D9o/behhwvUP9TYBeTc1tQ/6PnBrzHJ5T8b4Tl4QW7mP4zz+wPx1eYNwDkoFOWUHYau8OZIAfA+eVbsruyg7T9bHyB380/uP2b4dFSO5+U/YRbS4juL4j/OETi8e7fSP8AMHATaMMI/6SYxCKwcqj+DiPFmbuWgDZCmAQDweV04UXN5QbA/Dc0CuICtzT/rY5UnbQTfPzAPGOyji+Y/LSeWWnmM5D8K70egzzzkP2tOc9HrUuQ/Au9H1rYS5T9oBtrPRRbmP/MIbnBlH+Q/mX7dk81P1z8V6JPXgmrYP+fgL+LZJsU/Tc3ldG3xuj+jBoxc1G1oPwAApqQArgEAuHEadfhVWrA/CPQYXBWqyj/exB8dA5zdP5Mail2YYsU/RhR6GqFwrz/akUD6NkOCwjAB/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA9gEAmehpCP4QAP4QAP4QAP4QAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAA==",
+"/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEA/gEAfg==",
+"AQAAAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAP4BAFIBACALIAAAAQAAACC1XgTwPwkL/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/g==",
+"CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CAD+CA==",
+"AP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAP4IAA==",
+"/ggA/ggA/ggA/ggA/ggA/ggA/ggAPggACPA/AAUB/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA/ggA0ggAAAGlu1YBAASamQEBBLk/ASREeAwAAABjbG9zZXN0UG9pbnRfHTQBIfBbDQAAAAIAAAAOAAAAAwAAAA8AAAAEAAAAEAAAAAUAAAARAAAABgAAABIAAAAHAAAAEwAAAAgAAAAVAAAACQAAABQAAAAKAAAAFgAAAAsAAAAXAAAADAAAABgAAAABXAFkAVwBZAFcAWQBXAFkAVwBZAASDWQAEw1kABQNXAAVDWwAFg1kAVwECwAJXAHYCBkAAAUECBoAAAUECBsAAAUECBwAAAUECB0AAAUECB4AAAUEDB8AAADB9fD1IAAAAEAAAAAhAAAAQQAAACIAAABCAAAAIwAAAEMAAAAkAAAARAAAACUAAABFAAAAJgAAAEYAAAAnAAAARwAAACgAAABIAAAAKQAAAEsAAAAqAAAASQAAACsAAABKAAAALAAAAEwAAAAtAAAATQAAAC4AAABOAAAALwAAAE8AAAAwAAAAUAAAADEAAABRAAAAMgAAAFIAAAAzAAAAUwAAADQAAABUAAAANQAAAFUAAAA2AAAAVgAAADcAAABXAAAAOAAAAFgAAAA5AAAAWQAAADoAAABaAAAAOwAAAFsAAAA8AAAAXQAAAD0AAABeAAAAPgAAAFwACfwhBAH8IQQB/CEEAfwhBAH8IQQARC0EAEUtBABGLQQARy0EAfwIKAAABfQB/AH0BCsAKQwEKQAJ/AQsAAn8BC0ACfwELgAJ/AQvAAn8DDAAAAAB/AAxDfwIMgAABfwcMwAAAFQAAAAhBABVLQQoVgAAADYAAABXAAAlBABYLQQQWQAAADkN/Bw6AAAAWwAAACEEBFwACfQ8XQAAADwAAABeAAAAPQAAAA=="};
 	setAttr ".imo" -type "string" "{}";
+createNode unitConversion -n "unitConversion28";
+	rename -uid "0DA6B23B-4960-004B-DECB-0487CEC14B57";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion26";
+	rename -uid "74F1748F-4594-DCD4-CA68-8F9FC5606DFD";
+	setAttr ".cf" 57.295779513082323;
+createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
+	rename -uid "C768A599-4675-0625-653F-878ECC75BE66";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -143.02126325879448 -109.11911073211965 ;
+	setAttr ".tgi[0].vh" -type "double2" 1392.794135041592 101.24105897447875 ;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -av -cb on ".ihi";
@@ -69116,48 +69772,10 @@ connectAttr "L_Arm_02_RK_Jnt_scaleConstraint1.w1" "L_Arm_02_RK_Jnt_scaleConstrai
 connectAttr "Transform_Ctrl.L_Arm_IKFK" "L_Arm_02_RK_Jnt_scaleConstraint1.w0";
 connectAttr "L_Arm_IKFK_Reverse.ox" "L_Arm_02_RK_Jnt_scaleConstraint1.w1";
 connectAttr "L_Arm_01_RK_Jnt.s" "L_Upper_Arm_Twist_01_Jnt.is";
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.ctx" "L_Upper_Arm_Twist_01_Jnt.tx"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.cty" "L_Upper_Arm_Twist_01_Jnt.ty"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.ctz" "L_Upper_Arm_Twist_01_Jnt.tz"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.crx" "L_Upper_Arm_Twist_01_Jnt.rx"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.cry" "L_Upper_Arm_Twist_01_Jnt.ry"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.crz" "L_Upper_Arm_Twist_01_Jnt.rz"
-		;
 connectAttr "L_Upper_Arm_Twist_01_Jnt.s" "L_Upper_Arm_Twist_01_Corrective_Jnt.is"
 		;
 connectAttr "unitConversion29.o" "L_Upper_Arm_Twist_01_Corrective_Jnt.rx";
-connectAttr "L_Upper_Arm_Twist_01_Jnt.ro" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.cro"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt.pim" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.cpim"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt.rp" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.crp"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt.rpt" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.crt"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt.jo" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.cjo"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.t" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.rp" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.rpt" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.r" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.ro" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.s" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.pm" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.w0" "L_Upper_Arm_Twist_01_Jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "L_Arm_01_RK_Jnt.s" "L_Upper_Arm_Twist_02_Jnt.is";
+connectAttr "L_Upper_Arm_Twist_01_Jnt.s" "L_Upper_Arm_Twist_02_Jnt.is";
 connectAttr "L_Upper_Arm_Twist_02_Jnt_parentConstraint1.ctx" "L_Upper_Arm_Twist_02_Jnt.tx"
 		;
 connectAttr "L_Upper_Arm_Twist_02_Jnt_parentConstraint1.cty" "L_Upper_Arm_Twist_02_Jnt.ty"
@@ -69398,6 +70016,9 @@ connectAttr "R_Arm_IK_Base_Ctrl.pm" "R_Arm_01_IK_Jnt_pointConstraint1.tg[0].tpm"
 		;
 connectAttr "R_Arm_01_IK_Jnt_pointConstraint1.w0" "R_Arm_01_IK_Jnt_pointConstraint1.tg[0].tw"
 		;
+connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.crx" "R_Arm_01_RK_Jnt.rx";
+connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.cry" "R_Arm_01_RK_Jnt.ry";
+connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.crz" "R_Arm_01_RK_Jnt.rz";
 connectAttr "R_Clav_FK_Jnt.s" "R_Arm_01_RK_Jnt.is";
 connectAttr "R_Arm_01_RK_Jnt_scaleConstraint1.csx" "R_Arm_01_RK_Jnt.sx";
 connectAttr "R_Arm_01_RK_Jnt_scaleConstraint1.csy" "R_Arm_01_RK_Jnt.sy";
@@ -69405,9 +70026,6 @@ connectAttr "R_Arm_01_RK_Jnt_scaleConstraint1.csz" "R_Arm_01_RK_Jnt.sz";
 connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.ctx" "R_Arm_01_RK_Jnt.tx";
 connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.cty" "R_Arm_01_RK_Jnt.ty";
 connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.ctz" "R_Arm_01_RK_Jnt.tz";
-connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.crx" "R_Arm_01_RK_Jnt.rx";
-connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.cry" "R_Arm_01_RK_Jnt.ry";
-connectAttr "R_Arm_01_RK_Jnt_parentConstraint1.crz" "R_Arm_01_RK_Jnt.rz";
 connectAttr "R_Arm_01_RK_Jnt.s" "R_Arm_02_RK_Jnt.is";
 connectAttr "R_Arm_02_RK_Jnt_scaleConstraint1.csx" "R_Arm_02_RK_Jnt.sx";
 connectAttr "R_Arm_02_RK_Jnt_scaleConstraint1.csy" "R_Arm_02_RK_Jnt.sy";
@@ -71538,45 +72156,29 @@ connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.cty" "L_Upper_A
 		;
 connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.ctz" "L_Upper_Arm_Twist_Aim_Locator_Grp.tz"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.crx" "L_Upper_Arm_Twist_Aim_Locator_Grp.rx"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.cry" "L_Upper_Arm_Twist_Aim_Locator_Grp.ry"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.crz" "L_Upper_Arm_Twist_Aim_Locator_Grp.rz"
-		;
 connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.csx" "L_Upper_Arm_Twist_Aim_Locator_Grp.sx"
 		;
 connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.csy" "L_Upper_Arm_Twist_Aim_Locator_Grp.sy"
 		;
 connectAttr "L_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.csz" "L_Upper_Arm_Twist_Aim_Locator_Grp.sz"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crx" "L_Upper_Arm_Twist_Aim_Locator.rx"
+connectAttr "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.crx" "L_Upper_Arm_Twist_Aim_Locator.rx"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.cry" "L_Upper_Arm_Twist_Aim_Locator.ry"
+connectAttr "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.cry" "L_Upper_Arm_Twist_Aim_Locator.ry"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crz" "L_Upper_Arm_Twist_Aim_Locator.rz"
+connectAttr "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.crz" "L_Upper_Arm_Twist_Aim_Locator.rz"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.pim" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.cpim"
+connectAttr "L_Upper_Arm_Twist_Aim_Locator.ro" "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.cro"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.t" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.ct"
+connectAttr "L_Upper_Arm_Twist_Aim_Locator.pim" "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.cpim"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.rp" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crp"
+connectAttr "L_Arm_01_FK_Ctrl.r" "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tr"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.rpt" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crt"
+connectAttr "L_Arm_01_FK_Ctrl.ro" "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tro"
 		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.ro" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.cro"
+connectAttr "L_Arm_01_FK_Ctrl.pm" "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tpm"
 		;
-connectAttr "L_Upper_Arm_Twist_Target_Locator.t" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].tt"
-		;
-connectAttr "L_Upper_Arm_Twist_Target_Locator.rp" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].trp"
-		;
-connectAttr "L_Upper_Arm_Twist_Target_Locator.rpt" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].trt"
-		;
-connectAttr "L_Upper_Arm_Twist_Target_Locator.pm" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].tpm"
-		;
-connectAttr "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.w0" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].tw"
-		;
-connectAttr "L_Upper_Arm_Twist_Up_Locator.wm" "L_Upper_Arm_Twist_Aim_Locator_aimConstraint1.wum"
+connectAttr "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.w0" "L_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tw"
 		;
 connectAttr "L_Upper_Arm_Twist_Target_Locator_pointConstraint1.ctx" "L_Upper_Arm_Twist_Target_Locator.tx"
 		;
@@ -72166,45 +72768,29 @@ connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.cty" "R_Upper_A
 		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.ctz" "R_Upper_Arm_Twist_Aim_Locator_Grp.tz"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.crx" "R_Upper_Arm_Twist_Aim_Locator_Grp.rx"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.cry" "R_Upper_Arm_Twist_Aim_Locator_Grp.ry"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.crz" "R_Upper_Arm_Twist_Aim_Locator_Grp.rz"
-		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.csx" "R_Upper_Arm_Twist_Aim_Locator_Grp.sx"
 		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.csy" "R_Upper_Arm_Twist_Aim_Locator_Grp.sy"
 		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.csz" "R_Upper_Arm_Twist_Aim_Locator_Grp.sz"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crx" "R_Upper_Arm_Twist_Aim_Locator.rx"
+connectAttr "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.crx" "R_Upper_Arm_Twist_Aim_Locator.rx"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.cry" "R_Upper_Arm_Twist_Aim_Locator.ry"
+connectAttr "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.cry" "R_Upper_Arm_Twist_Aim_Locator.ry"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crz" "R_Upper_Arm_Twist_Aim_Locator.rz"
+connectAttr "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.crz" "R_Upper_Arm_Twist_Aim_Locator.rz"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator.pim" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.cpim"
+connectAttr "R_Upper_Arm_Twist_Aim_Locator.ro" "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.cro"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator.t" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.ct"
+connectAttr "R_Upper_Arm_Twist_Aim_Locator.pim" "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.cpim"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator.rp" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crp"
+connectAttr "R_Arm_01_FK_Ctrl.r" "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tr"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator.rpt" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.crt"
+connectAttr "R_Arm_01_FK_Ctrl.ro" "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tro"
 		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator.ro" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.cro"
+connectAttr "R_Arm_01_FK_Ctrl.pm" "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tpm"
 		;
-connectAttr "R_Upper_Arm_Twist_Target_Locator.t" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].tt"
-		;
-connectAttr "R_Upper_Arm_Twist_Target_Locator.rp" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].trp"
-		;
-connectAttr "R_Upper_Arm_Twist_Target_Locator.rpt" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].trt"
-		;
-connectAttr "R_Upper_Arm_Twist_Target_Locator.pm" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].tpm"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.w0" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.tg[0].tw"
-		;
-connectAttr "R_Upper_Arm_Twist_Up_Locator.wm" "R_Upper_Arm_Twist_Aim_Locator_aimConstraint1.wum"
+connectAttr "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.w0" "R_Upper_Arm_Twist_Aim_Locator_orientConstraint1.tg[0].tw"
 		;
 connectAttr "R_Upper_Arm_Twist_Target_Locator_pointConstraint1.ctx" "R_Upper_Arm_Twist_Target_Locator.tx"
 		;
@@ -72303,6 +72889,14 @@ connectAttr "R_Upper_Arm_Twist_Target_Locator.pm" "R_Upper_Arm_Twist_Mid_Locator
 		;
 connectAttr "R_Upper_Arm_Twist_Mid_Locator_pointConstraint1.w1" "R_Upper_Arm_Twist_Mid_Locator_pointConstraint1.tg[1].tw"
 		;
+connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp.pim" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.cpim"
+		;
+connectAttr "R_Arm_01_RK_Jnt.s" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "R_Arm_01_RK_Jnt.pm" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.w0" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.tg[0].tw"
+		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp.ro" "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.cro"
 		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp.pim" "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.cpim"
@@ -72332,14 +72926,6 @@ connectAttr "R_Arm_01_RK_Jnt.ssc" "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConst
 connectAttr "R_Arm_01_RK_Jnt.is" "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.tg[0].tis"
 		;
 connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.w0" "R_Upper_Arm_Twist_Aim_Locator_Grp_parentConstraint1.tg[0].tw"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp.pim" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.cpim"
-		;
-connectAttr "R_Arm_01_RK_Jnt.s" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "R_Arm_01_RK_Jnt.pm" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.w0" "R_Upper_Arm_Twist_Aim_Locator_Grp_scaleConstraint1.tg[0].tw"
 		;
 connectAttr "L_Lower_Leg_Twist_Aim_Locator_Grp_parentConstraint1.ctx" "L_Lower_Leg_Twist_Aim_Locator_Grp.tx"
 		;
@@ -73671,10 +74257,8 @@ connectAttr "L_Forearm_Twist_Aim_Locator.rx" "unitConversion23.i";
 connectAttr "multiplyDivide1.ox" "unitConversion24.i";
 connectAttr "multiplyDivide1.oy" "unitConversion25.i";
 connectAttr "unitConversion26.o" "L_Upper_Arm_IK_Twist_MD.i1x";
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.rx" "unitConversion26.i";
 connectAttr "L_Upper_Arm_IK_Twist_MD.ox" "unitConversion27.i";
 connectAttr "unitConversion28.o" "L_Upper_Arm_IK_Twist_Corrective_MD.i1x";
-connectAttr "L_Upper_Arm_Twist_Aim_Locator.rx" "unitConversion28.i";
 connectAttr "L_Upper_Arm_IK_Twist_Corrective_MD.ox" "unitConversion29.i";
 connectAttr "unitConversion30.o" "R_Forearm_Twist_Aim_MD.i1x";
 connectAttr "unitConversion32.o" "R_Forearm_Twist_Aim_MD.i1y";
@@ -74384,6 +74968,8 @@ connectAttr "R_Upper_Arm_Twist_02_Jnt.bps" "bindPose1.wm[95]";
 connectAttr "R_Upper_Arm_Twist_01_Jnt.bps" "bindPose1.wm[96]";
 connectAttr "R_Upper_Arm_Twist_01_Corrective_Jnt.bps" "bindPose1.wm[97]";
 connectAttr "skinCluster1.msg" "ngSkinToolsData_skinCluster1.sc";
+connectAttr "L_Upper_Arm_Twist_Aim_Locator.rx" "unitConversion28.i";
+connectAttr "L_Upper_Arm_Twist_Aim_Locator.rx" "unitConversion26.i";
 connectAttr "L_Arm_IKFK_Reverse.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "R_Arm_IKFK_Reverse.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Leg_IKFK_Reverse.msg" ":defaultRenderUtilityList1.u" -na;
